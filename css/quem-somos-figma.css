@@ -1,0 +1,725 @@
+/* Sorvetes Davi — Quem Somos fiel ao layout do Figma (node 12107:2135) + responsivo mobile */
+
+/* =========================================================
+   1. HERO DE ABERTURA (Fundo Neve + D Creme + Davi e Roseli)
+   ========================================================= */
+.qs-hero {
+  position: relative;
+  background: #FFF8F5;
+  padding-top: clamp(28px, 3vw, 44px);
+  overflow: hidden;
+}
+
+.qs-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+  align-items: end;
+  gap: clamp(24px, 3vw, 48px);
+  min-height: clamp(500px, 44vw, 640px);
+}
+
+.qs-hero__copy {
+  align-self: center;
+  padding: 20px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  color: #532B1E;
+}
+
+.qs-hero__copy h1 {
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1;
+  max-width: 11.5ch;
+}
+
+.qs-hero__copy p {
+  font: 400 18px/1.45 var(--font-texto);
+  max-width: 42ch;
+}
+
+.qs-hero__visual {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.qs-hero__d {
+  position: absolute;
+  right: 2%;
+  bottom: 18px;
+  width: min(580px, 84%);
+  aspect-ratio: 580 / 612;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.qs-hero__photo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .qs-hero__grid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 12px;
+  }
+
+  .qs-hero__copy {
+    padding: 20px 0 8px;
+    gap: 18px;
+  }
+
+  .qs-hero__copy h1 {
+    max-width: none;
+  }
+
+  .qs-hero__d {
+    right: 50%;
+    transform: translateX(50%);
+    width: min(360px, 84%);
+    bottom: 8px;
+  }
+}
+
+/* =========================================================
+   2. NOSSA HISTÓRIA (LINHA DO TEMPO + DAVIZINHO STICKY + PICOLÉ)
+   ========================================================= */
+.qs-historia {
+  background: #F6EFD7;
+  padding: 0 0 clamp(64px, 6vw, 96px);
+  position: relative;
+}
+
+.qs-historia__layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 336px) minmax(0, 1fr);
+  gap: clamp(32px, 4.5vw, 68px);
+  align-items: stretch;
+}
+
+.qs-historia__sticky-col {
+  position: relative;
+}
+
+.qs-historia__sticky {
+  position: sticky;
+  top: calc(var(--header-altura) + 20px);
+  padding-top: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  color: #532B1E;
+}
+
+.qs-historia__sticky h2 {
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1;
+}
+
+.qs-historia__sticky p {
+  font: 400 18px/1.4 var(--font-texto);
+  max-width: 28ch;
+}
+
+.qs-historia__davizinho {
+  width: min(296px, 100%);
+  height: auto;
+  margin-top: 8px;
+  filter: drop-shadow(0 16px 24px rgba(83, 43, 30, 0.14));
+}
+
+/* Trilho vertical + picolé que acompanha o scroll */
+.qs-timeline {
+  position: relative;
+  padding-top: 84px;
+}
+
+.qs-timeline__rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 13px;
+  transform: translateX(-50%);
+  background: rgba(83, 43, 30, 0.16);
+  border-radius: 99px;
+}
+
+.qs-timeline__fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 220px;
+  background: #C51718;
+  border-radius: 99px;
+  will-change: height;
+}
+
+.qs-timeline__picole {
+  position: absolute;
+  left: 50%;
+  top: 220px;
+  width: 79px;
+  height: 184px;
+  max-width: none;
+  object-fit: contain;
+  transform: translate(-50%, -28%);
+  z-index: 6;
+  pointer-events: none;
+  filter: drop-shadow(0 12px 18px rgba(83, 43, 30, 0.24));
+  will-change: top;
+}
+
+.qs-timeline__items {
+  display: grid;
+  gap: clamp(36px, 4vw, 52px);
+  position: relative;
+  z-index: 2;
+}
+
+.qs-step {
+  display: grid;
+  grid-template-columns: 1fr 116px 1fr;
+  align-items: center;
+}
+
+.qs-step:nth-child(even) .qs-step__media {
+  order: 3;
+}
+
+.qs-step:nth-child(even) .qs-step__spacer {
+  order: 2;
+}
+
+.qs-step:nth-child(even) .qs-step__text {
+  order: 1;
+}
+
+/* Foto com máscara D exata do Figma (380x400.822) */
+.qs-step__media {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 380 / 401;
+  justify-self: center;
+  -webkit-mask-image: url(../assets/figma/qs-timeline-mask-d.svg);
+  mask-image: url(../assets/figma/qs-timeline-mask-d.svg);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  background: #E9E4E3;
+}
+
+.qs-step__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.qs-step__text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #532B1E;
+  max-width: 380px;
+}
+
+.qs-step__label {
+  font: 700 18px/1.4 var(--font-texto);
+  color: #532B1E;
+}
+
+.qs-step__text h3 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.04;
+  color: #C51718;
+}
+
+.qs-step__text p {
+  font: 400 16px/1.45 var(--font-texto);
+  color: #532B1E;
+}
+
+@media (max-width: 1060px) {
+  .qs-historia__layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .qs-historia__sticky {
+    position: static;
+    padding-top: 52px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .qs-historia__davizinho {
+    width: 184px;
+  }
+
+  .qs-timeline {
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 780px) {
+  .qs-timeline__rail {
+    left: 26px;
+    width: 8px;
+    transform: none;
+  }
+
+  .qs-timeline__picole {
+    width: 52px;
+    height: auto;
+  }
+
+  .qs-step {
+    grid-template-columns: 60px 1fr;
+    gap: 12px 16px;
+    align-items: start;
+  }
+
+  .qs-step__spacer {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .qs-step__media,
+  .qs-step__text,
+  .qs-step:nth-child(even) .qs-step__media,
+  .qs-step:nth-child(even) .qs-step__text,
+  .qs-step:nth-child(even) .qs-step__spacer {
+    order: initial;
+  }
+
+  .qs-step__media {
+    grid-column: 2;
+    max-width: 300px;
+    justify-self: start;
+  }
+
+  .qs-step__text {
+    grid-column: 2;
+    max-width: none;
+  }
+}
+
+/* =========================================================
+   3. CITAÇÃO DOS FUNDADORES (FULL-BLEED + D CÉU AZUL)
+   ========================================================= */
+.qs-citacao {
+  position: relative;
+  min-height: clamp(560px, 54vw, 780px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #532B1E;
+}
+
+.qs-citacao__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 24% center;
+}
+
+.qs-citacao__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  padding-block: 48px;
+}
+
+.qs-citacao__card {
+  position: relative;
+  width: min(534px, 48%);
+  aspect-ratio: 534 / 563;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(32px, 4.5vw, 72px) clamp(28px, 3.8vw, 56px) clamp(32px, 4.5vw, 72px) clamp(40px, 6vw, 96px);
+  color: #532B1E;
+}
+
+.qs-citacao__d {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.qs-citacao__card blockquote {
+  margin: 0 0 24px;
+  font: 400 clamp(32px, 4.2vw, 60px)/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+  color: #532B1E;
+  text-indent: -0.35em;
+}
+
+.qs-citacao__card cite {
+  font: 400 16px/1.4 var(--font-texto);
+  font-style: normal;
+  color: #532B1E;
+}
+
+@media (max-width: 860px) {
+  .qs-citacao {
+    min-height: auto;
+    flex-direction: column;
+    background: #8BE8FF;
+  }
+
+  .qs-citacao__bg {
+    position: relative;
+    height: clamp(280px, 72vw, 380px);
+    object-position: 20% 25%;
+  }
+
+  .qs-citacao__inner {
+    padding: 36px 20px 44px;
+    justify-content: center;
+  }
+
+  .qs-citacao__card {
+    width: 100%;
+    max-width: 460px;
+    aspect-ratio: auto;
+    padding: 0 8px;
+  }
+
+  .qs-citacao__d {
+    display: none;
+  }
+
+  .qs-citacao__card blockquote {
+    font-size: clamp(30px, 8.5vw, 44px);
+    text-indent: 0;
+  }
+}
+
+/* =========================================================
+   4. MISSÃO, VISÃO E VALORES (NEVE + CARDS CREME)
+   ========================================================= */
+.qs-mvv {
+  background: #FFF8F5;
+  padding: clamp(56px, 7vw, 100px) 0;
+}
+
+.qs-mvv__layout {
+  display: grid;
+  grid-template-columns: minmax(210px, 260px) minmax(0, 744px);
+  justify-content: center;
+  align-items: start;
+  gap: clamp(32px, 6vw, 86px);
+}
+
+.qs-mvv__title {
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1;
+  color: #532B1E;
+}
+
+.qs-mvv__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 36px;
+}
+
+.qs-mvv__card {
+  background: #F6EFD7;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.qs-mvv__card h3 {
+  font-size: 24px;
+  line-height: 1;
+  color: #C51718;
+}
+
+.qs-mvv__card p {
+  font: 400 18px/1.4 var(--font-texto);
+  color: #532B1E;
+}
+
+.qs-mvv__valores {
+  grid-column: 1 / -1;
+  background: #F6EFD7;
+  border-radius: 16px;
+  padding: 32px;
+  display: grid;
+  gap: 14px;
+}
+
+.qs-valor-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.qs-valor-row__badge {
+  flex: none;
+  width: 41px;
+  height: 41px;
+  border-radius: 12px;
+  background: #C51718;
+  display: grid;
+  place-items: center;
+}
+
+.qs-valor-row__badge img {
+  width: 29px;
+  height: 29px;
+}
+
+.qs-valor-row__text {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.qs-valor-row__name {
+  font: 400 24px/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+  color: #C51718;
+  white-space: nowrap;
+}
+
+.qs-valor-row__desc {
+  font: 400 18px/1.4 var(--font-texto);
+  color: #532B1E;
+}
+
+@media (max-width: 960px) {
+  .qs-mvv__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .qs-mvv__cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .qs-mvv__card,
+  .qs-mvv__valores {
+    padding: 24px 20px;
+  }
+
+  .qs-valor-row {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .qs-valor-row__text {
+    display: grid;
+    gap: 4px;
+  }
+
+  .qs-valor-row__desc {
+    font-size: 16px;
+  }
+}
+
+/* =========================================================
+   5. DE FRANCA PRO SEU CONGELADOR (ONDA NEVE + MOSAICO FÁBRICA)
+   ========================================================= */
+.qs-bastidores {
+  position: relative;
+  background: #F6EFD7;
+  padding-top: clamp(96px, 14vw, 220px);
+  padding-bottom: clamp(56px, 6vw, 88px);
+  overflow: hidden;
+}
+
+.qs-bastidores__onda {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.qs-bastidores__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1148px;
+  margin: 0 auto;
+}
+
+.qs-bastidores__head {
+  margin-bottom: clamp(28px, 3.8vw, 48px);
+  color: #532B1E;
+}
+
+.qs-bastidores__head h2 {
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.qs-bastidores__head p {
+  font: 400 18px/1.4 var(--font-texto);
+}
+
+.qs-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 541fr) minmax(0, 583fr);
+  gap: 24px;
+}
+
+.qs-gallery__right {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.qs-gallery__tile {
+  position: relative;
+  border: 0;
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #FCFCFD;
+  cursor: pointer;
+  display: block;
+}
+
+.qs-gallery__tile--main {
+  height: 100%;
+  min-height: 456px;
+}
+
+.qs-gallery__right .qs-gallery__tile {
+  aspect-ratio: 280 / 215;
+}
+
+.qs-gallery__tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.42s ease;
+}
+
+.qs-gallery__tile:hover img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 860px) {
+  .qs-bastidores {
+    padding-top: clamp(72px, 18vw, 130px);
+  }
+
+  .qs-gallery {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .qs-gallery__tile--main {
+    min-height: 260px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .qs-gallery__right {
+    gap: 14px;
+  }
+}
+
+/* =========================================================
+   6. FECHAMENTO CTA (MORANGO + BOTÕES CITRUS / CREME)
+   ========================================================= */
+.qs-cta {
+  background: #C51718;
+  color: #FFFFFF;
+  padding: clamp(56px, 6vw, 84px) 0 clamp(60px, 6.5vw, 92px);
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 248, 245, 0.16);
+}
+
+.qs-cta h2 {
+  font-size: clamp(34px, 4vw, 56px);
+  line-height: 1.04;
+  max-width: 24ch;
+  margin: 0 auto 36px;
+}
+
+.qs-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.qs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 9px 22px;
+  border-radius: 20px;
+  border: 1.5px solid transparent;
+  font: 400 18px/1.4 var(--font-texto);
+  text-decoration: none;
+  transition: transform 0.18s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.qs-btn:hover {
+  transform: translateY(-2px);
+}
+
+.qs-btn--citrus {
+  background: #C6D85E;
+  color: #532B1E;
+}
+
+.qs-btn--citrus:hover {
+  background: #FFFD5C;
+}
+
+.qs-btn--outline {
+  background: transparent;
+  border-color: #F6EFD7;
+  color: #F6EFD7;
+}
+
+.qs-btn--outline:hover {
+  background: rgba(255, 248, 245, 0.14);
+}
+
+@media (max-width: 480px) {
+  .qs-cta__actions {
+    flex-direction: column;
+    max-width: 340px;
+    margin-inline: auto;
+  }
+
+  .qs-cta__actions .qs-btn {
+    width: 100%;
+  }
+}

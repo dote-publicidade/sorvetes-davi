@@ -1,0 +1,814 @@
+/* ==========================================================================
+   Sorvetes Davi — Página de Produtos fiel ao Figma (node 14053:550 + 14066:1272)
+   Banners dinâmicos (Todos / Picolés / Sorvetes / Açaí), filtros abaixo do
+   banner, grade em 4 colunas com forma D e faixa final com Davizinho acenando.
+   ========================================================================== */
+
+.pr-page {
+  --pr-accent-bg: var(--morango);
+  --pr-accent-fg: var(--creme);
+  background: var(--neve);
+  margin-top: 102px;
+}
+
+.pr-page[data-cat="todos"] {
+  --pr-accent-bg: var(--morango);
+  --pr-accent-fg: var(--creme);
+}
+
+.pr-page[data-cat="picoles"] {
+  --pr-accent-bg: var(--ceu-azul);
+  --pr-accent-fg: var(--cacau);
+}
+
+.pr-page[data-cat="sorvetes"] {
+  --pr-accent-bg: var(--morango);
+  --pr-accent-fg: var(--creme);
+}
+
+.pr-page[data-cat="acai"] {
+  --pr-accent-bg: var(--acai);
+  --pr-accent-fg: var(--creme);
+}
+
+/* =========================================================
+   1. BANNER DINÂMICO (Tipos Produtos — 4 variantes)
+   ========================================================= */
+.pr-banner {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  background: var(--pr-accent-bg);
+  color: var(--pr-accent-fg);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.pr-banner__stage {
+  position: relative;
+  max-width: 1440px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+/* Estado TODOS — composição fotográfica da linha completa */
+.pr-banner__todos {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.pr-banner__todos-img {
+  position: absolute;
+  left: 50%;
+  top: -37px;
+  transform: translateX(-50%);
+  width: min(1203px, 92vw);
+  height: auto;
+  max-width: none;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Estados PICOLÉS / SORVETES / AÇAÍ — texto à esquerda + recorte à direita */
+.pr-banner__cat {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  padding-inline: clamp(24px, 11.3vw, 163px) clamp(20px, 5vw, 72px);
+  gap: 24px;
+}
+
+.pr-banner__copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pr-banner__title {
+  font-family: var(--font-display);
+  font-feature-settings: "salt" 1;
+  font-size: clamp(36px, 3.9vw, 56px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  margin: 0;
+  color: inherit;
+}
+
+.pr-banner__sub {
+  font: 400 clamp(16px, 1.25vw, 18px)/1.4 var(--font-texto);
+  max-width: 48ch;
+  margin: 0;
+  color: inherit;
+}
+
+.pr-page[data-cat="picoles"] .pr-banner__sub {
+  max-width: 527px;
+}
+
+.pr-page[data-cat="sorvetes"] .pr-banner__sub,
+.pr-page[data-cat="acai"] .pr-banner__sub {
+  max-width: 450px;
+}
+
+.pr-banner__media {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+.pr-banner__img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+/* Dimensões e encaixe fiéis ao Figma por categoria */
+.pr-banner__img--picoles {
+  width: clamp(320px, 33.5vw, 482px);
+  transform: translateY(-2px);
+}
+
+.pr-banner__img--sorvetes {
+  width: clamp(360px, 42.8vw, 616px);
+  transform: translate(-18px, -10px);
+}
+
+.pr-banner__img--acai {
+  width: clamp(380px, 52vw, 750px);
+  transform: translate(-10px, 24px);
+}
+
+/* =========================================================
+   2. BARRA DE FILTROS E BUSCA (ABAIXO DO BANNER)
+   ========================================================= */
+.pr-toolbar {
+  background: var(--neve);
+}
+
+.pr-toolbar__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 140px;
+  padding: 32px clamp(20px, 4.86vw, 70px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.pr-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+/* Linha 1: Categorias principais (Todos / Picolés / Sorvetes / Açaí) */
+.pr-cats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.pr-cat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid var(--cacau);
+  background: transparent;
+  color: var(--cacau);
+  font: 500 16px/1.4 var(--font-texto);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.16s ease;
+}
+
+.pr-cat-btn:hover {
+  background: rgba(83, 43, 30, 0.08);
+}
+
+.pr-cat-btn:active {
+  transform: scale(0.98);
+}
+
+.pr-cat-btn[aria-pressed="true"] {
+  background: var(--pr-accent-bg);
+  border-color: var(--pr-accent-bg);
+  color: var(--pr-accent-fg);
+}
+
+.pr-cat-btn[aria-pressed="true"]:hover {
+  filter: brightness(0.96);
+}
+
+/* Linha 2: Subfiltros (linhas de Picolé / tamanhos de Sorvete e Açaí) */
+.pr-subfilters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 24px;
+}
+
+.pr-subfilters[hidden] {
+  display: none;
+}
+
+.pr-sub-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--cacau);
+  background: transparent;
+  color: var(--cacau);
+  font: 500 12px/1.4 var(--font-texto);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.pr-sub-btn:hover {
+  background: rgba(83, 43, 30, 0.08);
+}
+
+.pr-sub-btn[aria-pressed="true"] {
+  background: var(--pr-accent-bg);
+  border-color: var(--pr-accent-bg);
+  color: var(--pr-accent-fg);
+}
+
+/* Direita: Contador + Input de busca pill */
+.pr-search-col {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  flex: none;
+}
+
+.pr-count {
+  font: 400 14px/1.4 var(--font-texto);
+  color: var(--cacau);
+  text-align: right;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.pr-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 300px;
+  padding: 8px 14px;
+  background: #FFFFFF;
+  border: 1px solid #D2D2DC;
+  border-radius: 999px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pr-search:hover {
+  border-color: rgba(83, 43, 30, 0.45);
+}
+
+.pr-search:focus-within {
+  border-color: var(--cacau);
+  box-shadow: 0 0 0 3px rgba(83, 43, 30, 0.12);
+}
+
+.pr-search__icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  display: block;
+  opacity: 0.85;
+}
+
+.pr-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--cacau);
+  font: 400 14px/1.4 var(--font-texto);
+  outline: none;
+  padding: 0;
+}
+
+.pr-search input::placeholder {
+  color: #9D9AAD;
+}
+
+.pr-search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.pr-search__clear {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(83, 43, 30, 0.1);
+  color: var(--cacau);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+  font-size: 13px;
+  transition: background-color 0.15s ease;
+}
+
+.pr-search__clear:hover {
+  background: rgba(83, 43, 30, 0.18);
+}
+
+.pr-search__clear[hidden] {
+  display: none;
+}
+
+/* =========================================================
+   3. GRADE DE PRODUTOS (4 COLUNAS — FORMA D FIGMA)
+   ========================================================= */
+.pr-catalog-sec {
+  background: var(--neve);
+  padding: 8px 0 clamp(56px, 6vw, 88px);
+}
+
+.pr-catalog-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-inline: clamp(16px, 3vw, 24px);
+}
+
+.pr-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 36px 20px;
+}
+
+.pr-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--cacau);
+  position: relative;
+}
+
+.pr-card__stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 325 / 264;
+  display: grid;
+  place-items: center;
+}
+
+/* Forma D idêntica ao Figma (201 × 212 em célula de 325px, deslocada à direita) */
+.pr-card__d {
+  position: absolute;
+  width: 61.8%;
+  height: 80.3%;
+  left: 25.5%;
+  bottom: 0;
+  border-radius: 10% 42% 42% 6%;
+  background: var(--card-bg, #FFD22E);
+  transition: transform 0.3s ease;
+}
+
+.pr-card__badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 4;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(83, 43, 30, 0.88);
+  color: var(--neve);
+  font: 600 10.5px/1.25 var(--font-texto);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(83, 43, 30, 0.18);
+}
+
+/* Foto recortada real do Figma (Picolé de Abacaxi, Tentação 2L) */
+.pr-card__photo {
+  position: relative;
+  z-index: 2;
+  width: 80%;
+  max-height: 86%;
+  object-fit: contain;
+  transform: translateX(-11%);
+  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.22));
+  transition: transform 0.36s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.pr-card__photo--pote {
+  transform: translate(-12%, 4%);
+}
+
+/* Picolé vetorial/CSS para os demais sabores de picolé */
+.pr-card__picole {
+  position: relative;
+  z-index: 2;
+  width: 24%;
+  transform: rotate(9deg) translateX(-10%);
+  transition: transform 0.36s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+/* Embalagem custom element para os demais sabores de sorvete e açaí */
+.pr-card__emb {
+  position: relative;
+  z-index: 2;
+  width: 63%;
+  transform: translateX(-6%);
+  transition: transform 0.36s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+/* Hover micro-interação */
+.pr-card:hover .pr-card__d {
+  transform: scale(1.03);
+}
+
+.pr-card:hover .pr-card__photo {
+  transform: translateX(-11%) translateY(-10px) rotate(-3deg);
+}
+
+.pr-card:hover .pr-card__photo--pote {
+  transform: translate(-12%, 4%) translateY(-10px) rotate(-2deg);
+}
+
+.pr-card:hover .pr-card__picole {
+  transform: rotate(-4deg) translateX(-10%) translateY(-10px);
+}
+
+.pr-card:hover .pr-card__emb {
+  transform: translateX(-6%) translateY(-10px) rotate(-2.5deg);
+}
+
+.pr-card__info {
+  padding-left: 25.5%;
+  padding-right: 6px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pr-card__name {
+  font: 600 18px/1.35 var(--font-texto);
+  color: var(--cacau);
+  transition: color 0.18s ease;
+}
+
+.pr-card:hover .pr-card__name {
+  color: var(--morango);
+}
+
+.pr-card__meta {
+  font: 400 14px/1.4 var(--font-texto);
+  color: rgba(83, 43, 30, 0.85);
+}
+
+/* Estado vazio */
+.pr-empty {
+  margin-top: 12px;
+}
+
+/* =========================================================
+   4. FAIXA FINAL (CREME + ONDA NEVE + DAVIZINHO ACENANDO)
+   ========================================================= */
+.pr-closing {
+  position: relative;
+  background: var(--creme);
+  color: var(--cacau);
+  overflow: hidden;
+}
+
+.pr-closing__wave {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pr-closing__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(110px, 12.8vw, 185px) 24px 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 32px);
+}
+
+.pr-closing__copy {
+  flex: 0 1 744px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(28px, 3.5vw, 51px);
+  padding-bottom: clamp(44px, 6.2vw, 88px);
+  text-align: center;
+}
+
+.pr-closing__title {
+  font-family: var(--font-display);
+  font-feature-settings: "salt" 1;
+  font-size: clamp(32px, 3.9vw, 56px);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--cacau);
+  margin: 0;
+}
+
+.pr-closing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px clamp(20px, 3.5vw, 51px);
+}
+
+.pr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font: 400 18px/1.4 var(--font-texto);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.16s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.pr-btn:hover {
+  transform: translateY(-2px);
+}
+
+.pr-btn--primary {
+  background: var(--morango);
+  color: var(--creme);
+  border: 1px solid var(--morango);
+}
+
+.pr-btn--primary:hover {
+  background: #a51112;
+  border-color: #a51112;
+}
+
+.pr-btn--outline {
+  background: transparent;
+  color: var(--cacau);
+  border: 1px solid var(--cacau);
+}
+
+.pr-btn--outline:hover {
+  background: var(--cacau);
+  color: var(--creme);
+}
+
+/* Davizinho acenando — recorte idêntico ao Figma (312 × 350px, top -1.35%, h 158.48%) */
+.pr-closing__mascot {
+  flex: none;
+  width: clamp(210px, 21.7vw, 312px);
+  height: clamp(236px, 24.3vw, 350px);
+  overflow: hidden;
+  position: relative;
+  pointer-events: none;
+  user-select: none;
+}
+
+.pr-closing__mascot img {
+  position: absolute;
+  left: 0;
+  top: -1.35%;
+  width: 100%;
+  height: 158.48%;
+  max-width: none;
+  display: block;
+}
+
+/* =========================================================
+   5. RESPONSIVO (TABLET E MOBILE)
+   ========================================================= */
+@media (max-width: 1120px) {
+  .pr-toolbar__inner {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    padding: 24px 20px 20px;
+    gap: 18px;
+  }
+
+  .pr-search-col {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .pr-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+}
+
+@media (max-width: 900px) {
+
+  /* Banner Todos no mobile */
+  .pr-page[data-cat="todos"] .pr-banner {
+    height: clamp(210px, 50vw, 340px);
+  }
+
+  .pr-banner__todos-img {
+    top: 50%;
+    transform: translate(-50%, -47%);
+    width: min(760px, 108vw);
+  }
+
+  /* Banner categorias no mobile */
+  .pr-page:not([data-cat="todos"]) .pr-banner {
+    height: auto;
+  }
+
+  .pr-banner__cat {
+    grid-template-columns: 1fr;
+    padding: 36px 20px 20px;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .pr-banner__copy {
+    align-items: center;
+  }
+
+  .pr-banner__title {
+    font-size: clamp(32px, 8.8vw, 44px);
+  }
+
+  .pr-banner__sub {
+    font-size: 16px;
+    max-width: 38ch;
+  }
+
+  .pr-banner__media {
+    height: auto;
+  }
+
+  .pr-banner__img--picoles {
+    width: min(280px, 72vw);
+    transform: none;
+  }
+
+  .pr-banner__img--sorvetes {
+    width: min(320px, 82vw);
+    transform: none;
+  }
+
+  .pr-banner__img--acai {
+    width: min(360px, 92vw);
+    transform: none;
+  }
+
+  /* Faixa final empilhada */
+  .pr-closing__inner {
+    flex-direction: column;
+    align-items: center;
+    padding-top: clamp(78px, 16vw, 120px);
+    gap: 8px;
+  }
+
+  .pr-closing__copy {
+    padding-bottom: 16px;
+    gap: 24px;
+  }
+
+  .pr-closing__mascot {
+    width: 210px;
+    height: 236px;
+  }
+}
+
+@media (max-width: 720px) {
+  .pr-cats {
+    gap: 8px;
+  }
+
+  .pr-cat-btn {
+    padding: 7px 14px;
+    font-size: 14px;
+  }
+
+  .pr-subfilters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .pr-subfilters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pr-search-col {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .pr-search {
+    width: 100%;
+  }
+
+  .pr-count {
+    text-align: left;
+  }
+
+  .pr-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .pr-card__d {
+    left: 22%;
+    width: 66%;
+  }
+
+  .pr-card__info {
+    padding-left: 22%;
+    margin-top: 8px;
+  }
+
+  .pr-card__name {
+    font-size: 15px;
+  }
+
+  .pr-card__meta {
+    font-size: 12.5px;
+  }
+
+  .pr-card__badge {
+    font-size: 9.5px;
+    padding: 2px 7px;
+    top: 6px;
+    right: 6px;
+  }
+
+  .pr-btn {
+    font-size: 16px;
+    padding: 9px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pr-banner,
+  .pr-banner__img,
+  .pr-cat-btn,
+  .pr-sub-btn,
+  .pr-card__d,
+  .pr-card__photo,
+  .pr-card__picole,
+  .pr-card__emb,
+  .pr-btn {
+    transition: none;
+  }
+
+  .pr-card:hover .pr-card__d,
+  .pr-card:hover .pr-card__photo,
+  .pr-card:hover .pr-card__photo--pote,
+  .pr-card:hover .pr-card__picole,
+  .pr-card:hover .pr-card__emb,
+  .pr-btn:hover {
+    transform: none;
+  }
+}

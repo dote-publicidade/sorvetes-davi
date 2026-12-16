@@ -1,0 +1,567 @@
+[
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Abacaxi",
+  "cor": "abacaxi",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Abacaxi Francês",
+  "cor": "abacaxi-frances",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Ameixa",
+  "cor": "ameixa",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Chiclete",
+  "cor": "chiclete",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Chocolate",
+  "cor": "chocolate",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Chocolate Branco",
+  "cor": "chocolate-branco",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Chocolate com Avelã",
+  "cor": "chocolate-avela",
+  "embalagens": [
+   "200 ml",
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Chocolate Maltado",
+  "cor": "chocolate-maltado",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Coco Supremo",
+  "cor": "coco-supremo",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Cookies",
+  "cor": "cookies",
+  "embalagens": [
+   "1,8 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Creme",
+  "cor": "creme",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Céu Azul",
+  "cor": "ceu-azul",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Coco Branco",
+  "cor": "coco-branco",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Dois Amores",
+  "cor": "dois-amores",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Flocos",
+  "cor": "flocos",
+  "embalagens": [
+   "200 ml",
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Leite Condensado",
+  "cor": "leite-condensado",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Leitinho",
+  "cor": "leitinho",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Leitinho com Morango",
+  "cor": "leitinho-morango",
+  "embalagens": [
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Leitinho Trufado",
+  "cor": "leitinho-trufado",
+  "embalagens": [
+   "370 ml",
+   "1,8 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Menta",
+  "cor": "menta",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Morango",
+  "cor": "morango",
+  "embalagens": [
+   "200 ml",
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Mousse de Limão",
+  "cor": "mousse-limao",
+  "embalagens": [
+   "1,8 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Mousse de Maracujá",
+  "cor": "mousse-maracuja",
+  "embalagens": [
+   "1,8 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Napolitano",
+  "cor": "napolitano",
+  "embalagens": [
+   "2 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Nobresco",
+  "cor": "nobresco",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Passas ao Rum",
+  "cor": "passas-ao-rum",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Pistache",
+  "cor": "pistache",
+  "embalagens": [
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Rochedo",
+  "cor": "rochedo",
+  "embalagens": [
+   "370 ml",
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "sorvetes",
+  "linha": "Sorvete",
+  "nome": "Tentação",
+  "cor": "tentacao",
+  "embalagens": [
+   "2 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "acai",
+  "linha": "Açaí",
+  "nome": "Açaí com Iogurte",
+  "cor": "acai-iogurte",
+  "embalagens": [
+   "200 ml"
+  ]
+ },
+ {
+  "categoria": "acai",
+  "linha": "Açaí",
+  "nome": "Açaí com Leitinho",
+  "cor": "acai-leitinho",
+  "embalagens": [
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "acai",
+  "linha": "Açaí",
+  "nome": "Açaí com Morango",
+  "cor": "acai-morango",
+  "embalagens": [
+   "1 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "acai",
+  "linha": "Açaí",
+  "nome": "Açaí Puro",
+  "cor": "acai",
+  "embalagens": [
+   "1 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "acai",
+  "linha": "Açaí",
+  "nome": "Açaí Trufado",
+  "cor": "acai-trufado",
+  "embalagens": [
+   "1 L",
+   "5 L",
+   "10 L"
+  ]
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé de Fruta",
+  "nome": "Abacaxi",
+  "cor": "abacaxi",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé de Fruta",
+  "nome": "Groselha",
+  "cor": "groselha",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé de Fruta",
+  "nome": "Limão",
+  "cor": "limao",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé de Fruta",
+  "nome": "Maracujá",
+  "cor": "maracuja",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé de Fruta",
+  "nome": "Uva",
+  "cor": "uva",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Cremoso",
+  "nome": "Chocolate",
+  "cor": "chocolate",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Cremoso",
+  "nome": "Coco Branco",
+  "cor": "coco-branco",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Cremoso",
+  "nome": "Leite Condensado",
+  "cor": "leite-condensado",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Cremoso",
+  "nome": "Milho Verde",
+  "cor": "milho-verde",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Cremoso",
+  "nome": "Morango",
+  "cor": "morango",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé ao Leite",
+  "nome": "Coco Queimado",
+  "cor": "coco-queimado",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé ao Leite",
+  "nome": "Goiaba",
+  "cor": "goiaba",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Abacaxi Suíço",
+  "cor": "abacaxi-suico",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Chocolate",
+  "cor": "chocolate",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Coco Branco",
+  "cor": "coco-branco",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Leite Condensado",
+  "cor": "leite-condensado",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Leitinho Trufado",
+  "cor": "leitinho-trufado",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Limão Suíço",
+  "cor": "limao-suico",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Milho Verde",
+  "cor": "milho-verde",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Morango",
+  "cor": "morango",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Mousse de Maracujá",
+  "cor": "mousse-maracuja",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Picolé Recheado",
+  "nome": "Uva",
+  "cor": "uva",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Skimo",
+  "nome": "Skimo",
+  "cor": "skimo",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Brigadeiro",
+  "nome": "Brigadeiro",
+  "cor": "brigadeiro",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Paleta Mexicana",
+  "nome": "Açaí com Leitinho",
+  "cor": "acai-leitinho",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Paleta Mexicana",
+  "nome": "Brigadeiro",
+  "cor": "brigadeiro",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Paleta Mexicana",
+  "nome": "Leitinho Trufado",
+  "cor": "leitinho-trufado",
+  "embalagens": []
+ },
+ {
+  "categoria": "picoles",
+  "linha": "Paleta Mexicana",
+  "nome": "Morango",
+  "cor": "morango",
+  "embalagens": []
+ }
+]

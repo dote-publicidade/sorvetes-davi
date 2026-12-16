@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trabalhe conosco — Sorvetes Davi</title>
+  <meta name="description" content="Venha fazer parte da família Sorvetes Davi em Franca/SP. Envie seu currículo para o nosso banco de talentos." />
+  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+</head>
+<body>
+  <div data-partial="header"></div>
+
+  <main id="conteudo-principal" class="page-offset" tabindex="-1">
+    <!-- 1. HERO -->
+    <section class="page-hero-morango dv-padrao dv-escuro">
+      <div class="dv-container page-hero-morango__grid">
+        <div>
+          <span class="dv-eyebrow">Banco de talentos</span>
+          <h1>Vem fazer parte da família Davi.</h1>
+          <p>
+            A gente cresceu porque tem gente boa fazendo sorvete todo dia. Se você quer trabalhar num lugar com cara de família, manda seu currículo.
+          </p>
+          <a class="dv-botao dv-botao--citrus" href="#form-curriculo" id="scroll-to-curriculo">
+            Enviar currículo <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <div class="founders-quote__photo" style="border-radius: 26px 110px 110px 18px; min-height: 300px;">
+          <div class="founders-quote__photo-tag">
+            <span class="dv-i dv-i--factory" style="font-size: 28px; margin-bottom: 10px;" aria-hidden="true"></span><br />
+            Espaço reservado para foto real da equipe uniformizada na fábrica em Franca (sessão fotográfica prevista).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COMO É TRABALHAR AQUI -->
+    <section class="sec sec--creme">
+      <div class="dv-container">
+        <div class="steps-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--storefront"></span></span>
+            <h3>Empresa familiar de verdade</h3>
+            <p>Ambiente acolhedor, relação próxima e gente que cuida do trabalho e de quem faz parte dele.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--snowflake"></span></span>
+            <h3>Tradição de mais de 30 anos</h3>
+            <p>História sólida em Franca e presença cada vez maior no interior de São Paulo e Minas Gerais.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--picole"></span></span>
+            <h3>Espaço pra aprender e crescer</h3>
+            <p>Oportunidades em produção, logística, vendas e administrativo acompanhando o ritmo da fábrica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FORMULÁRIO DE CANDIDATURA -->
+    <section class="sec" id="form-curriculo">
+      <div class="dv-container" style="max-width: 780px;">
+        <div class="form-card" id="trabalhe-form-wrap">
+          <span class="dv-eyebrow">Envie sua candidatura</span>
+          <h2 class="sec__title" style="font-size: 34px; margin-bottom: 22px;">Cadastre seu currículo</h2>
+
+          <form id="trabalhe-form" novalidate>
+            <div class="form-grid">
+              <label class="dv-campo">
+                <span>Nome completo *</span>
+                <input type="text" name="nome" required placeholder="Seu nome completo" autocomplete="name" />
+              </label>
+
+              <label class="dv-campo">
+                <span>E-mail *</span>
+                <input type="email" name="email" required placeholder="voce@email.com" autocomplete="email" />
+              </label>
+
+              <label class="dv-campo">
+                <span>WhatsApp *</span>
+                <input type="tel" name="whatsapp" required data-mask="phone" placeholder="(16) 99999-9999" inputmode="tel" />
+              </label>
+
+              <label class="dv-campo">
+                <span>Cidade / UF *</span>
+                <input type="text" name="cidade" required placeholder="Ex.: Franca / SP" />
+              </label>
+
+              <label class="dv-campo dv-campo--lista form-grid__full">
+                <span>Área de interesse *</span>
+                <select name="area" required>
+                  <option value="">Selecione...</option>
+                  <option value="Produção">Produção</option>
+                  <option value="Logística e entregas">Logística e entregas</option>
+                  <option value="Vendas">Vendas</option>
+                  <option value="Administrativo">Administrativo</option>
+                  <option value="Outra">Outra</option>
+                </select>
+                <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
+              </label>
+
+              <label class="dv-campo form-grid__full">
+                <span>Conte um pouco sobre você (opcional)</span>
+                <textarea name="sobre" placeholder="Suas experiências, disponibilidade ou área em que gosta de atuar."></textarea>
+              </label>
+
+              <div class="dv-campo form-grid__full">
+                <span>Currículo (PDF ou DOC, até 5 MB) *</span>
+                <label class="file-drop" for="curriculo-file">
+                  <span class="dv-i dv-i--envelope-simple" style="font-size: 26px; color: var(--morango);" aria-hidden="true"></span>
+                  <strong id="file-drop-label">Clique para selecionar seu currículo</strong>
+                  <small class="dv-ajuda">Formatos aceitos: .pdf, .doc, .docx · Tamanho máximo: 5 MB</small>
+                  <input type="file" id="curriculo-file" name="curriculo" accept=".pdf,.doc,.docx" required />
+                </label>
+              </div>
+
+              <div class="form-grid__full">
+                <label class="dv-aceite">
+                  <input type="checkbox" name="aceite" required />
+                  <span>
+                    Li e aceito a <a href="./privacidade.html">Política de Privacidade</a> e concordo que meu currículo fique guardado por até <strong>12 meses</strong> no banco de talentos da Sorvetes Davi.
+                  </span>
+                </label>
+              </div>
+
+              <div class="form-grid__full">
+                <button type="submit" class="dv-botao" style="width: 100%;">
+                  Enviar candidatura <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div class="dv-mensagem" id="trabalhe-success" hidden style="background: var(--neve);">
+            <img src="./assets/davizinho/davizinho-feliz.webp" alt="Davizinho feliz" />
+            <div>
+              <h3>Currículo recebido!</h3>
+              <p>Obrigado pelo interesse em fazer parte da família Davi. Se surgir uma vaga com o seu perfil, a gente entra em contato.</p>
+              <a class="dv-botao" href="./index.html">Voltar para o início</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="./js/pages/trabalhe-conosco.js"></script>
+</body>
+</html>

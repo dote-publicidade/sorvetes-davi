@@ -1,0 +1,158 @@
+/* Sorvetes Davi — Tokens oficiais do Design System (Stylesheet + decisões consolidadas) */
+
+@font-face {
+  font-family: "Ackbar PT";
+  src: url("../assets/fonts/AckbarPT-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url("../assets/fonts/Quicksand-Variable.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paleta oficial (Stylesheet) */
+  --morango: #C51718;
+  --morango-escuro: #9C0F12;
+  --morango-vivo: #D61F1F;
+  --cacau: #532B1E;
+  --cacau-escuro: #3A1C13;
+  --cacau-suave: #80594B;
+  --neve: #FFF8F5;
+  --creme: #F6EFD7;
+  --gelo: #E9E4E3;
+  --branco: #FFFFFF;
+  --ceu-azul: #8BE8FF;
+  --ceu-azul-suave: #B8F1FE;
+  --melao: #FFFD5C;
+  --citrus: #C6D85E;
+  --citrus-escuro: #B1C446;
+  --acai: #4B1D3F;
+  --acai-vivo: #672755;
+
+  /* Cores dos rótulos por sabor (fundo) */
+  --sabor-abacaxi: #FFD22E;
+  --sabor-abacaxi-frances: #F4BE3A;
+  --sabor-abacaxi-suico: #F5C71F;
+  --sabor-acai: #4B1D3F;
+  --sabor-acai-iogurte: #E9C9E2;
+  --sabor-acai-leitinho: #D9B4D0;
+  --sabor-acai-morango: #8C1440;
+  --sabor-acai-trufado: #33122A;
+  --sabor-ameixa: #5B2A4A;
+  --sabor-brigadeiro: #3F1D12;
+  --sabor-ceu-azul: #1B6E9C;
+  --sabor-chiclete: #B8286F;
+  --sabor-chocolate: #F0CFAE;
+  --sabor-chocolate-branco: #F3DFA2;
+  --sabor-chocolate-avela: #E8BC86;
+  --sabor-chocolate-maltado: #F2B24C;
+  --sabor-coco-branco: #6FD0E8;
+  --sabor-coco-queimado: #E9B878;
+  --sabor-coco-supremo: #2E7A8C;
+  --sabor-cookies: #3A6C8C;
+  --sabor-creme: #F2C85B;
+  --sabor-dois-amores: #5A2E1C;
+  --sabor-flocos: #A9DCEB;
+  --sabor-goiaba: #B7353C;
+  --sabor-groselha: #A80F2E;
+  --sabor-leite-condensado: #F5C24A;
+  --sabor-leitinho: #F5C94E;
+  --sabor-leitinho-morango: #C23655;
+  --sabor-leitinho-trufado: #F7D67A;
+  --sabor-limao: #C6D85E;
+  --sabor-limao-suico: #4A7A16;
+  --sabor-maracuja: #F5A81C;
+  --sabor-menta: #1F7A63;
+  --sabor-milho-verde: #F0B41E;
+  --sabor-morango: #A8122C;
+  --sabor-mousse-limao: #A9C93C;
+  --sabor-mousse-maracuja: #FFC23D;
+  --sabor-napolitano: #F3B9BE;
+  --sabor-nobresco: #2B2523;
+  --sabor-passas-ao-rum: #6A3A1E;
+  --sabor-pistache: #4F7A2A;
+  --sabor-rochedo: #DDA64B;
+  --sabor-skimo: #F4E3C4;
+  --sabor-tentacao: #8E1B2E;
+  --sabor-uva: #4A2470;
+
+  /* Cores da massa do produto por sabor */
+  --massa-abacaxi: #FFFBE0;
+  --massa-abacaxi-frances: #FFF0C2;
+  --massa-abacaxi-suico: #FFFBE6;
+  --massa-acai: #7B3A6B;
+  --massa-acai-iogurte: #6B2F5B;
+  --massa-acai-leitinho: #5F2852;
+  --massa-acai-morango: #E0607F;
+  --massa-acai-trufado: #8A4F78;
+  --massa-ameixa: #C88FA9;
+  --massa-brigadeiro: #7A4830;
+  --massa-ceu-azul: #8BE8FF;
+  --massa-chiclete: #FFA9D0;
+  --massa-chocolate: #6B3A22;
+  --massa-chocolate-branco: #FFF9E6;
+  --massa-chocolate-avela: #8A5230;
+  --massa-chocolate-maltado: #9A6238;
+  --massa-coco-branco: #FFFFFF;
+  --massa-coco-queimado: #FFF1D6;
+  --massa-coco-supremo: #FFFFFF;
+  --massa-cookies: #F0E6D4;
+  --massa-creme: #FFF2CC;
+  --massa-dois-amores: #FFF0D2;
+  --massa-flocos: #FBF4E8;
+  --massa-goiaba: #F58F86;
+  --massa-groselha: #F2405F;
+  --massa-leite-condensado: #FFF6DC;
+  --massa-leitinho: #FFFDF2;
+  --massa-leitinho-morango: #FFE9E6;
+  --massa-leitinho-trufado: #FFF7E3;
+  --massa-limao: #F1F7C8;
+  --massa-limao-suico: #EAF4C0;
+  --massa-maracuja: #FFD75E;
+  --massa-menta: #A9EBD3;
+  --massa-milho-verde: #FFEC94;
+  --massa-morango: #F27E92;
+  --massa-mousse-limao: #FBFDE8;
+  --massa-mousse-maracuja: #FFEFB8;
+  --massa-napolitano: #6B3A22;
+  --massa-nobresco: #EFE8DF;
+  --massa-passas-ao-rum: #F3DDB0;
+  --massa-pistache: #CFE39A;
+  --massa-rochedo: #6A3D22;
+  --massa-skimo: #47261A;
+  --massa-tentacao: #F7C9C4;
+  --massa-uva: #A678D6;
+
+  /* Espaçamento e raios */
+  --espaco-1: 4px;
+  --espaco-2: 8px;
+  --espaco-3: 16px;
+  --espaco-4: 24px;
+  --espaco-5: 40px;
+  --espaco-6: 64px;
+  --espaco-7: 96px;
+  --raio-campo: 14px;
+  --raio-bloco: 28px;
+  --raio-capsula: 999px;
+  --raio-d-canto: 40%;
+  --raio-d-base: 10%;
+  --raio-d-pe: 5%;
+  --angulo-campanha: -7deg;
+
+  /* Tipografia (Figma: Ackbar PT + Fredoka, fallback Quicksand local) */
+  --font-display: "Ackbar PT", "Arial Black", sans-serif;
+  --font-texto: "Fredoka", "Quicksand", "Trebuchet MS", sans-serif;
+
+  /* Layout */
+  --max-largura: 1320px;
+  --header-altura: 102px;
+  --sombra-suave: 0 10px 30px rgba(83, 43, 30, 0.08);
+  --sombra-card: 0 18px 42px rgba(83, 43, 30, 0.12);
+}

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorvetes Davi — Faça a vida valer a pena!</title>
+  <meta name="description" content="Picolés, sorvetes e açaís feitos em Franca (SP) há mais de 30 anos pela mesma família. Conheça os 62 sabores e encontre a Davi pertinho de você." />
+  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/home-figma.css" />
+</head>
+<body>
+  <div data-partial="header"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- 1 & 2. BANNER ANIMADO (3 VARIANTES SMART ANIMATE) + FAIXA MELÃO INCLINADA -->
+    <div class="fg-hero-bundle">
+      <section class="fg-banner" id="fg-banner" data-variant="0" aria-label="Destaques Sorvetes Davi">
+        <div class="fg-banner__stage">
+          <div class="fg-banner__glow" aria-hidden="true">
+            <img src="./assets/figma/hero-glow.svg" alt="" />
+          </div>
+
+          <div class="fg-banner__d-wrap" aria-hidden="true">
+            <div class="fg-banner__d-rot">
+              <img class="fg-banner__d-img is-active" data-d-variant="0" src="./assets/figma/hero-d-sorvetes.svg" alt="" />
+              <img class="fg-banner__d-img" data-d-variant="1" src="./assets/figma/hero-d-picoles.svg" alt="" />
+              <img class="fg-banner__d-img" data-d-variant="2" src="./assets/figma/hero-d-acai.svg" alt="" />
+            </div>
+          </div>
+
+          <div class="fg-banner__products" id="fg-banner-products">
+            <div class="fg-banner__prod fg-banner__prod--sorvetes is-active" data-prod="0">
+              <img src="./assets/figma/hero-sorvetes.png" alt="Potes de sorvete cremoso de chocolate e morango Sorvetes Davi" />
+            </div>
+            <div class="fg-banner__prod fg-banner__prod--picoles is-queued" data-prod="1">
+              <img src="./assets/figma/hero-picoles.png" alt="Picolés coloridos de frutas com respingos frescos Sorvetes Davi" />
+            </div>
+            <div class="fg-banner__prod fg-banner__prod--acai is-exiting" data-prod="2">
+              <img src="./assets/figma/hero-acai.png" alt="Pote de açaí cremoso gelado com colher e frutas Sorvetes Davi" />
+            </div>
+          </div>
+
+          <div class="fg-banner__copy">
+            <h1 class="fg-banner__title">Faça a vida<br />valer a pena</h1>
+            <p class="fg-banner__sub">
+              Picolés, sorvetes e açaís feitos em Franca há mais de 30 anos, pela mesma família.
+            </p>
+            <div class="fg-banner__ctas">
+              <a class="fg-btn fg-btn--primary" id="fg-banner-cta" href="./produtos.html?categoria=sorvetes">
+                Conheça os sabores
+              </a>
+              <a class="fg-btn fg-btn--secondary" href="./onde-encontrar.html">
+                Onde encontrar
+              </a>
+            </div>
+            <div class="fg-banner__dots" role="tablist" aria-label="Alternar destaque do banner">
+              <button type="button" class="fg-banner__dot" role="tab" aria-label="Ver Sorvetes" aria-selected="true" data-banner-dot="0"></button>
+              <button type="button" class="fg-banner__dot" role="tab" aria-label="Ver Picolés" aria-selected="false" data-banner-dot="1"></button>
+              <button type="button" class="fg-banner__dot" role="tab" aria-label="Ver Açaí" aria-selected="false" data-banner-dot="2"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. FAIXA DE SABORES INCLINADA (-1deg) -->
+      <div class="fg-marquee-outer" aria-label="Sabores Sorvetes Davi">
+        <div class="fg-marquee">
+          <div class="fg-marquee__track" id="fg-marquee-track">
+            <ul>
+              <li><span>Mousse de Maracujá</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Rochedo</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Coco Queimado</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Leitinho Trufado</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Pistache</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Milho Verde</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Passas ao Rum</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Açaí Trufado</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Céu Azul</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Brigadeiro</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Abacaxi Suíço</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+              <li><span>Skimo</span><img class="fg-marquee__sep" src="./assets/figma/marquee-popsicle.svg" alt="" width="11" height="25" aria-hidden="true" /></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. QUAL É A BOA DE HOJE? (TIPOS DE SORVETE) -->
+    <section class="fg-tipos">
+      <div class="dv-container">
+        <div class="fg-tipos__head reveal">
+          <div>
+            <p class="fg-tipos__eyebrow">CADA VONTADE TEM SEU SABOR</p>
+            <h2 class="fg-tipos__title">Qual é a boa<br />de hoje?</h2>
+          </div>
+          <p class="fg-tipos__sub">
+            No palito, na colher ou direto do pote.<br />
+            Tem um jeito Davi de deixar o seu dia mais gostoso
+          </p>
+        </div>
+
+        <div class="fg-tipos__grid">
+          <a class="fg-tipo-card fg-tipo-card--picoles reveal" href="./produtos.html?categoria=picoles">
+            <div class="fg-tipo-card__d">
+              <img src="./assets/figma/tipo-d-picoles.svg" alt="" aria-hidden="true" />
+            </div>
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--1" src="./assets/figma/spark-picoles-1.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--2" src="./assets/figma/spark-picoles-2.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__prod" src="./assets/figma/tipo-picoles.png" alt="Picolés Sorvetes Davi de Abacaxi, Chocolate e Groselha" loading="lazy" />
+            <div class="fg-tipo-card__badge" aria-hidden="true">
+              <img src="./assets/figma/badge-picoles.svg" alt="" />
+              <span>PARA<br />REFRESCAR<br />O DIA</span>
+            </div>
+            <div class="fg-tipo-card__caption">
+              <h3>Picolés</h3>
+              <p>Fruta, cremosidade e aquele primeiro sorriso</p>
+            </div>
+          </a>
+
+          <a class="fg-tipo-card fg-tipo-card--sorvetes reveal" href="./produtos.html?categoria=sorvetes">
+            <div class="fg-tipo-card__d">
+              <img src="./assets/figma/tipo-d-sorvetes.svg" alt="" aria-hidden="true" />
+            </div>
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--1" src="./assets/figma/spark-sorvetes-1.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--2" src="./assets/figma/spark-sorvetes-2.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__prod" src="./assets/figma/tipo-sorvetes.png" alt="Potes de Sorvete Sorvetes Davi de Abacaxi, Leitinho Trufado e Morango" loading="lazy" />
+            <div class="fg-tipo-card__badge" aria-hidden="true">
+              <img src="./assets/figma/badge-sorvetes.svg" alt="" />
+              <span>PARA<br />DIVIDIR BONS<br />MOMENTOS</span>
+            </div>
+            <div class="fg-tipo-card__caption">
+              <h3>Sorvetes</h3>
+              <p>Um pote cheio de motivos pra reunir a família</p>
+            </div>
+          </a>
+
+          <a class="fg-tipo-card fg-tipo-card--acai reveal" href="./produtos.html?categoria=acai">
+            <div class="fg-tipo-card__d">
+              <img src="./assets/figma/tipo-d-acai.svg" alt="" aria-hidden="true" />
+            </div>
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--1" src="./assets/figma/spark-acai-1.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__spark fg-tipo-card__spark--2" src="./assets/figma/spark-acai-2.svg" alt="" aria-hidden="true" />
+            <img class="fg-tipo-card__prod" src="./assets/figma/tipo-acai.png" alt="Pote de Açaí Sorvetes Davi com tigela e colher" loading="lazy" />
+            <div class="fg-tipo-card__badge" aria-hidden="true">
+              <img src="./assets/figma/badge-acai.svg" alt="" />
+              <span>PARA<br />CURTIR DO<br />SEU JEITO</span>
+            </div>
+            <div class="fg-tipo-card__caption">
+              <h3>Açaí</h3>
+              <p>Seu momento, sua colher, sua combinação</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TUDO COMEÇOU COM DAVI E ROSELI -->
+    <section class="fg-casal">
+      <div class="dv-container fg-casal__grid">
+        <div class="fg-casal__photo reveal">
+          <img src="./assets/figma/davi-roseli.png" alt="Davi e Roseli segurando potes de Sorvetes Davi" loading="lazy" />
+        </div>
+
+        <div class="fg-casal__copy reveal">
+          <h2>Tudo começou<br />com Davi<br />e Roseli.</h2>
+          <p>
+            Há mais de 30 anos, em Franca, Davi e Roseli começaram a fazer sorvete do jeito que se faz pra família. A receita foi passando de mão em mão, a família cresceu e, em 2016, a Davi chegou ao atacado. O jeito de fazer continua o mesmo.
+          </p>
+          <a class="fg-btn fg-btn--outline-cacau" href="./quem-somos.html">
+            Conheça nossa história
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NÚMEROS (FAIXA MORANGO) -->
+    <section class="fg-numeros" aria-label="Números da Sorvetes Davi">
+      <dl class="fg-numeros__grid">
+        <div class="fg-numeros__item">
+          <dt>anos de tradição</dt>
+          <dd data-counter="30" data-suffix="+">30+</dd>
+        </div>
+        <div class="fg-numeros__item">
+          <dt>pontos de revenda</dt>
+          <dd data-counter="200" data-suffix="+">200+</dd>
+        </div>
+        <div class="fg-numeros__item">
+          <dt>cidades em SP e MG</dt>
+          <dd data-counter="35" data-suffix="+">35+</dd>
+        </div>
+        <div class="fg-numeros__item">
+          <dt>sabores e variações</dt>
+          <dd data-counter="60" data-suffix="+">60+</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 6. BOLA OU PALITO + CARROSSEL DE SABORES -->
+    <section class="fg-sabores">
+      <div class="dv-container">
+        <div class="fg-sabores__top reveal">
+          <h2 class="fg-bola-lockup" aria-label="Bola ou Palito">
+            <span class="fg-bola-lockup__row1">
+              <span>B</span>
+              <img class="fg-bola-lockup__bola" src="./assets/figma/bola.png" alt="" aria-hidden="true" />
+              <span>LA</span>
+              <span class="fg-bola-lockup__ou">ou</span>
+            </span>
+            <span class="fg-bola-lockup__row2">
+              <span>PAL</span>
+              <img class="fg-bola-lockup__palito" src="./assets/figma/palito.png" alt="" aria-hidden="true" />
+              <span>TO</span>
+            </span>
+          </h2>
+
+          <div class="fg-sabores__aside">
+            <p>Uma amostra das cores e sabores que saem das nossas geladeiras todo dia.</p>
+            <a class="fg-btn fg-btn--morango" href="./produtos.html">
+              Veja todos os sabores
+            </a>
+          </div>
+        </div>
+
+        <div class="fg-carousel-wrap">
+          <button type="button" class="fg-carousel-arrow" id="fg-carousel-prev" aria-label="Sabores anteriores">
+            <img src="./assets/figma/arrow-circle-left.svg" alt="" width="32" height="32" />
+          </button>
+
+          <div class="fg-carousel" id="fg-carousel" aria-label="Carrossel de sabores em destaque">
+            <a class="fg-sabor-card" href="./produto.html?categoria=picoles&sabor=abacaxi">
+              <div class="fg-sabor-card__stage">
+                <img class="fg-sabor-card__d-svg" src="./assets/figma/card-d-amarelo.svg" alt="" aria-hidden="true" />
+                <img class="fg-sabor-card__img" src="./assets/figma/card-picole-abacaxi.png" alt="Picolé de Abacaxi" loading="lazy" />
+              </div>
+              <strong>Picolé de Abacaxi</strong>
+            </a>
+
+            <a class="fg-sabor-card" href="./produto.html?categoria=sorvetes&sabor=tentacao">
+              <div class="fg-sabor-card__stage">
+                <img class="fg-sabor-card__d-svg" src="./assets/figma/card-d-rosa.svg" alt="" aria-hidden="true" />
+                <img class="fg-sabor-card__img" src="./assets/figma/card-tentacao-2l.png" alt="Tentação 2L" loading="lazy" />
+              </div>
+              <strong>Tentação 2L</strong>
+            </a>
+            <!-- Cards adicionais do portfólio são anexados por js/pages/home.js -->
+          </div>
+
+          <button type="button" class="fg-carousel-arrow" id="fg-carousel-next" aria-label="Próximos sabores">
+            <img src="./assets/figma/arrow-circle-right.svg" alt="" width="32" height="32" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TEM DAVI PERTINHO DE VOCÊ (MAPA VETORIAL SP + MG + FREEZER) -->
+    <section class="fg-mapa-sec">
+      <div class="fg-mapa-bg" aria-hidden="true">
+        <div class="fg-mapa-canvas">
+          <img class="fg-mapa-sp" src="./assets/figma/mapa-sp.svg" alt="" />
+          <img class="fg-mapa-mg" src="./assets/figma/mapa-mg.svg" alt="" />
+
+          <span class="fg-mapa-state" style="left: 83.3%; top: 12.4%;">Minas Gerais</span>
+          <span class="fg-mapa-state" style="left: 63%; top: 82.4%;">São Paulo</span>
+
+          <div class="fg-mapa-pin fg-mapa-pin--franca" style="left: 68.7%; top: 36.2%;">
+            <img src="./assets/figma/pin-franca.svg" alt="" />
+            <span>Franca</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 68.3%; top: 23.8%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Pedregulho</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 69.8%; top: 14.6%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Rifaina</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 75.5%; top: 43.1%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Capetinga</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 78.2%; top: 39.9%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Cássia</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 83.4%; top: 48.6%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Passos</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 60.2%; top: 41.4%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>São Joaquim da Barra</span>
+          </div>
+          <div class="fg-mapa-pin" style="left: 59.3%; top: 64.2%;">
+            <img src="./assets/figma/pin-cidade.svg" alt="" />
+            <span>Pontal</span>
+          </div>
+        </div>
+
+        <img
+          class="fg-mapa__freezer reveal"
+          src="./assets/figma/freezer.png"
+          alt="Freezer Sorvetes Davi Bola ou Palito"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="dv-container fg-mapa__inner">
+        <div class="fg-mapa__copy reveal">
+          <h2>Tem Davi<br />Pertinho<br />de você</h2>
+          <p>
+            São mais de 200 pontos de venda em mais de 35 cidades de São Paulo e Minas Gerais. Encontre o mais perto.
+          </p>
+          <a class="fg-btn fg-btn--morango" href="./onde-encontrar.html">
+            Ver pontos de venda
+          </a>
+          <p class="fg-mapa__nota">
+            Nossa loja fica junto da fábrica, em Franca.<br />
+            Abre todos os dias, das 9h30 às 19h.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LEVE A DAVI PARA O SEU NEGÓCIO (CACAU + CALDA ONDULADA + LINHA COMPLETA) -->
+    <section class="fg-revendedor dv-padrao dv-escuro">
+      <img class="fg-revendedor__onda" src="./assets/figma/calda-onda.svg" alt="" aria-hidden="true" />
+
+      <div class="dv-container fg-revendedor__grid">
+        <div class="fg-revendedor__img reveal">
+          <img
+            src="./assets/figma/linha-completa.png"
+            alt="Linha completa de sorvetes, potes e picolés Sorvetes Davi"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="fg-revendedor__copy reveal">
+          <h2>Leve a Davi para o seu negócio.</h2>
+          <p>
+            Mais de 200 comércios já vendem Davi. Conte com um portfólio completo de picolés, sorvetes e açaís e com o atendimento de quem conhece o produto de perto.
+          </p>
+          <a class="fg-btn fg-btn--morango" href="./seja-um-revendedor.html">
+            Quero ser revendedor
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. REDES SOCIAIS (5 FOTOS VERTICAIS) -->
+    <section class="fg-social">
+      <div class="dv-container">
+        <div class="fg-social__head reveal">
+          <h2>A vida fica mais gostosa<br />quando a gente compartilha.</h2>
+          <a class="fg-btn fg-btn--outline-cacau" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer">
+            <img class="fg-social__btn-icon" src="./assets/figma/icon-instagram.svg" alt="" width="22" height="22" aria-hidden="true" />
+            <span>@sorvetes.davi</span>
+          </a>
+        </div>
+
+        <div class="fg-social__grid">
+          <a class="fg-social__card reveal" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer" aria-label="Picolé de Goiaba Sorvetes Davi">
+            <img src="./assets/figma/insta-1.png" alt="Picolé de Goiaba Sorvetes Davi" loading="lazy" />
+          </a>
+          <a class="fg-social__card reveal" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer" aria-label="Nova embalagem Leitinho Trufado com o Davizinho">
+            <img src="./assets/figma/insta-2.png" alt="Nova embalagem Leitinho Trufado com o Davizinho" loading="lazy" />
+          </a>
+          <a class="fg-social__card reveal" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer" aria-label="Sabadou com S de sorvete Sorvetes Davi">
+            <img src="./assets/figma/insta-3.png" alt="Sabadou com S de sorvete Sorvetes Davi" loading="lazy" />
+          </a>
+          <a class="fg-social__card reveal" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer" aria-label="Casquinha cremosa de sorvete de morango">
+            <img src="./assets/figma/insta-4.png" alt="Casquinha cremosa de sorvete de morango" loading="lazy" />
+          </a>
+          <a class="fg-social__card reveal" href="https://instagram.com/sorvetes.davi" target="_blank" rel="noopener noreferrer" aria-label="Momento em família saboreando Leitinho Trufado">
+            <img src="./assets/figma/insta-5.png" alt="Momento em família saboreando Leitinho Trufado" loading="lazy" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script src="./js/components/embalagem.js"></script>
+  <script type="module" src="./js/pages/home.js"></script>
+</body>
+</html>

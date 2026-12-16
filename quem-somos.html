@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quem somos — Sorvetes Davi</title>
+  <meta name="description" content="Conheça a história de Davi e Roseli, a trajetória familiar em Franca há mais de 30 anos, missão, visão, valores e bastidores da fábrica Sorvetes Davi." />
+  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/quem-somos-figma.css" />
+</head>
+<body>
+  <div data-partial="header"></div>
+
+  <main id="conteudo-principal" class="page-offset" tabindex="-1">
+    <!-- 1. ABERTURA (NEVE + D CREME + DAVI E ROSELI) -->
+    <section class="qs-hero">
+      <div class="dv-container qs-hero__grid">
+        <div class="qs-hero__copy reveal">
+          <h1>Uma família que faz sorvete há mais de 30 anos.</h1>
+          <p>
+            A Davi nasceu em Franca, numa pequena sorveteria no bairro onde Davi e Roseli moravam. De lá pra cá, muita coisa cresceu: a fábrica, a equipe, o número de sabores. O cuidado com cada picolé continua igualzinho.
+          </p>
+        </div>
+
+        <div class="qs-hero__visual reveal">
+          <img class="qs-hero__d" src="./assets/figma/qs-hero-d.svg" alt="" width="580" height="612" aria-hidden="true" />
+          <img class="qs-hero__photo" src="./assets/figma/davi-roseli.png" alt="Davi e Roseli segurando potes de Sorvetes Davi" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NOSSA HISTÓRIA (DAVIZINHO STICKY + LINHA DO TEMPO COM PICOLÉ NO SCROLL) -->
+    <section class="qs-historia">
+      <div class="dv-container qs-historia__layout">
+        <aside class="qs-historia__sticky-col">
+          <div class="qs-historia__sticky">
+            <h2>Nossa história</h2>
+            <p>De uma sorveteria de bairro a mais de 200 pontos de venda, sem mudar o jeito de fazer.</p>
+            <img
+              class="qs-historia__davizinho"
+              src="./assets/figma/qs-davizinho-sorvete.png"
+              alt="Davizinho sorrindo com uma casquinha de sorvete"
+              loading="lazy"
+            />
+          </div>
+        </aside>
+
+        <div class="qs-timeline" id="qs-timeline">
+          <div class="qs-timeline__rail" aria-hidden="true">
+            <div class="qs-timeline__fill" id="qs-timeline-fill"></div>
+            <img
+              class="qs-timeline__picole"
+              id="qs-timeline-picole"
+              src="./assets/figma/qs-picole-scroll.png"
+              alt=""
+              width="79"
+              height="184"
+            />
+          </div>
+
+          <div class="qs-timeline__items">
+            <article class="qs-step reveal">
+              <div class="qs-step__media">
+                <img src="./assets/figma/qs-timeline-foto.png" alt="Sorveteria de bairro em Franca" loading="lazy" />
+              </div>
+              <div class="qs-step__spacer" aria-hidden="true"></div>
+              <div class="qs-step__text">
+                <span class="qs-step__label">Fundação</span>
+                <h3>Uma pequena sorveteria de bairro em Franca</h3>
+                <p>Davi e Roseli começam a fazer sorvete em Franca, unindo receitas de casa, técnicas artesanais e muita dedicação para conquistar os primeiros vizinhos e clientes.</p>
+              </div>
+            </article>
+
+            <article class="qs-step reveal">
+              <div class="qs-step__media">
+                <img src="./assets/figma/qs-timeline-foto.png" alt="Clientes saboreando Sorvetes Davi" loading="lazy" />
+              </div>
+              <div class="qs-step__spacer" aria-hidden="true"></div>
+              <div class="qs-step__text">
+                <span class="qs-step__label">Crescimento familiar</span>
+                <h3>O sabor ganha a cidade</h3>
+                <p>A receita passa de mão em mão, a família cresce junto com a produção e a Sorvetes Davi vira presença garantida nas sobremesas de domingo e nos dias quentes da região.</p>
+              </div>
+            </article>
+
+            <article class="qs-step reveal">
+              <div class="qs-step__media">
+                <img src="./assets/figma/qs-timeline-foto.png" alt="Estrutura própria de fábrica em Franca" loading="lazy" />
+              </div>
+              <div class="qs-step__spacer" aria-hidden="true"></div>
+              <div class="qs-step__text">
+                <span class="qs-step__label">Estrutura de fábrica</span>
+                <h3>Da sorveteria à indústria própria</h3>
+                <p>Sem abrir mão do cuidado artesanal, a produção ganha estrutura própria de fábrica em Franca, mantendo o mesmo carinho em cada lote de picolé, sorvete e açaí.</p>
+              </div>
+            </article>
+
+            <article class="qs-step reveal">
+              <div class="qs-step__media">
+                <img src="./assets/figma/qs-timeline-foto.png" alt="Expansão para o mercado atacadista em 2016" loading="lazy" />
+              </div>
+              <div class="qs-step__spacer" aria-hidden="true"></div>
+              <div class="qs-step__text">
+                <span class="qs-step__label">2016</span>
+                <h3>A chegada ao mercado atacadista</h3>
+                <p>Em 2016, a Davi expande para o atacado e passa a abastecer sorveterias, padarias, mercados e comércios parceiros com portfólio completo e atendimento de perto.</p>
+              </div>
+            </article>
+
+            <article class="qs-step reveal">
+              <div class="qs-step__media">
+                <img src="./assets/figma/qs-timeline-foto.png" alt="Mais de 200 pontos de venda em SP e MG" loading="lazy" />
+              </div>
+              <div class="qs-step__spacer" aria-hidden="true"></div>
+              <div class="qs-step__text">
+                <span class="qs-step__label">Hoje</span>
+                <h3>Mais de 200 pontos em 35+ cidades de SP e MG</h3>
+                <p>São 62 sabores e variações levando alegria e refrescância para famílias do interior paulista e mineiro — com a mesma essência desde o primeiro dia.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CITAÇÃO DOS FUNDADORES (FULL-BLEED FÁBRICA + D CÉU AZUL) -->
+    <section class="qs-citacao">
+      <img
+        class="qs-citacao__bg"
+        src="./assets/figma/qs-fundadores-fabrica.png"
+        alt="Davi e Roseli uniformizados dentro da fábrica da Sorvetes Davi"
+        loading="lazy"
+      />
+      <div class="dv-container qs-citacao__inner">
+        <div class="qs-citacao__card reveal">
+          <img class="qs-citacao__d" src="./assets/figma/qs-citacao-d-azul.svg" alt="" width="534" height="563" aria-hidden="true" />
+          <blockquote>“A gente faz sorvete do jeito que faria pra nossa família.”</blockquote>
+          <cite>Davi e Roseli, fundadores</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MISSÃO, VISÃO E VALORES -->
+    <section class="qs-mvv">
+      <div class="dv-container qs-mvv__layout">
+        <h2 class="qs-mvv__title reveal">Missão, visão e valores.</h2>
+
+        <div class="qs-mvv__cards">
+          <article class="qs-mvv__card reveal">
+            <h3>Missão</h3>
+            <p>Levar sorvete gostoso e bem feito para perto das pessoas, do jeito que a gente faz desde o começo.</p>
+          </article>
+
+          <article class="qs-mvv__card reveal">
+            <h3>Visão</h3>
+            <p>Ser a marca de sorvete preferida das famílias do interior de São Paulo e de Minas Gerais.</p>
+          </article>
+
+          <div class="qs-mvv__valores reveal">
+            <div class="qs-valor-row">
+              <span class="qs-valor-row__badge" aria-hidden="true">
+                <img src="./assets/figma/qs-icon-snowflake.svg" alt="" width="29" height="29" />
+              </span>
+              <div class="qs-valor-row__text">
+                <span class="qs-valor-row__name">Tradição</span>
+                <span class="qs-valor-row__desc">A receita muda de sabor, nunca de cuidado.</span>
+              </div>
+            </div>
+
+            <div class="qs-valor-row">
+              <span class="qs-valor-row__badge" aria-hidden="true">
+                <img src="./assets/figma/qs-icon-snowflake.svg" alt="" width="29" height="29" />
+              </span>
+              <div class="qs-valor-row__text">
+                <span class="qs-valor-row__name">Qualidade</span>
+                <span class="qs-valor-row__desc">Ingrediente bom e processo caprichado em cada lote.</span>
+              </div>
+            </div>
+
+            <div class="qs-valor-row">
+              <span class="qs-valor-row__badge" aria-hidden="true">
+                <img src="./assets/figma/qs-icon-snowflake.svg" alt="" width="29" height="29" />
+              </span>
+              <div class="qs-valor-row__text">
+                <span class="qs-valor-row__name">Dedicação</span>
+                <span class="qs-valor-row__desc">Gente que acorda cedo pra fazer o seu dia mais gostoso.</span>
+              </div>
+            </div>
+
+            <div class="qs-valor-row">
+              <span class="qs-valor-row__badge" aria-hidden="true">
+                <img src="./assets/figma/qs-icon-snowflake.svg" alt="" width="29" height="29" />
+              </span>
+              <div class="qs-valor-row__text">
+                <span class="qs-valor-row__name">Proximidade</span>
+                <span class="qs-valor-row__desc">Atendimento de quem conhece o cliente pelo nome.</span>
+              </div>
+            </div>
+
+            <div class="qs-valor-row">
+              <span class="qs-valor-row__badge" aria-hidden="true">
+                <img src="./assets/figma/qs-icon-snowflake.svg" alt="" width="29" height="29" />
+              </span>
+              <div class="qs-valor-row__text">
+                <span class="qs-valor-row__name">Família</span>
+                <span class="qs-valor-row__desc">Feito por uma família, pensado pra todas as outras.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DE FRANCA PRO SEU CONGELADOR (ONDA NEVE + MOSAICO FÁBRICA COM LIGHTBOX) -->
+    <section class="qs-bastidores">
+      <img class="qs-bastidores__onda" src="./assets/figma/qs-onda-neve.svg" alt="" width="1440" height="183" aria-hidden="true" />
+
+      <div class="dv-container qs-bastidores__inner">
+        <div class="qs-bastidores__head reveal">
+          <h2>De Franca pro seu congelador.</h2>
+          <p>Feito por uma família, pensado pra todas as outras.</p>
+        </div>
+
+        <div class="qs-gallery">
+          <button
+            type="button"
+            class="qs-gallery__tile qs-gallery__tile--main reveal"
+            data-lightbox-src="./assets/figma/qs-fabrica-1.png"
+            data-lightbox-caption="Linha de produção de picolés na fábrica em Franca"
+          >
+            <img src="./assets/figma/qs-fabrica-1.png" alt="Linha de produção de picolés na fábrica em Franca" loading="lazy" />
+          </button>
+
+          <div class="qs-gallery__right">
+            <button
+              type="button"
+              class="qs-gallery__tile reveal"
+              data-lightbox-src="./assets/figma/qs-fabrica-2.png"
+              data-lightbox-caption="Preparo cremoso dos nossos sorvetes de fruta"
+            >
+              <img src="./assets/figma/qs-fabrica-2.png" alt="Preparo cremoso dos nossos sorvetes de fruta" loading="lazy" />
+            </button>
+
+            <button
+              type="button"
+              class="qs-gallery__tile reveal"
+              data-lightbox-src="./assets/figma/qs-fabrica-3.png"
+              data-lightbox-caption="Cuidado manual na embalagem de cada picolé"
+            >
+              <img src="./assets/figma/qs-fabrica-3.png" alt="Cuidado manual na embalagem de cada picolé" loading="lazy" />
+            </button>
+
+            <button
+              type="button"
+              class="qs-gallery__tile reveal"
+              data-lightbox-src="./assets/figma/qs-fabrica-4.png"
+              data-lightbox-caption="Envase dos potes com textura cremosa"
+            >
+              <img src="./assets/figma/qs-fabrica-4.png" alt="Envase dos potes com textura cremosa" loading="lazy" />
+            </button>
+
+            <button
+              type="button"
+              class="qs-gallery__tile reveal"
+              data-lightbox-src="./assets/figma/qs-fabrica-5.png"
+              data-lightbox-caption="Equipe organizando os lotes prontos para entrega"
+            >
+              <img src="./assets/figma/qs-fabrica-5.png" alt="Equipe organizando os lotes prontos para entrega" loading="lazy" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FECHAMENTO CTA (MORANGO) -->
+    <section class="qs-cta dv-padrao dv-escuro">
+      <div class="dv-container">
+        <h2 class="reveal">Agora que você conhece a gente, bora experimentar?</h2>
+        <div class="qs-cta__actions reveal">
+          <a class="qs-btn qs-btn--citrus" href="./produtos.html">Conheça os sabores</a>
+          <a class="qs-btn qs-btn--outline" href="./onde-encontrar.html">Onde encontrar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="./js/pages/quem-somos.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor — Sorvetes Davi</title>
+  <meta name="description" content="Ficha completa do sabor Sorvetes Davi com apresentações, alérgicos, ingredientes, tabela nutricional e conservação." />
+  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+</head>
+<body class="has-sticky-cta">
+  <div data-partial="header"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Estado de sabor não encontrado -->
+    <section class="sec page-offset" id="product-not-found" hidden>
+      <div class="dv-container">
+        <div class="dv-mensagem">
+          <img src="./assets/davizinho/davizinho-triste.webp" alt="Davizinho triste" />
+          <div>
+            <h3>Não encontramos esse sabor.</h3>
+            <p>Ele pode ter mudado de endereço. Volte para o nosso catálogo e escolha entre os 62 sabores da Davi.</p>
+            <a class="dv-botao" href="./produtos.html">Ver catálogo completo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conteúdo da Ficha de Produto -->
+    <div id="product-detail-shell">
+      <section class="product-hero dv-padrao" id="product-hero-banner">
+        <div class="dv-container">
+          <nav class="breadcrumb" aria-label="Navegação estrutural">
+            <a href="./produtos.html" id="bc-root">Produtos</a>
+            <span aria-hidden="true">›</span>
+            <a href="./produtos.html?categoria=picoles" id="bc-cat">Categoria</a>
+            <span aria-hidden="true">›</span>
+            <span aria-current="page" id="bc-name">Sabor</span>
+          </nav>
+
+          <div class="product-hero__grid">
+            <div class="product-stage">
+              <div class="product-stage__d" id="product-stage-d">
+                <div class="product-stage__panel" id="product-view-main"></div>
+                <div class="product-stage__panel" id="product-view-alt" hidden></div>
+              </div>
+
+              <div class="product-view-toggle" role="group" aria-label="Alternar visualização do produto">
+                <button type="button" aria-pressed="true" data-view-mode="main" id="toggle-main-label">Embalagem</button>
+                <button type="button" aria-pressed="false" data-view-mode="alt" id="toggle-alt-label">Textura / Bola</button>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <p class="product-info__eyebrow" id="product-eyebrow"></p>
+              <h1 id="product-title"></h1>
+              <p class="product-info__desc" id="product-desc"></p>
+
+              <div id="product-badge-10l" hidden style="margin-bottom: 14px;">
+                <span class="dv-selo-10l">Disponível exclusivamente em sorveterias · Balde 10 L</span>
+              </div>
+
+              <div class="product-info__chips" id="product-chips" aria-label="Apresentações disponíveis"></div>
+
+              <div id="product-anvisa">
+                <div class="anvisa-seal" role="note" aria-label="Alto em açúcar adicionado">
+                  <div class="anvisa-seal__lupa">
+                    <span class="dv-i dv-i--magnifying-glass" aria-hidden="true"></span>
+                    <span>Alto em</span>
+                  </div>
+                  <div class="anvisa-seal__text">Açúcar<br />adicionado</div>
+                </div>
+              </div>
+
+              <div class="dv-acoes">
+                <a class="dv-botao" href="./onde-encontrar.html">
+                  Onde encontrar <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+                </a>
+                <a class="dv-botao dv-botao--contorno" id="product-sec-cta" href="./produtos.html?categoria=picoles">
+                  Ver outros sabores
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INFORMAÇÕES TÉCNICAS (ALÉRGICOS ABERTO POR PADRÃO) -->
+      <section class="tech-section">
+        <div class="dv-container" style="max-width: 900px;">
+          <div class="tech-note">
+            <span class="dv-i dv-i--warning-circle" style="color: var(--morango); font-size: 20px;" aria-hidden="true"></span>
+            <span>
+              As informações técnicas abaixo seguem o padrão de rotulagem da Sorvetes Davi e passarão por conferência final com os rótulos oficiais antes da publicação definitiva.
+            </span>
+          </div>
+
+          <details class="dv-acordeao" open>
+            <summary>
+              Alérgicos
+              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <div class="allergen-box" id="product-allergens"></div>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Ingredientes
+              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p id="product-ingredients"></p>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Tabela nutricional
+              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p style="margin-bottom: 14px;"><strong>Porção:</strong> <span id="product-portion"></span></p>
+              <div class="nutri-table-wrap">
+                <table class="nutri-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Informação nutricional</th>
+                      <th scope="col">100 g</th>
+                      <th scope="col">Porção</th>
+                      <th scope="col">%VD*</th>
+                    </tr>
+                  </thead>
+                  <tbody id="product-nutri-body"></tbody>
+                </table>
+              </div>
+              <p style="margin-top: 10px; font-size: 13px; color: var(--cacau-suave);">
+                *Percentual de valores diários fornecidos pela porção.
+              </p>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Conservação
+              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p id="product-conservation"></p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- VOCÊ TAMBÉM VAI GOSTAR -->
+      <section class="sec sec--creme">
+        <div class="dv-container">
+          <div class="sec__head">
+            <h2 class="sec__title" style="font-size: clamp(28px, 3.6vw, 44px);">Você também vai gostar</h2>
+            <a class="dv-botao dv-botao--contorno dv-botao--pequeno" id="product-related-link" href="./produtos.html?categoria=picoles">
+              Ver todos
+            </a>
+          </div>
+          <div class="dv-grade" id="product-related-grid"></div>
+        </div>
+      </section>
+
+      <!-- CTA FIXO MOBILE -->
+      <div class="mobile-sticky-cta">
+        <a class="dv-botao" href="./onde-encontrar.html">
+          Onde encontrar este sabor <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script src="./js/components/embalagem.js"></script>
+  <script type="module" src="./js/pages/produto.js"></script>
+</body>
+</html>
