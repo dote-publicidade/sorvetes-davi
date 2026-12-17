@@ -6,6 +6,10 @@ const REAL_PHOTOS = {
     src: "./assets/figma/card-picole-abacaxi.png",
     cls: "pr-card__photo"
   },
+  "sorvetes/abacaxi": {
+    src: "./assets/figma/pd-abacaxi-2l-transparente.png",
+    cls: "pr-card__photo pr-card__photo--pote"
+  },
   "sorvetes/tentacao": {
     src: "./assets/figma/card-tentacao-2l.png",
     cls: "pr-card__photo pr-card__photo--pote"

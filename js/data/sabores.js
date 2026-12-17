@@ -260,6 +260,8 @@ export const SABORES = RAW_SABORES.map((item) => {
     embVolume = "1 L";
   }
 
+  const isAbacaxiSorvete = item.categoria === "sorvetes" && slug === "abacaxi";
+
   return {
     ...item,
     slug,
@@ -273,34 +275,49 @@ export const SABORES = RAW_SABORES.map((item) => {
       : isAcai
         ? "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)"
         : "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
-    ingredientes: isFrutaWater
-      ? `Água filtrada, açúcar, preparo/polpa sabor ${item.nome.toLowerCase()}, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`
-      : isAcai
-        ? `Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor ${item.nome.toLowerCase()}. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`
-        : `Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor ${item.nome.toLowerCase()}, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`,
+    ingredientes: isAbacaxiSorvete
+      ? "água, composto lácteo, açúcar, gordura vegetal, amido de milho hidrolisado, base para gelado comestível (açúcar, maltodextrina, proteína láctea, soro de leite, amido, sal, aromatizante artificial), espessantes: goma guar e goma xantana, estabilizante: carboximetilcelulose sódica, preparado de abacaxi (abacaxi in natura, açúcar, espessante: goma xantana, amido de milho, aroma artificial de abacaxi, conservante: sorbato de potássio, antioxidante: ácido ascórbico, ésteres de mono e diglicerídeos com ácidos graxos), pó saborizante sabor abacaxi (açúcar, amido de milho, regulador de acidez: ácido fumárico, aromatizante artificial, corantes: tartrazina e amarelo crepúsculo), emulsificantes: mono e diglicerídeos de ácidos graxos, sais de ácidos graxos, monoestearato de sorbitana e polissorbato 60."
+      : isFrutaWater
+        ? `Água filtrada, açúcar, preparo/polpa sabor ${item.nome.toLowerCase()}, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`
+        : isAcai
+          ? `Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor ${item.nome.toLowerCase()}. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`
+          : `Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor ${item.nome.toLowerCase()}, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)`,
     conservacao: "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
     nutricional: {
       porcao: item.categoria === "picoles" ? `${item.formato} (1 unidade)` : "60 g (1 bola)",
-      linhas: isFrutaWater
+      linhas: isAbacaxiSorvete
         ? [
-            ["Valor energético (kcal)", "92", "65", "3%"],
-            ["Carboidratos (g)", "23", "16", "5%"],
-            ["Açúcares totais (g)", "21", "15", "—"],
-            ["Açúcares adicionados (g)", "19", "13", "26%"],
-            ["Proteínas (g)", "0", "0", "0%"],
-            ["Gorduras totais (g)", "0", "0", "0%"],
-            ["Sódio (mg)", "18", "13", "1%"]
+            ["Valor energético (kcal)", "157", "94", "5"],
+            ["Carboidratos (g)", "23", "14", "5"],
+            ["Açúcares totais (g)", "19", "12", "-"],
+            ["Açúcares adicionados (g)", "15", "8,9", "18"],
+            ["Proteínas (g)", "1,7", "1", "2"],
+            ["Gorduras totais (g)", "6,3", "3,8", "6"],
+            ["Gorduras saturadas (g)", "3,2", "1,9", "10"],
+            ["Gorduras trans (g)", "0", "0", "0"],
+            ["Fibras alimentares (g)", "0,2", "0,1", "0"],
+            ["Sódio (mg)", "95", "57", "3"]
           ]
-        : [
-            ["Valor energético (kcal)", "195", "117", "6%"],
-            ["Carboidratos (g)", "27", "16", "5%"],
-            ["Açúcares totais (g)", "22", "13", "—"],
-            ["Açúcares adicionados (g)", "18", "11", "22%"],
-            ["Proteínas (g)", "3,1", "1,9", "4%"],
-            ["Gorduras totais (g)", "8,2", "4,9", "8%"],
-            ["Gorduras saturadas (g)", "5,4", "3,2", "16%"],
-            ["Sódio (mg)", "58", "35", "2%"]
-          ]
+        : isFrutaWater
+          ? [
+              ["Valor energético (kcal)", "92", "65", "3%"],
+              ["Carboidratos (g)", "23", "16", "5%"],
+              ["Açúcares totais (g)", "21", "15", "—"],
+              ["Açúcares adicionados (g)", "19", "13", "26%"],
+              ["Proteínas (g)", "0", "0", "0%"],
+              ["Gorduras totais (g)", "0", "0", "0%"],
+              ["Sódio (mg)", "18", "13", "1%"]
+            ]
+          : [
+              ["Valor energético (kcal)", "195", "117", "6%"],
+              ["Carboidratos (g)", "27", "16", "5%"],
+              ["Açúcares totais (g)", "22", "13", "—"],
+              ["Açúcares adicionados (g)", "18", "11", "22%"],
+              ["Proteínas (g)", "3,1", "1,9", "4%"],
+              ["Gorduras totais (g)", "8,2", "4,9", "8%"],
+              ["Gorduras saturadas (g)", "5,4", "3,2", "16%"],
+              ["Sódio (mg)", "58", "35", "2%"]
+            ]
     }
   };
 });

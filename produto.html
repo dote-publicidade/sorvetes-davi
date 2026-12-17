@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sabor — Sorvetes Davi</title>
-  <meta name="description" content="Ficha completa do sabor Sorvetes Davi com apresentações, alérgicos, ingredientes, tabela nutricional e conservação." />
+  <meta name="description" content="Ficha completa do sabor Sorvetes Davi com apresentações, ingredientes, tabela nutricional, conservação e alérgicos." />
   <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,11 +12,13 @@
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/produtos-figma.css" />
+  <link rel="stylesheet" href="./css/produto-figma.css" />
 </head>
 <body class="has-sticky-cta">
   <div data-partial="header"></div>
 
-  <main id="conteudo-principal" tabindex="-1">
+  <main id="conteudo-principal" class="pd-page" tabindex="-1">
     <!-- Estado de sabor não encontrado -->
     <section class="sec page-offset" id="product-not-found" hidden>
       <div class="dv-container">
@@ -33,56 +35,84 @@
 
     <!-- Conteúdo da Ficha de Produto -->
     <div id="product-detail-shell">
-      <section class="product-hero dv-padrao" id="product-hero-banner">
-        <div class="dv-container">
-          <nav class="breadcrumb" aria-label="Navegação estrutural">
-            <a href="./produtos.html" id="bc-root">Produtos</a>
-            <span aria-hidden="true">›</span>
-            <a href="./produtos.html?categoria=picoles" id="bc-cat">Categoria</a>
-            <span aria-hidden="true">›</span>
-            <span aria-current="page" id="bc-name">Sabor</span>
-          </nav>
-
-          <div class="product-hero__grid">
-            <div class="product-stage">
-              <div class="product-stage__d" id="product-stage-d">
-                <div class="product-stage__panel" id="product-view-main"></div>
-                <div class="product-stage__panel" id="product-view-alt" hidden></div>
+      <!-- 1. HERO COLORIDO COM SLIDESHOW DE 2 IMAGENS (Detalhe Produto 14073:2353) -->
+      <section class="pd-hero dv-padrao" id="product-hero-banner" aria-label="Detalhes do produto">
+        <div class="pd-hero__inner">
+          <!-- Coluna esquerda: Slideshow (1: produto transparente | 2: produto ambientado) -->
+          <div
+            class="pd-media"
+            id="pd-slideshow"
+            role="region"
+            aria-roledescription="carrossel"
+            aria-label="Fotos do produto"
+          >
+            <div class="pd-slides">
+              <!-- Slide 1: Produto com fundo transparente + forma D -->
+              <div class="pd-slide pd-slide--cutout is-active" id="pd-slide-0" data-slide="0" aria-hidden="false">
+                <img class="pd-slide__d" src="./assets/figma/pd-hero-d.svg" alt="" aria-hidden="true" />
+                <div class="pd-slide__cutout-wrap" id="product-view-main"></div>
               </div>
 
-              <div class="product-view-toggle" role="group" aria-label="Alternar visualização do produto">
-                <button type="button" aria-pressed="true" data-view-mode="main" id="toggle-main-label">Embalagem</button>
-                <button type="button" aria-pressed="false" data-view-mode="alt" id="toggle-alt-label">Textura / Bola</button>
+              <!-- Slide 2: Foto ambientada do produto (full-bleed) -->
+              <div class="pd-slide pd-slide--ambient" id="pd-slide-1" data-slide="1" aria-hidden="true">
+                <img
+                  class="pd-slide__ambient-img"
+                  id="product-ambient-img"
+                  src="./assets/figma/pd-abacaxi-2l-ambientado.png"
+                  alt="Foto ambientada do produto Sorvetes Davi"
+                />
               </div>
             </div>
 
-            <div class="product-info">
-              <p class="product-info__eyebrow" id="product-eyebrow"></p>
-              <h1 id="product-title"></h1>
-              <p class="product-info__desc" id="product-desc"></p>
+            <div class="pd-dots" role="tablist" aria-label="Alternar foto do produto">
+              <button
+                type="button"
+                class="pd-dot"
+                role="tab"
+                aria-selected="true"
+                aria-controls="pd-slide-0"
+                aria-label="Ver produto em destaque"
+                data-pd-dot="0"
+              ></button>
+              <button
+                type="button"
+                class="pd-dot"
+                role="tab"
+                aria-selected="false"
+                aria-controls="pd-slide-1"
+                aria-label="Ver foto ambientada do produto"
+                data-pd-dot="1"
+              ></button>
+            </div>
+          </div>
 
-              <div id="product-badge-10l" hidden style="margin-bottom: 14px;">
+          <!-- Coluna direita: Informações do sabor -->
+          <div class="pd-info">
+            <div class="pd-info__stack">
+              <a class="pd-info__cat" id="product-cat-link" href="./produtos.html?categoria=sorvetes">Sorvetes</a>
+              <h1 class="pd-info__title" id="product-title">Abacaxi</h1>
+              <p class="pd-info__desc" id="product-desc"></p>
+
+              <div class="pd-info__badge-10l" id="product-badge-10l" hidden>
                 <span class="dv-selo-10l">Disponível exclusivamente em sorveterias · Balde 10 L</span>
               </div>
 
-              <div class="product-info__chips" id="product-chips" aria-label="Apresentações disponíveis"></div>
+              <div class="pd-sizes" id="product-chips" aria-label="Apresentações disponíveis"></div>
 
-              <div id="product-anvisa">
-                <div class="anvisa-seal" role="note" aria-label="Alto em açúcar adicionado">
-                  <div class="anvisa-seal__lupa">
-                    <span class="dv-i dv-i--magnifying-glass" aria-hidden="true"></span>
-                    <span>Alto em</span>
-                  </div>
-                  <div class="anvisa-seal__text">Açúcar<br />adicionado</div>
-                </div>
+              <div class="pd-anvisa" id="product-anvisa">
+                <img
+                  class="pd-anvisa__img"
+                  src="./assets/figma/pd-selo-acucar.png"
+                  alt="Alto em açúcar adicionado"
+                  width="150"
+                  height="35"
+                />
               </div>
 
-              <div class="dv-acoes">
-                <a class="dv-botao" href="./onde-encontrar.html">
-                  Onde encontrar <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
-                </a>
-                <a class="dv-botao dv-botao--contorno" id="product-sec-cta" href="./produtos.html?categoria=picoles">
-                  Ver outros sabores
+              <div class="pd-actions">
+                <a class="pd-btn pd-btn--primary" href="./onde-encontrar.html">Onde encontrar</a>
+                <a class="pd-btn pd-btn--outline" id="product-sec-cta" href="./produtos.html?categoria=sorvetes">
+                  Outros Sorvetes
                 </a>
               </div>
             </div>
@@ -90,84 +120,98 @@
         </div>
       </section>
 
-      <!-- INFORMAÇÕES TÉCNICAS (ALÉRGICOS ABERTO POR PADRÃO) -->
-      <section class="tech-section">
-        <div class="dv-container" style="max-width: 900px;">
-          <div class="tech-note">
-            <span class="dv-i dv-i--warning-circle" style="color: var(--morango); font-size: 20px;" aria-hidden="true"></span>
-            <span>
-              As informações técnicas abaixo seguem o padrão de rotulagem da Sorvetes Davi e passarão por conferência final com os rótulos oficiais antes da publicação definitiva.
-            </span>
+      <!-- 2. INFORMAÇÕES TÉCNICAS ABERTAS -->
+      <section class="pd-specs" aria-label="Informações técnicas do produto">
+        <div class="pd-specs__inner">
+          <div class="pd-specs__block">
+            <h2 class="pd-specs__heading">Ingredientes</h2>
+            <p class="pd-specs__text" id="product-ingredients"></p>
           </div>
 
-          <details class="dv-acordeao" open>
-            <summary>
-              Alérgicos
-              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-            </summary>
-            <div class="dv-acordeao__corpo">
-              <div class="allergen-box" id="product-allergens"></div>
+          <div class="pd-specs__block">
+            <div class="pd-specs__heading-row">
+              <h2 class="pd-specs__heading">Tabela Nutricional</h2>
+              <span class="pd-specs__portion" id="product-portion"></span>
             </div>
-          </details>
 
-          <details class="dv-acordeao">
-            <summary>
-              Ingredientes
-              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-            </summary>
-            <div class="dv-acordeao__corpo">
-              <p id="product-ingredients"></p>
-            </div>
-          </details>
-
-          <details class="dv-acordeao">
-            <summary>
-              Tabela nutricional
-              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-            </summary>
-            <div class="dv-acordeao__corpo">
-              <p style="margin-bottom: 14px;"><strong>Porção:</strong> <span id="product-portion"></span></p>
-              <div class="nutri-table-wrap">
-                <table class="nutri-table">
+            <div class="pd-nutri-card">
+              <div class="pd-nutri-scroll">
+                <table class="pd-nutri-table">
                   <thead>
                     <tr>
-                      <th scope="col">Informação nutricional</th>
-                      <th scope="col">100 g</th>
+                      <th scope="col">Informação Nutricional</th>
+                      <th scope="col">100g</th>
                       <th scope="col">Porção</th>
                       <th scope="col">%VD*</th>
                     </tr>
                   </thead>
                   <tbody id="product-nutri-body"></tbody>
+                  <tfoot>
+                    <tr>
+                      <td colspan="4">
+                        *% Valores diários de referência com base em uma dieta de 2.000 kcal ou 8400 kJ. Seus valores diários podem ser maiores ou menores, dependendo de suas necessidades energéticas.
+                      </td>
+                    </tr>
+                  </tfoot>
                 </table>
               </div>
-              <p style="margin-top: 10px; font-size: 13px; color: var(--cacau-suave);">
-                *Percentual de valores diários fornecidos pela porção.
-              </p>
             </div>
-          </details>
+          </div>
 
-          <details class="dv-acordeao">
-            <summary>
-              Conservação
-              <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-            </summary>
-            <div class="dv-acordeao__corpo">
-              <p id="product-conservation"></p>
-            </div>
-          </details>
+          <div class="pd-specs__block">
+            <h2 class="pd-specs__heading">Conservação</h2>
+            <p class="pd-specs__text" id="product-conservation"></p>
+          </div>
+
+          <div class="pd-allergens" role="note" aria-label="Informações para alérgicos">
+            <h2 class="pd-allergens__title">Alérgicos:</h2>
+            <p class="pd-allergens__text" id="product-allergens"></p>
+          </div>
         </div>
       </section>
 
-      <!-- VOCÊ TAMBÉM VAI GOSTAR -->
-      <section class="sec sec--creme">
-        <div class="dv-container">
-          <div class="sec__head">
-            <h2 class="sec__title" style="font-size: clamp(28px, 3.6vw, 44px);">Você também vai gostar</h2>
-            <a class="dv-botao dv-botao--contorno dv-botao--pequeno" id="product-related-link" href="./produtos.html?categoria=picoles">
-              Ver todos
+      <!-- 3. VOCÊ TAMBÉM VAI GOSTAR (ONDA NEVE + CREME + DAVIZINHO + CARROSSEL) -->
+      <section class="pd-related" aria-label="Produtos relacionados">
+        <img class="pd-related__wave" src="./assets/figma/pd-onda-neve.svg" alt="" aria-hidden="true" />
+        <div class="pd-related__inner">
+          <div class="pd-related__head">
+            <h2 class="pd-related__title">Você também vai gostar</h2>
+            <a class="pd-related__all" id="product-related-link" href="./produtos.html?categoria=sorvetes">
+              Ver todos os Sorvetes
             </a>
           </div>
-          <div class="dv-grade" id="product-related-grid"></div>
+
+          <div class="pd-related__row">
+            <div class="pd-related__mascot">
+              <img
+                src="./assets/figma/pd-davizinho-sorvete.png"
+                alt="Davizinho sorrindo segurando uma casquinha de sorvete"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="pd-carousel-wrap">
+              <button
+                type="button"
+                class="pd-carousel-arrow"
+                id="pd-rel-prev"
+                aria-label="Sabores anteriores"
+              >
+                <img src="./assets/figma/arrow-circle-left.svg" alt="" width="32" height="32" />
+              </button>
+
+              <div class="pd-carousel" id="product-related-grid" aria-label="Sabores recomendados"></div>
+
+              <button
+                type="button"
+                class="pd-carousel-arrow"
+                id="pd-rel-next"
+                aria-label="Próximos sabores"
+              >
+                <img src="./assets/figma/arrow-circle-right.svg" alt="" width="32" height="32" />
+              </button>
+            </div>
+          </div>
         </div>
       </section>
 
