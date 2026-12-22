@@ -57,6 +57,10 @@ button, input, select, textarea {
   font-family: inherit;
 }
 
+main {
+  margin-top: var(--header-altura);  
+}
+
 :focus-visible {
   outline: 3px solid var(--cacau);
   outline-offset: 3px;
