@@ -1,26 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sabor — Sorvetes Davi</title>
-  <meta name="description" content="Ficha completa do sabor Sorvetes Davi com apresentações, ingredientes, tabela nutricional, conservação e alérgicos." />
+  <meta name="description"
+    content="Ficha completa do sabor Sorvetes Davi com apresentações, ingredientes, tabela nutricional, conservação e alérgicos." />
   <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/components.css" />
   <link rel="stylesheet" href="./css/pages/produto.css" />
 </head>
+
 <body class="has-sticky-cta">
   <div data-partial="header"></div>
 
   <main id="conteudo-principal" class="pd-page" tabindex="-1">
     <!-- Estado de sabor não encontrado -->
-    <section class="sec page-offset" id="product-not-found" hidden>
+    <section class="sec" id="product-not-found" hidden>
       <div class="dv-container">
         <div class="dv-mensagem">
           <img src="./assets/davizinho/davizinho-triste.webp" alt="Davizinho triste" />
@@ -39,13 +43,8 @@
       <section class="pd-hero dv-padrao" id="product-hero-banner" aria-label="Detalhes do produto">
         <div class="pd-hero__inner">
           <!-- Coluna esquerda: Slideshow (1: produto transparente | 2: produto ambientado) -->
-          <div
-            class="pd-media"
-            id="pd-slideshow"
-            role="region"
-            aria-roledescription="carrossel"
-            aria-label="Fotos do produto"
-          >
+          <div class="pd-media" id="pd-slideshow" role="region" aria-roledescription="carrossel"
+            aria-label="Fotos do produto">
             <div class="pd-slides">
               <!-- Slide 1: Produto com fundo transparente + forma D -->
               <div class="pd-slide pd-slide--cutout is-active" id="pd-slide-0" data-slide="0" aria-hidden="false">
@@ -55,34 +54,16 @@
 
               <!-- Slide 2: Foto ambientada do produto (full-bleed) -->
               <div class="pd-slide pd-slide--ambient" id="pd-slide-1" data-slide="1" aria-hidden="true">
-                <img
-                  class="pd-slide__ambient-img"
-                  id="product-ambient-img"
-                  src="./assets/produtos/abacaxi-2l-ambientado.png"
-                  alt="Foto ambientada do produto Sorvetes Davi"
-                />
+                <img class="pd-slide__ambient-img" id="product-ambient-img"
+                  src="./assets/produtos/abacaxi-2l-ambientado.png" alt="Foto ambientada do produto Sorvetes Davi" />
               </div>
             </div>
 
             <div class="pd-dots" role="tablist" aria-label="Alternar foto do produto">
-              <button
-                type="button"
-                class="pd-dot"
-                role="tab"
-                aria-selected="true"
-                aria-controls="pd-slide-0"
-                aria-label="Ver produto em destaque"
-                data-pd-dot="0"
-              ></button>
-              <button
-                type="button"
-                class="pd-dot"
-                role="tab"
-                aria-selected="false"
-                aria-controls="pd-slide-1"
-                aria-label="Ver foto ambientada do produto"
-                data-pd-dot="1"
-              ></button>
+              <button type="button" class="pd-dot" role="tab" aria-selected="true" aria-controls="pd-slide-0"
+                aria-label="Ver produto em destaque" data-pd-dot="0"></button>
+              <button type="button" class="pd-dot" role="tab" aria-selected="false" aria-controls="pd-slide-1"
+                aria-label="Ver foto ambientada do produto" data-pd-dot="1"></button>
             </div>
           </div>
 
@@ -100,18 +81,14 @@
               <div class="pd-sizes" id="product-chips" aria-label="Apresentações disponíveis"></div>
 
               <div class="pd-anvisa" id="product-anvisa">
-                <img
-                  class="pd-anvisa__img"
-                  src="./assets/marca/selo-acucar.png"
-                  alt="Alto em açúcar adicionado"
-                  width="150"
-                  height="35"
-                />
+                <img class="pd-anvisa__img" src="./assets/marca/selo-acucar.png" alt="Alto em açúcar adicionado"
+                  width="150" height="35" />
               </div>
 
               <div class="pd-actions">
                 <a class="dv-btn dv-btn--morango" href="./onde-encontrar.html">Onde encontrar</a>
-                <a class="dv-btn dv-btn--outline-current" id="product-sec-cta" href="./produtos.html?categoria=sorvetes">
+                <a class="dv-btn dv-btn--outline-current" id="product-sec-cta"
+                  href="./produtos.html?categoria=sorvetes">
                   Outros Sorvetes
                 </a>
               </div>
@@ -149,7 +126,8 @@
                   <tfoot>
                     <tr>
                       <td colspan="4">
-                        *% Valores diários de referência com base em uma dieta de 2.000 kcal ou 8400 kJ. Seus valores diários podem ser maiores ou menores, dependendo de suas necessidades energéticas.
+                        *% Valores diários de referência com base em uma dieta de 2.000 kcal ou 8400 kJ. Seus valores
+                        diários podem ser maiores ou menores, dependendo de suas necessidades energéticas.
                       </td>
                     </tr>
                   </tfoot>
@@ -176,38 +154,26 @@
         <div class="pd-related__inner">
           <div class="pd-related__head">
             <h2 class="pd-related__title">Você também vai gostar</h2>
-            <a class="dv-btn dv-btn--lg dv-btn--outline" id="product-related-link" href="./produtos.html?categoria=sorvetes">
+            <a class="dv-btn dv-btn--lg dv-btn--outline" id="product-related-link"
+              href="./produtos.html?categoria=sorvetes">
               Ver todos os Sorvetes
             </a>
           </div>
 
           <div class="pd-related__row">
             <div class="pd-related__mascot">
-              <img
-                src="./assets/davizinho/davizinho-sorvete-busto.webp"
-                alt="Davizinho sorrindo segurando uma casquinha de sorvete"
-                loading="lazy"
-              />
+              <img src="./assets/davizinho/davizinho-sorvete-busto.webp"
+                alt="Davizinho sorrindo segurando uma casquinha de sorvete" loading="lazy" />
             </div>
 
             <div class="dv-carousel-wrap pd-related__carousel">
-              <button
-                type="button"
-                class="dv-carousel-arrow"
-                id="pd-rel-prev"
-                aria-label="Sabores anteriores"
-              >
+              <button type="button" class="dv-carousel-arrow" id="pd-rel-prev" aria-label="Sabores anteriores">
                 <i class="ph ph-arrow-circle-left" aria-hidden="true"></i>
               </button>
 
               <div class="dv-carousel" id="product-related-grid" aria-label="Sabores recomendados"></div>
 
-              <button
-                type="button"
-                class="dv-carousel-arrow"
-                id="pd-rel-next"
-                aria-label="Próximos sabores"
-              >
+              <button type="button" class="dv-carousel-arrow" id="pd-rel-next" aria-label="Próximos sabores">
                 <i class="ph ph-arrow-circle-right" aria-hidden="true"></i>
               </button>
             </div>
@@ -229,4 +195,5 @@
   <script src="./js/components/embalagem.js"></script>
   <script type="module" src="./js/pages/produto.js"></script>
 </body>
+
 </html>

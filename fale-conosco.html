@@ -1,39 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fale conosco — Sorvetes Davi</title>
-  <meta name="description" content="Fale com a Sorvetes Davi pelo WhatsApp, e-mail, redes sociais ou visite nossa loja e fábrica em Franca/SP." />
+  <meta name="description"
+    content="Fale com a Sorvetes Davi pelo WhatsApp, e-mail, redes sociais ou visite nossa loja e fábrica em Franca/SP." />
   <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <!-- Leaflet 1.9.4 -->
-  <link
-    rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin=""
-  />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/components.css" />
   <link rel="stylesheet" href="./css/pages/contato.css" />
 </head>
+
 <body>
   <div data-partial="header"></div>
 
-  <main id="conteudo-principal" class="ct-page page-offset" tabindex="-1">
+  <main id="conteudo-principal" class="ct-page" tabindex="-1">
     <!-- 1. BANNER TOPO MORANGO + DAVIZINHO JOINHA (Figma 14090:2723) -->
     <section class="dv-page-hero ct-hero dv-padrao dv-escuro" aria-label="Contato Sorvetes Davi">
       <div class="dv-page-hero__inner ct-hero__inner">
         <div class="ct-hero__mascot">
-          <img
-            src="./assets/davizinho/davizinho-joinha.webp"
-            alt="Davizinho sorrindo fazendo sinal de joinha"
-          />
+          <img src="./assets/davizinho/davizinho-joinha.webp" alt="Davizinho sorrindo fazendo sinal de joinha" />
         </div>
         <div class="dv-page-hero__copy ct-hero__copy">
           <h1>Bora conversar?</h1>
@@ -51,12 +48,9 @@
         <article class="ct-channel">
           <h2>WhatsApp</h2>
           <p>(16) 99419-4600 · SAC para consumidores e revendedores.</p>
-          <a
-            class="dv-btn dv-btn--outline ct-channel__btn"
+          <a class="dv-btn dv-btn--outline ct-channel__btn"
             href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sorvetes%20Davi%20e%20queria%20saber%20mais."
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+            target="_blank" rel="noopener noreferrer">
             <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
             <span>Chamar no Whatsapp</span>
           </a>
@@ -74,12 +68,9 @@
         <article class="ct-channel">
           <h2>Loja e Fábrica</h2>
           <p>Rua Madre Maria Vilac, 2.010 · Franca/SP · Loja aberta todos os dias, 9h30–19h.</p>
-          <a
-            class="dv-btn dv-btn--outline ct-channel__btn"
-            href="https://www.google.com/maps/dir/?api=1&destination=-20.5784,-47.3792"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="dv-btn dv-btn--outline ct-channel__btn"
+            href="https://www.google.com/maps/dir/?api=1&destination=-20.5784,-47.3792" target="_blank"
+            rel="noopener noreferrer">
             <i class="ph ph-map-pin-area" aria-hidden="true"></i>
             <span>Como Chegar</span>
           </a>
@@ -89,22 +80,12 @@
           <h2>Redes Sociais</h2>
           <p>Instagram: @sorvetes.davi e Facebook: @sorvetes.davi</p>
           <div class="ct-socials">
-            <a
-              class="ct-social-btn"
-              href="https://facebook.com/sorvetes.davi"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook Sorvetes Davi"
-            >
+            <a class="ct-social-btn" href="https://facebook.com/sorvetes.davi" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook Sorvetes Davi">
               <i class="ph ph-facebook-logo" aria-hidden="true"></i>
             </a>
-            <a
-              class="ct-social-btn"
-              href="https://instagram.com/sorvetes.davi"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram @sorvetes.davi"
-            >
+            <a class="ct-social-btn" href="https://instagram.com/sorvetes.davi" target="_blank"
+              rel="noopener noreferrer" aria-label="Instagram @sorvetes.davi">
               <i class="ph ph-instagram-logo" aria-hidden="true"></i>
             </a>
           </div>
@@ -124,48 +105,20 @@
           <p class="ct-form-card__prompt">Sobre o que você quer falar?</p>
 
           <div class="ct-topics" role="tablist" aria-label="Escolha o assunto" id="contact-topics">
-            <button
-              type="button"
-              class="dv-btn dv-btn--accent"
-              role="tab"
-              aria-selected="true"
-              aria-pressed="true"
-              aria-controls="panel-consumidor"
-              data-topic="consumidor"
-            >
+            <button type="button" class="dv-btn dv-btn--accent" role="tab" aria-selected="true" aria-pressed="true"
+              aria-controls="panel-consumidor" data-topic="consumidor">
               Sou consumidor
             </button>
-            <button
-              type="button"
-              class="dv-btn dv-btn--accent"
-              role="tab"
-              aria-selected="false"
-              aria-pressed="false"
-              aria-controls="panel-revender"
-              data-topic="revender"
-            >
+            <button type="button" class="dv-btn dv-btn--accent" role="tab" aria-selected="false" aria-pressed="false"
+              aria-controls="panel-revender" data-topic="revender">
               Quero revender
             </button>
-            <button
-              type="button"
-              class="dv-btn dv-btn--accent"
-              role="tab"
-              aria-selected="false"
-              aria-pressed="false"
-              aria-controls="panel-trabalhar"
-              data-topic="trabalhar"
-            >
+            <button type="button" class="dv-btn dv-btn--accent" role="tab" aria-selected="false" aria-pressed="false"
+              aria-controls="panel-trabalhar" data-topic="trabalhar">
               Quero trabalhar na Davi
             </button>
-            <button
-              type="button"
-              class="dv-btn dv-btn--accent"
-              role="tab"
-              aria-selected="false"
-              aria-pressed="false"
-              aria-controls="panel-outro"
-              data-topic="outro"
-            >
+            <button type="button" class="dv-btn dv-btn--accent" role="tab" aria-selected="false" aria-pressed="false"
+              aria-controls="panel-outro" data-topic="outro">
               Outro assunto
             </button>
           </div>
@@ -176,17 +129,20 @@
               <div class="ct-form-grid">
                 <div class="dv-field">
                   <label class="dv-field__label" for="ct-nome">Nome<span class="dv-field__req">*</span></label>
-                  <input id="ct-nome" class="dv-input" type="text" name="nome" required placeholder="Seu Nome" autocomplete="name" />
+                  <input id="ct-nome" class="dv-input" type="text" name="nome" required placeholder="Seu Nome"
+                    autocomplete="name" />
                 </div>
 
                 <div class="dv-field">
                   <label class="dv-field__label" for="ct-email">Email<span class="dv-field__req">*</span></label>
-                  <input id="ct-email" class="dv-input" type="email" name="email" required placeholder="seuemail@email.com" autocomplete="email" />
+                  <input id="ct-email" class="dv-input" type="email" name="email" required
+                    placeholder="seuemail@email.com" autocomplete="email" />
                 </div>
 
                 <div class="dv-field">
                   <label class="dv-field__label" for="ct-whatsapp">Whatsapp<span class="dv-field__req">*</span></label>
-                  <input id="ct-whatsapp" class="dv-input" type="tel" name="whatsapp" required data-mask="phone" placeholder="(16) 99999-9999" inputmode="tel" />
+                  <input id="ct-whatsapp" class="dv-input" type="tel" name="whatsapp" required data-mask="phone"
+                    placeholder="(16) 99999-9999" inputmode="tel" />
                 </div>
 
                 <div class="dv-field">
@@ -196,7 +152,8 @@
 
                 <div class="dv-field ct-form-grid__full">
                   <label class="dv-field__label" for="ct-mensagem">Mensagem<span class="dv-field__req">*</span></label>
-                  <textarea id="ct-mensagem" class="dv-input dv-input--textarea" name="mensagem" required placeholder="Escreva aqui como a gente pode te ajudar"></textarea>
+                  <textarea id="ct-mensagem" class="dv-input dv-input--textarea" name="mensagem" required
+                    placeholder="Escreva aqui como a gente pode te ajudar"></textarea>
                 </div>
 
                 <div class="ct-form-grid__full">
@@ -217,7 +174,8 @@
           <div class="ct-topic-panel" id="panel-revender" data-topic-panel="revender" role="tabpanel" hidden>
             <div class="redirect-notice">
               <h3>Temos uma página só pra quem quer revender!</h3>
-              <p>Lá você vê todas as vantagens (freezer em comodato, entrega própria e material de PDV) e faz seu cadastro direto com a equipe comercial.</p>
+              <p>Lá você vê todas as vantagens (freezer em comodato, entrega própria e material de PDV) e faz seu
+                cadastro direto com a equipe comercial.</p>
               <div>
                 <a class="dv-btn dv-btn--morango" href="./seja-um-revendedor.html">Ir para Seja um revendedor</a>
               </div>
@@ -238,38 +196,49 @@
           <!-- Tópico 4: Outro assunto -->
           <div class="ct-topic-panel" id="panel-outro" data-topic-panel="outro" role="tabpanel" hidden>
             <p class="ct-topic-panel__lead">
-              Fornecedores, eventos, imprensa ou parcerias: conte o assunto e nossa equipe direciona para o setor responsável.
+              Fornecedores, eventos, imprensa ou parcerias: conte o assunto e nossa equipe direciona para o setor
+              responsável.
             </p>
             <form class="ct-form" data-contact-form="outro" novalidate>
               <div class="ct-form-grid">
                 <div class="dv-field ct-form-grid__full">
-                  <label class="dv-field__label" for="ct-outro-assunto">Assunto<span class="dv-field__req">*</span></label>
-                  <input id="ct-outro-assunto" class="dv-input" type="text" name="assunto" required placeholder="Ex.: Fornecedor, evento, imprensa ou parceria" />
+                  <label class="dv-field__label" for="ct-outro-assunto">Assunto<span
+                      class="dv-field__req">*</span></label>
+                  <input id="ct-outro-assunto" class="dv-input" type="text" name="assunto" required
+                    placeholder="Ex.: Fornecedor, evento, imprensa ou parceria" />
                 </div>
 
                 <div class="dv-field">
                   <label class="dv-field__label" for="ct-outro-nome">Nome<span class="dv-field__req">*</span></label>
-                  <input id="ct-outro-nome" class="dv-input" type="text" name="nome" required placeholder="Seu Nome" autocomplete="name" />
+                  <input id="ct-outro-nome" class="dv-input" type="text" name="nome" required placeholder="Seu Nome"
+                    autocomplete="name" />
                 </div>
 
                 <div class="dv-field">
                   <label class="dv-field__label" for="ct-outro-email">Email<span class="dv-field__req">*</span></label>
-                  <input id="ct-outro-email" class="dv-input" type="email" name="email" required placeholder="seuemail@email.com" autocomplete="email" />
+                  <input id="ct-outro-email" class="dv-input" type="email" name="email" required
+                    placeholder="seuemail@email.com" autocomplete="email" />
                 </div>
 
                 <div class="dv-field">
-                  <label class="dv-field__label" for="ct-outro-whatsapp">Whatsapp<span class="dv-field__req">*</span></label>
-                  <input id="ct-outro-whatsapp" class="dv-input" type="tel" name="whatsapp" required data-mask="phone" placeholder="(16) 99999-9999" inputmode="tel" />
+                  <label class="dv-field__label" for="ct-outro-whatsapp">Whatsapp<span
+                      class="dv-field__req">*</span></label>
+                  <input id="ct-outro-whatsapp" class="dv-input" type="tel" name="whatsapp" required data-mask="phone"
+                    placeholder="(16) 99999-9999" inputmode="tel" />
                 </div>
 
                 <div class="dv-field">
-                  <label class="dv-field__label" for="ct-outro-cidade">Cidade/UF<span class="dv-field__req">*</span></label>
-                  <input id="ct-outro-cidade" class="dv-input" type="text" name="cidade" required placeholder="Franca/SP" />
+                  <label class="dv-field__label" for="ct-outro-cidade">Cidade/UF<span
+                      class="dv-field__req">*</span></label>
+                  <input id="ct-outro-cidade" class="dv-input" type="text" name="cidade" required
+                    placeholder="Franca/SP" />
                 </div>
 
                 <div class="dv-field ct-form-grid__full">
-                  <label class="dv-field__label" for="ct-outro-mensagem">Mensagem<span class="dv-field__req">*</span></label>
-                  <textarea id="ct-outro-mensagem" class="dv-input dv-input--textarea" name="mensagem" required placeholder="Escreva os detalhes do seu contato"></textarea>
+                  <label class="dv-field__label" for="ct-outro-mensagem">Mensagem<span
+                      class="dv-field__req">*</span></label>
+                  <textarea id="ct-outro-mensagem" class="dv-input dv-input--textarea" name="mensagem" required
+                    placeholder="Escreva os detalhes do seu contato"></textarea>
                 </div>
 
                 <div class="ct-form-grid__full">
@@ -304,7 +273,8 @@
           <p class="ct-map-col__eyebrow">VISITE NOSSA LOJA</p>
           <h2 class="ct-map-col__title">Loja e fábrica em Franca</h2>
           <div class="dv-map-wrap">
-            <div id="ct-map" class="dv-map" role="application" aria-label="Mapa da Loja e Fábrica Sorvetes Davi em Franca"></div>
+            <div id="ct-map" class="dv-map" role="application"
+              aria-label="Mapa da Loja e Fábrica Sorvetes Davi em Franca"></div>
           </div>
         </div>
       </div>
@@ -313,11 +283,9 @@
 
   <div data-partial="footer"></div>
 
-  <script
-    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-    crossorigin=""
-  ></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script type="module" src="./js/pages/fale-conosco.js"></script>
 </body>
+
 </html>

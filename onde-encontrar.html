@@ -1,45 +1,41 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Onde encontrar — Sorvetes Davi</title>
-  <meta name="description" content="Encontre a Sorvetes Davi perto de você: mapa interativo com pontos de venda e loja da fábrica em Franca/SP e mais de 35 cidades de SP e MG." />
+  <meta name="description"
+    content="Encontre a Sorvetes Davi perto de você: mapa interativo com pontos de venda e loja da fábrica em Franca/SP e mais de 35 cidades de SP e MG." />
   <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <!-- Leaflet 1.9.4 (documentação oficial: https://leafletjs.com/reference.html) -->
-  <link
-    rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin=""
-  />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/components.css" />
   <link rel="stylesheet" href="./css/pages/onde-encontrar.css" />
 </head>
+
 <body>
   <div data-partial="header"></div>
 
-  <main id="conteudo-principal" class="oe-page page-offset" tabindex="-1">
+  <main id="conteudo-principal" class="oe-page" tabindex="-1">
     <!-- 1. BANNER TOPO MORANGO + FREEZER (Figma 14090:1334) -->
     <section class="dv-page-hero dv-padrao dv-escuro" aria-label="Onde encontrar Sorvetes Davi">
       <div class="dv-page-hero__inner">
-        <img
-          class="oe-hero__freezer"
-          src="./assets/institucional/freezer.png"
-          alt="Freezer Sorvetes Davi Bola ou Palito"
-          width="383"
-          height="292"
-        />
+        <img class="oe-hero__freezer" src="./assets/institucional/freezer.png"
+          alt="Freezer Sorvetes Davi Bola ou Palito" width="383" height="292" />
         <div class="dv-page-hero__copy">
           <h1>Tem Davi pertinho de você.</h1>
           <p>
-            São mais de 200 pontos de venda em mais de 35 cidades de São Paulo e Minas Gerais. Escolha sua cidade e encontre o mais perto.
+            São mais de 200 pontos de venda em mais de 35 cidades de São Paulo e Minas Gerais. Escolha sua cidade e
+            encontre o mais perto.
           </p>
         </div>
       </div>
@@ -53,13 +49,8 @@
         <div class="dv-field">
           <label class="dv-field__label" for="oe-search">Buscar</label>
           <div class="dv-input-wrap">
-            <input
-              type="search"
-              id="oe-search"
-              class="dv-input"
-              placeholder="Nome da loja, bairro, CEP ou cidade"
-              autocomplete="off"
-            />
+            <input type="search" id="oe-search" class="dv-input" placeholder="Nome da loja, bairro, CEP ou cidade"
+              autocomplete="off" />
           </div>
         </div>
 
@@ -97,7 +88,8 @@
       <!-- Layout dividido (Mapa Leaflet à esquerda + Lista rolável à direita) -->
       <div class="oe-split">
         <div class="dv-map-wrap">
-          <div id="oe-map" class="dv-map" role="application" aria-label="Mapa interativo de pontos de venda Sorvetes Davi"></div>
+          <div id="oe-map" class="dv-map" role="application"
+            aria-label="Mapa interativo de pontos de venda Sorvetes Davi"></div>
         </div>
 
         <div class="oe-results">
@@ -110,15 +102,13 @@
               <img src="./assets/davizinho/davizinho-curioso.webp" alt="Davizinho curioso" />
               <div>
                 <h3>Não achamos nenhum ponto com esse filtro.</h3>
-                <p>Tente outro termo de busca, limpe os filtros ou fale com a gente no WhatsApp para encontrar a Davi perto de você.</p>
+                <p>Tente outro termo de busca, limpe os filtros ou fale com a gente no WhatsApp para encontrar a Davi
+                  perto de você.</p>
                 <div class="dv-acoes">
                   <button type="button" class="dv-botao dv-botao--pequeno" id="oe-reset-btn">Limpar filtros</button>
-                  <a
-                    class="dv-botao dv-botao--contorno dv-botao--pequeno"
+                  <a class="dv-botao dv-botao--contorno dv-botao--pequeno"
                     href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sorvetes%20Davi%20e%20queria%20saber%20onde%20encontrar%20perto%20de%20mim."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+                    target="_blank" rel="noopener noreferrer">
                     <i class="ph ph-whatsapp-logo" aria-hidden="true"></i> WhatsApp
                   </a>
                 </div>
@@ -132,11 +122,9 @@
 
   <div data-partial="footer"></div>
 
-  <script
-    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-    crossorigin=""
-  ></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script type="module" src="./js/pages/onde-encontrar.js"></script>
 </body>
+
 </html>
