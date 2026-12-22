@@ -25,29 +25,6 @@ function initHeader(activeNav) {
   window.addEventListener("scroll", syncScroll, { passive: true });
   syncScroll();
 
-  const dropdownItems = Array.from(headerEl.querySelectorAll("[data-dropdown]"));
-  dropdownItems.forEach((item) => {
-    const btn = item.querySelector("button");
-    if (!btn) return;
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const willOpen = !item.classList.contains("is-open");
-      dropdownItems.forEach((other) => {
-        other.classList.remove("is-open");
-        other.querySelector("button")?.setAttribute("aria-expanded", "false");
-      });
-      item.classList.toggle("is-open", willOpen);
-      btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
-    });
-  });
-
-  document.addEventListener("click", () => {
-    dropdownItems.forEach((item) => {
-      item.classList.remove("is-open");
-      item.querySelector("button")?.setAttribute("aria-expanded", "false");
-    });
-  });
-
   const mobileDrawer = document.getElementById("mobile-drawer");
   const openMenuBtn = document.getElementById("mobile-menu-open");
   const closeMenuBtn = document.getElementById("mobile-menu-close");
@@ -80,10 +57,6 @@ function initHeader(activeNav) {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeDrawer();
-      dropdownItems.forEach((item) => {
-        item.classList.remove("is-open");
-        item.querySelector("button")?.setAttribute("aria-expanded", "false");
-      });
     }
   });
 }

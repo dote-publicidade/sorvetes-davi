@@ -1,0 +1,5645 @@
+[
+  {
+    "slug": "abacaxi",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Abacaxi",
+    "cor": "abacaxi",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sorvete cremoso de abacaxi com calda da fruta. Refrescante da primeira à última colherada.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "água, composto lácteo, açúcar, gordura vegetal, amido de milho hidrolisado, base para gelado comestível (açúcar, maltodextrina, proteína láctea, soro de leite, amido, sal, aromatizante artificial), espessantes: goma guar e goma xantana, estabilizante: carboximetilcelulose sódica, preparado de abacaxi (abacaxi in natura, açúcar, espessante: goma xantana, amido de milho, aroma artificial de abacaxi, conservante: sorbato de potássio, antioxidante: ácido ascórbico, ésteres de mono e diglicerídeos com ácidos graxos), pó saborizante sabor abacaxi (açúcar, amido de milho, regulador de acidez: ácido fumárico, aromatizante artificial, corantes: tartrazina e amarelo crepúsculo), emulsificantes: mono e diglicerídeos de ácidos graxos, sais de ácidos graxos, monoestearato de sorbitana e polissorbato 60.",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "157",
+          "porcao": "94",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "14",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "19",
+          "porcao": "12",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "15",
+          "porcao": "8,9",
+          "vd": "18"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "1,7",
+          "porcao": "1",
+          "vd": "2"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "6,3",
+          "porcao": "3,8",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "3,2",
+          "porcao": "1,9",
+          "vd": "10"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "95",
+          "porcao": "57",
+          "vd": "3"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": "./assets/produtos/abacaxi-2l-transparente.png",
+      "ambientada": "./assets/produtos/abacaxi-2l-ambientado.png"
+    }
+  },
+  {
+    "slug": "abacaxi-frances",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Abacaxi Francês",
+    "cor": "abacaxi-frances",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "O clássico abacaxi com toque aveludado de creme e pedacinhos doces pra deixar o dia mais leve.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor abacaxi francês, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "ameixa",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Ameixa",
+    "cor": "ameixa",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso, encorpado e com o sabor marcante da ameixa em calda que lembra sobremesa de domingo.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor ameixa, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chiclete",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Chiclete",
+    "cor": "chiclete",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sabor divertido e nostálgico que conquista a criançada e faz os adultos voltarem no tempo.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chiclete, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Chocolate",
+    "cor": "chocolate",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Chocolate cremoso de verdade, equilibrado no ponto certo pra agradar toda a família.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate-branco",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Chocolate Branco",
+    "cor": "chocolate-branco",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Macio e delicado, com a doçura aveludada do chocolate branco derretendo na boca.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate branco, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate-com-avela",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Chocolate com Avelã",
+    "cor": "chocolate-avela",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "200 ml",
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 200 ml, 2 L, 5 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Combinação irresistível de chocolate intenso com creme de avelã que pede sempre mais uma bola.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate com avelã, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate-maltado",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Chocolate Maltado",
+    "cor": "chocolate-maltado",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Chocolate cremoso com aquele toque crocante e maltado que todo mundo reconhece na primeira colher.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate maltado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "coco-supremo",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Coco Supremo",
+    "cor": "coco-supremo",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Coco bem cremoso acompanhado de chocolate pra quem ama essa dupla clássica.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor coco supremo, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "cookies",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Cookies",
+    "cor": "cookies",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1,8 L",
+      "opcoes": [
+        "1,8 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 1,8 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Base suave de baunilha recheada de pedacinhos crocantes de biscoito de chocolate.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor cookies, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "creme",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Creme",
+    "cor": "creme",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "O clássico que combina com tudo: puro na casquinha, no bolo quente ou na salada de frutas.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor creme, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "ceu-azul",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Céu Azul",
+    "cor": "ceu-azul",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Cor vibrante e gostinho suave de tutti-frutti que transforma qualquer tarde em festa.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor céu azul, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "coco-branco",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Coco Branco",
+    "cor": "coco-branco",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sabor autêntico de coco fresquinho, leve e cremoso no jeito tradicional da Davi.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor coco branco, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "dois-amores",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Dois Amores",
+    "cor": "dois-amores",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Encontro perfeito entre creme macio e chocolate encorpado num mesmo pote.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor dois amores, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "flocos",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Flocos",
+    "cor": "flocos",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "200 ml",
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 200 ml, 2 L, 5 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sorvete de creme leve salpicado com flocos crocantes de chocolate em cada colherada.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor flocos, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leite-condensado",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Leite Condensado",
+    "cor": "leite-condensado",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Doce na medida, ultra cremoso e com o gosto inconfundível de sobremesa caseira.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leite condensado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leitinho",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Leitinho",
+    "cor": "leitinho",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremosidade envolvente de leite em pó que derrete devagar e conquista qualquer idade.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leitinho, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leitinho-com-morango",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Leitinho com Morango",
+    "cor": "leitinho-morango",
+    "embalagem": {
+      "tipo": "balde",
+      "volume": "10 L",
+      "opcoes": [
+        "10 L"
+      ],
+      "resumo": "Sorvete · Balde 10 L",
+      "exclusivo10L": true
+    },
+    "descricao": "A suavidade do leitinho combinada com calda de morango bem frutada. Um sucesso nas sorveterias.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leitinho com morango, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leitinho-trufado",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Leitinho Trufado",
+    "cor": "leitinho-trufado",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1,8 L",
+      "opcoes": [
+        "370 ml",
+        "1,8 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 370 ml, 1,8 L, 5 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sorvete de leite em pó mesclado com trufa cremosa de chocolate. Impossível parar na primeira.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leitinho trufado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "menta",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Menta",
+    "cor": "menta",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Refrescância suave da menta com flocos de chocolate que equilibram cada colherada.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor menta, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "morango",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Morango",
+    "cor": "morango",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "200 ml",
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 200 ml, 2 L, 5 L",
+      "exclusivo10L": false
+    },
+    "descricao": "O clássico de morango da Davi: cor alegre, cremosidade leve e gostinho de fruta de verdade.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor morango, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "mousse-de-limao",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Mousse de Limão",
+    "cor": "mousse-limao",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1,8 L",
+      "opcoes": [
+        "1,8 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 1,8 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Azedinho na medida e textura aerada de mousse, perfeito pra refrescar os dias quentes.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor mousse de limão, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "mousse-de-maracuja",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Mousse de Maracujá",
+    "cor": "mousse-maracuja",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1,8 L",
+      "opcoes": [
+        "1,8 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 1,8 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso e aromático, trazendo o equilíbrio perfeito entre o doce e o azedinho do maracujá.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor mousse de maracujá, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "napolitano",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Napolitano",
+    "cor": "napolitano",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Morango, creme e chocolate juntos no mesmo pote pra ninguém precisar escolher só um.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor napolitano, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "nobresco",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Nobresco",
+    "cor": "nobresco",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Sorvete cremoso com pedaços generosos de biscoito de cacau com recheio branco.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor nobresco, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "passas-ao-rum",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Passas ao Rum",
+    "cor": "passas-ao-rum",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Receita tradicional de creme com uvas-passas selecionadas e aroma suave de rum.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor passas ao rum, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "pistache",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Pistache",
+    "cor": "pistache",
+    "embalagem": {
+      "tipo": "balde",
+      "volume": "10 L",
+      "opcoes": [
+        "10 L"
+      ],
+      "resumo": "Sorvete · Balde 10 L",
+      "exclusivo10L": true
+    },
+    "descricao": "Cremoso, aromático e delicadamente tostado — um dos queridinhos nas sorveterias parceiras.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor pistache, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "rochedo",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Rochedo",
+    "cor": "rochedo",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "370 ml",
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 370 ml, 2 L, 5 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Chocolate encorpado com creme de avelã e toque crocante pra quem ama sabor marcante.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor rochedo, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "tentacao",
+    "categoria": "sorvetes",
+    "linha": "Sorvete",
+    "nome": "Tentação",
+    "cor": "tentacao",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "2 L",
+      "opcoes": [
+        "2 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Sorvete · 2 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Morango cremoso combinado com mescla intensa de chocolate. Um clássico que faz jus ao nome.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor tentação, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": "./assets/produtos/card-tentacao-2l.png",
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-com-iogurte",
+    "categoria": "acai",
+    "linha": "Açaí",
+    "nome": "Açaí com Iogurte",
+    "cor": "acai-iogurte",
+    "embalagem": {
+      "tipo": "copo",
+      "volume": "200 ml",
+      "opcoes": [
+        "200 ml"
+      ],
+      "resumo": "Açaí · 200 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "A energia do açaí equilibrada com a leveza cremosa do iogurte, pronto no potinho individual.",
+    "seloAcucar": true,
+    "alergicos": "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)",
+    "ingredientes": "Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor açaí com iogurte. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-com-leitinho",
+    "categoria": "acai",
+    "linha": "Açaí",
+    "nome": "Açaí com Leitinho",
+    "cor": "acai-leitinho",
+    "embalagem": {
+      "tipo": "balde",
+      "volume": "10 L",
+      "opcoes": [
+        "10 L"
+      ],
+      "resumo": "Açaí · Balde 10 L",
+      "exclusivo10L": true
+    },
+    "descricao": "Açaí bem cremoso mesclado com o sabor suave do leitinho. Combinação queridinha nas sorveterias.",
+    "seloAcucar": true,
+    "alergicos": "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)",
+    "ingredientes": "Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor açaí com leitinho. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-com-morango",
+    "categoria": "acai",
+    "linha": "Açaí",
+    "nome": "Açaí com Morango",
+    "cor": "acai-morango",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1 L",
+      "opcoes": [
+        "1 L",
+        "10 L"
+      ],
+      "resumo": "Açaí · 1 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Açaí encorpado com calda doce de morango que traz frescor a cada colherada.",
+    "seloAcucar": true,
+    "alergicos": "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)",
+    "ingredientes": "Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor açaí com morango. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-puro",
+    "categoria": "acai",
+    "linha": "Açaí",
+    "nome": "Açaí Puro",
+    "cor": "acai",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1 L",
+      "opcoes": [
+        "1 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Açaí · 1 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso, gelado no ponto certo e pronto pra tomar puro ou montar com seus acompanhamentos.",
+    "seloAcucar": true,
+    "alergicos": "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)",
+    "ingredientes": "Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor açaí puro. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-trufado",
+    "categoria": "acai",
+    "linha": "Açaí",
+    "nome": "Açaí Trufado",
+    "cor": "acai-trufado",
+    "embalagem": {
+      "tipo": "pote",
+      "volume": "1 L",
+      "opcoes": [
+        "1 L",
+        "5 L",
+        "10 L"
+      ],
+      "resumo": "Açaí · 1 L, 5 L, 10 L",
+      "exclusivo10L": false
+    },
+    "descricao": "O encontro do nosso açaí cremoso com camadas generosas de trufa de chocolate.",
+    "seloAcucar": true,
+    "alergicos": "PODE CONTER LEITE E DERIVADOS DE SOJA. NÃO CONTÉM GLÚTEN. (Conferir texto integral do rótulo oficial da embalagem.)",
+    "ingredientes": "Polpa de açaí selecionada, água filtrada, açúcar, xarope de glicose, estabilizantes e complemento sabor açaí trufado. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "60 g (1 bola)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "abacaxi",
+    "categoria": "picoles",
+    "linha": "Fruta",
+    "nome": "Abacaxi",
+    "cor": "abacaxi",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Fruta · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Leve, refrescante e com gostinho de abacaxi gelado pra espantar o calor em segundos.",
+    "seloAcucar": true,
+    "alergicos": "NÃO CONTÉM GLÚTEN. PODE CONTER DERIVADOS DE LEITE E SOJA (equipamento compartilhado).",
+    "ingredientes": "Água filtrada, açúcar, preparo/polpa sabor abacaxi, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "92",
+          "porcao": "65",
+          "vd": "3"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "21",
+          "porcao": "15",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "19",
+          "porcao": "13",
+          "vd": "26"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "18",
+          "porcao": "13",
+          "vd": "1"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": "./assets/produtos/card-picole-abacaxi.png",
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "groselha",
+    "categoria": "picoles",
+    "linha": "Fruta",
+    "nome": "Groselha",
+    "cor": "groselha",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Fruta · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Clássico da infância: docinho, vibrante e super refrescante em qualquer hora da tarde.",
+    "seloAcucar": true,
+    "alergicos": "NÃO CONTÉM GLÚTEN. PODE CONTER DERIVADOS DE LEITE E SOJA (equipamento compartilhado).",
+    "ingredientes": "Água filtrada, açúcar, preparo/polpa sabor groselha, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "92",
+          "porcao": "65",
+          "vd": "3"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "21",
+          "porcao": "15",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "19",
+          "porcao": "13",
+          "vd": "26"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "18",
+          "porcao": "13",
+          "vd": "1"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "limao",
+    "categoria": "picoles",
+    "linha": "Fruta",
+    "nome": "Limão",
+    "cor": "limao",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Fruta · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Azedinho na medida e ultra refrescante — o companheiro perfeito pros dias mais quentes.",
+    "seloAcucar": true,
+    "alergicos": "NÃO CONTÉM GLÚTEN. PODE CONTER DERIVADOS DE LEITE E SOJA (equipamento compartilhado).",
+    "ingredientes": "Água filtrada, açúcar, preparo/polpa sabor limão, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "92",
+          "porcao": "65",
+          "vd": "3"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "21",
+          "porcao": "15",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "19",
+          "porcao": "13",
+          "vd": "26"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "18",
+          "porcao": "13",
+          "vd": "1"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "maracuja",
+    "categoria": "picoles",
+    "linha": "Fruta",
+    "nome": "Maracujá",
+    "cor": "maracuja",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Fruta · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Sabor tropical intenso com o equilíbrio certo entre o doce e o ácido do maracujá.",
+    "seloAcucar": true,
+    "alergicos": "NÃO CONTÉM GLÚTEN. PODE CONTER DERIVADOS DE LEITE E SOJA (equipamento compartilhado).",
+    "ingredientes": "Água filtrada, açúcar, preparo/polpa sabor maracujá, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "92",
+          "porcao": "65",
+          "vd": "3"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "21",
+          "porcao": "15",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "19",
+          "porcao": "13",
+          "vd": "26"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "18",
+          "porcao": "13",
+          "vd": "1"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "uva",
+    "categoria": "picoles",
+    "linha": "Fruta",
+    "nome": "Uva",
+    "cor": "uva",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Fruta · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Aquele picolé de uva roxinho, gelado e cheio de sabor que todo mundo ama desde criança.",
+    "seloAcucar": true,
+    "alergicos": "NÃO CONTÉM GLÚTEN. PODE CONTER DERIVADOS DE LEITE E SOJA (equipamento compartilhado).",
+    "ingredientes": "Água filtrada, açúcar, preparo/polpa sabor uva, acidulante ácido cítrico, estabilizantes e aromatizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "92",
+          "porcao": "65",
+          "vd": "3"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "23",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "21",
+          "porcao": "15",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "19",
+          "porcao": "13",
+          "vd": "26"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,2",
+          "porcao": "0,1",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "18",
+          "porcao": "13",
+          "vd": "1"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate",
+    "categoria": "picoles",
+    "linha": "Cremosos",
+    "nome": "Chocolate",
+    "cor": "chocolate",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Cremosos · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Picolé macio de chocolate no ponto certo de doçura pra matar a vontade na hora.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "coco-branco",
+    "categoria": "picoles",
+    "linha": "Cremosos",
+    "nome": "Coco Branco",
+    "cor": "coco-branco",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Cremosos · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso e levinho, com o sabor caseiro de coco que faz parte da nossa história.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor coco branco, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leite-condensado",
+    "categoria": "picoles",
+    "linha": "Cremosos",
+    "nome": "Leite Condensado",
+    "cor": "leite-condensado",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Cremosos · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Textura macia e gostinho irresistível de leite condensado geladinho no palito.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leite condensado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "milho-verde",
+    "categoria": "picoles",
+    "linha": "Cremosos",
+    "nome": "Milho Verde",
+    "cor": "milho-verde",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Cremosos · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Receita queridinha do interior: cremoso, aromático e com sabor autêntico de milho verde.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor milho verde, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "morango",
+    "categoria": "picoles",
+    "linha": "Cremosos",
+    "nome": "Morango",
+    "cor": "morango",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Cremosos · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso, suave e com o sabor clássico de morango que não falta em nenhum freezer Davi.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor morango, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "coco-queimado",
+    "categoria": "picoles",
+    "linha": "Ao leite",
+    "nome": "Coco Queimado",
+    "cor": "coco-queimado",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Ao leite · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Sabor caramelizado de coco queimado com textura cremosa que conquista logo na primeira mordida.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor coco queimado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "goiaba",
+    "categoria": "picoles",
+    "linha": "Ao leite",
+    "nome": "Goiaba",
+    "cor": "goiaba",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Ao leite · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Goiaba bem doce batida ao leite, lembrando sobremesa da roça servida bem gelada.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor goiaba, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "abacaxi-suico-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Abacaxi Suíço",
+    "cor": "abacaxi-suico",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Casquinha refrescante de abacaxi com recheio super cremoso de leite condensado.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor abacaxi suíço, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "chocolate-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Chocolate",
+    "cor": "chocolate",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Chocolate por fora e recheio cremoso por dentro — dose dupla pra quem ama chocolate.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor chocolate, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "coco-branco-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Coco Branco",
+    "cor": "coco-branco",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Picolé cremoso de coco com miolo generoso de leite condensado que surpreende na mordida.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor coco branco, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leite-condensado-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Leite Condensado",
+    "cor": "leite-condensado",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Cremoso de leite condensado com ainda mais recheio macio bem no centro do palito.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leite condensado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leitinho-trufado-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Leitinho Trufado",
+    "cor": "leitinho-trufado",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Picolé de leitinho envolvendo um recheio farto e cremoso de trufa de chocolate.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leitinho trufado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "limao-suico-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Limão Suíço",
+    "cor": "limao-suico",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "O contraste perfeito do limão refrescante por fora com leite condensado cremoso por dentro.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor limão suíço, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "milho-verde-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Milho Verde",
+    "cor": "milho-verde",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Nosso clássico milho verde elevado com um recheio cremoso que derrete na boca.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor milho verde, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "morango-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Morango",
+    "cor": "morango",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Morango frutado por fora e recheio docinho de leite condensado no meio.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor morango, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "mousse-de-maracuja-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Mousse de Maracujá",
+    "cor": "mousse-maracuja",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Sabor intenso de maracujá com recheio cremoso que deixa cada mordida ainda mais especial.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor mousse de maracujá, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "uva-recheado",
+    "categoria": "picoles",
+    "linha": "Recheados",
+    "nome": "Uva",
+    "cor": "uva",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "95 ml",
+      "opcoes": [
+        "95 ml · unidade"
+      ],
+      "resumo": "Recheados · 95 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Refrescância da uva envolvendo um recheio cremoso e doce na medida certa.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor uva, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "95 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "skimo",
+    "categoria": "picoles",
+    "linha": "Especiais",
+    "nome": "Skimo",
+    "cor": "skimo",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Especiais · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Coração macio de creme envolvido por uma casquinha crocante de chocolate.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor skimo, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "brigadeiro",
+    "categoria": "picoles",
+    "linha": "Especiais",
+    "nome": "Brigadeiro",
+    "cor": "brigadeiro",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "70 ml",
+      "opcoes": [
+        "70 ml · unidade"
+      ],
+      "resumo": "Especiais · 70 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Picolé cremoso de brigadeiro com cobertura e granulado pra matar a vontade de festa.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor brigadeiro, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "70 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "acai-com-leitinho-paleta",
+    "categoria": "picoles",
+    "linha": "Paletas mexicanas",
+    "nome": "Açaí com Leitinho",
+    "cor": "acai-leitinho",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "123 ml",
+      "opcoes": [
+        "123 ml · unidade"
+      ],
+      "resumo": "Paletas mexicanas · 123 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Paleta generosa de açaí recheada com creme de leitinho. Refrescante e irresistível.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor açaí com leitinho, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "123 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "brigadeiro-paleta",
+    "categoria": "picoles",
+    "linha": "Paletas mexicanas",
+    "nome": "Brigadeiro",
+    "cor": "brigadeiro",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "123 ml",
+      "opcoes": [
+        "123 ml · unidade"
+      ],
+      "resumo": "Paletas mexicanas · 123 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Paleta encorpada de chocolate com recheio cremoso de brigadeiro em tamanho especial.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor brigadeiro, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "123 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "leitinho-trufado-paleta",
+    "categoria": "picoles",
+    "linha": "Paletas mexicanas",
+    "nome": "Leitinho Trufado",
+    "cor": "leitinho-trufado",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "123 ml",
+      "opcoes": [
+        "123 ml · unidade"
+      ],
+      "resumo": "Paletas mexicanas · 123 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Paleta macia de leitinho com recheio farto de trufa cremosa de chocolate.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor leitinho trufado, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "123 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  },
+  {
+    "slug": "morango-paleta",
+    "categoria": "picoles",
+    "linha": "Paletas mexicanas",
+    "nome": "Morango",
+    "cor": "morango",
+    "embalagem": {
+      "tipo": "picole",
+      "volume": "123 ml",
+      "opcoes": [
+        "123 ml · unidade"
+      ],
+      "resumo": "Paletas mexicanas · 123 ml",
+      "exclusivo10L": false
+    },
+    "descricao": "Paleta de morango bem frutada com recheio generoso de leite condensado.",
+    "seloAcucar": true,
+    "alergicos": "CONTÉM LEITE E DERIVADOS E DERIVADOS DE SOJA. PODE CONTER AMENDOIM, AVELÃ, PISTACHE E TRIGO. CONTÉM LACTOSE.",
+    "ingredientes": "Água filtrada, açúcar, leite em pó integral, gordura vegetal, xarope de glicose, preparo sabor morango, emulsificantes e estabilizantes. (Texto provisório sujeito à conferência integral com o rótulo oficial.)",
+    "conservacao": "Manter congelado a -18 °C ou mais frio. Depois de aberto ou descongelado, consumir imediatamente e não recongelar.",
+    "tabelaNutricional": {
+      "porcao": "123 ml (1 unidade)",
+      "linhas": [
+        {
+          "nutriente": "Valor energético (kcal)",
+          "por100g": "195",
+          "porcao": "117",
+          "vd": "6"
+        },
+        {
+          "nutriente": "Carboidratos (g)",
+          "por100g": "27",
+          "porcao": "16",
+          "vd": "5"
+        },
+        {
+          "nutriente": "Açúcares totais (g)",
+          "por100g": "22",
+          "porcao": "13",
+          "vd": "-"
+        },
+        {
+          "nutriente": "Açúcares adicionados (g)",
+          "por100g": "18",
+          "porcao": "11",
+          "vd": "22"
+        },
+        {
+          "nutriente": "Proteínas (g)",
+          "por100g": "3,1",
+          "porcao": "1,9",
+          "vd": "4"
+        },
+        {
+          "nutriente": "Gorduras totais (g)",
+          "por100g": "8,2",
+          "porcao": "4,9",
+          "vd": "8"
+        },
+        {
+          "nutriente": "Gorduras saturadas (g)",
+          "por100g": "5,4",
+          "porcao": "3,2",
+          "vd": "16"
+        },
+        {
+          "nutriente": "Gorduras trans (g)",
+          "por100g": "0",
+          "porcao": "0",
+          "vd": "0"
+        },
+        {
+          "nutriente": "Fibras alimentares (g)",
+          "por100g": "0,3",
+          "porcao": "0,2",
+          "vd": "1"
+        },
+        {
+          "nutriente": "Sódio (mg)",
+          "por100g": "58",
+          "porcao": "35",
+          "vd": "2"
+        }
+      ]
+    },
+    "imagens": {
+      "transparente": null,
+      "ambientada": null
+    }
+  }
+]

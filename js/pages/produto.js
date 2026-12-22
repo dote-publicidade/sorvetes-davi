@@ -1,27 +1,11 @@
-/* Ficha de Produto (Figma 14072:2035 + 14073:2353) — Slideshow de 2 imagens, specs abertas e carrossel de relacionados */
+/* Ficha de Produto (Figma 14072:2035 + 14073:2353) — Alimentada por produtos.json */
 import { initLayout } from "../components/layout.js";
 import { renderCatalogCard } from "../components/sabor-card.js";
-import { CATEGORIES, SABORES } from "../data/sabores.js";
+import { CATEGORIES, loadProdutos } from "../data/infos.js";
 import { esc } from "../utils/dom.js";
 
-/* Placeholder padrão para a foto ambientada (Slide 2) — substitua por sabor no mapa PRODUCT_MEDIA abaixo */
-const DEFAULT_AMBIENT_PLACEHOLDER = "./assets/figma/pd-abacaxi-2l-ambientado.png";
-
-/* Mídia por produto (chave "categoria/slug"): transparente (Slide 1) e ambientada (Slide 2) */
-const PRODUCT_MEDIA = {
-  "sorvetes/abacaxi": {
-    transparent: "./assets/figma/pd-abacaxi-2l-transparente.png",
-    ambient: "./assets/figma/pd-abacaxi-2l-ambientado.png"
-  },
-  "sorvetes/tentacao": {
-    transparent: "./assets/figma/card-tentacao-2l.png",
-    ambient: DEFAULT_AMBIENT_PLACEHOLDER
-  },
-  "picoles/abacaxi": {
-    transparent: "./assets/figma/card-picole-abacaxi.png",
-    ambient: DEFAULT_AMBIENT_PLACEHOLDER
-  }
-};
+/* Placeholder padrão para a foto ambientada (Slide 2) quando imagens.ambientada for null no JSON */
+const DEFAULT_AMBIENT_PLACEHOLDER = "./assets/produtos/abacaxi-2l-ambientado.png";
 
 const CAT_LABELS = {
   sorvetes: { others: "Outros Sorvetes", all: "Ver todos os Sorvetes" },
@@ -39,7 +23,6 @@ function parseHex(hex) {
   return { r, g, b };
 }
 
-/* Detecta fundos vermelhos/morango próximos de #C51718 para inverter o CTA primário e manter contraste */
 function isReddishBackground(hex) {
   const rgb = parseHex(hex);
   if (!rgb) return false;
@@ -55,8 +38,8 @@ function hashSlug(str) {
 }
 
 /* Seleciona produtos variados da mesma categoria (Picolés, Sorvetes ou Açaí) de forma determinística por sabor */
-function pickVariedRelated(current, maxCount = 9) {
-  const pool = SABORES.filter((s) => s.categoria === current.categoria && s.slug !== current.slug);
+function pickVariedRelated(current, allProducts, maxCount = 9) {
+  const pool = allProducts.filter((s) => s.categoria === current.categoria && s.slug !== current.slug);
   if (pool.length <= maxCount) {
     const offset = pool.length ? hashSlug(current.slug) % pool.length : 0;
     return [...pool.slice(offset), ...pool.slice(0, offset)];
@@ -65,7 +48,6 @@ function pickVariedRelated(current, maxCount = 9) {
   const seed = hashSlug(current.slug);
 
   if (current.categoria === "picoles") {
-    // Intercala linhas diferentes de picolés (Fruta, Cremosos, Recheados, Ao leite, Especiais, Paletas)
     const groupsMap = new Map();
     pool.forEach((item) => {
       if (!groupsMap.has(item.linha)) groupsMap.set(item.linha, []);
@@ -96,7 +78,6 @@ function pickVariedRelated(current, maxCount = 9) {
     return result;
   }
 
-  // Sorvetes: distribui com passo primo pelo catálogo para variar sabores e cores
   const stride = 5;
   const start = seed % pool.length;
   const picked = [];
@@ -113,7 +94,7 @@ function pickVariedRelated(current, maxCount = 9) {
 }
 
 function getNutriRowClass(label) {
-  const l = label.toLowerCase();
+  const l = String(label || "").toLowerCase();
   if (l.includes("açúcares adicionados") || l.includes("acucares adicionados")) return "is-sub-2";
   if (
     l.includes("açúcares totais") ||
@@ -173,7 +154,6 @@ function initSlideshow() {
     });
   });
 
-  // Navegação por teclado nas bolinhas
   container.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight") {
       e.preventDefault();
@@ -184,7 +164,6 @@ function initSlideshow() {
     }
   });
 
-  // Swipe horizontal no mobile/touch
   let touchStartX = 0;
   container.addEventListener(
     "touchstart",
@@ -225,7 +204,7 @@ function initRelatedCarousel() {
   };
 
   const scrollByCard = (dir) => {
-    const firstCard = track.querySelector(".pr-card");
+    const firstCard = track.querySelector(".dv-flavor-card");
     const step = firstCard ? firstCard.getBoundingClientRect().width + 16 : 320;
     track.scrollBy({ left: dir * step, behavior: "smooth" });
   };
@@ -238,36 +217,43 @@ function initRelatedCarousel() {
   requestAnimationFrame(updateArrows);
 }
 
-function initProductDetail() {
-  const params = new URLSearchParams(window.location.search);
-  const catId = params.get("categoria");
-  const slug = params.get("sabor");
-  const sabor = SABORES.find((s) => s.categoria === catId && s.slug === slug);
-
+async function initProductDetail() {
   const shell = document.getElementById("product-detail-shell");
   const notFound = document.getElementById("product-not-found");
 
-  if (!sabor) {
+  let allProducts = [];
+  try {
+    allProducts = await loadProdutos();
+  } catch (err) {
+    console.error("Erro ao carregar produtos.json:", err);
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const catId = params.get("categoria");
+  const slug = params.get("sabor");
+  const produto = allProducts.find((p) => p.categoria === catId && p.slug === slug);
+
+  if (!produto) {
     document.body.classList.remove("has-sticky-cta");
     if (shell) shell.hidden = true;
     if (notFound) notFound.hidden = false;
     return;
   }
 
-  const cat = CATEGORIES[sabor.categoria];
-  const labels = CAT_LABELS[sabor.categoria] || { others: "Outros sabores", all: "Ver todos" };
-  const isPicole = sabor.categoria === "picoles";
+  const cat = CATEGORIES[produto.categoria];
+  const labels = CAT_LABELS[produto.categoria] || { others: "Outros sabores", all: "Ver todos" };
+  const isPicole = produto.categoria === "picoles";
   const catHref = `./produtos.html?categoria=${cat.id}`;
-  const mediaKey = `${sabor.categoria}/${sabor.slug}`;
-  const media = PRODUCT_MEDIA[mediaKey] || {};
+  const emb = produto.embalagem || {};
+  const imgs = produto.imagens || {};
 
-  document.title = `${sabor.nome} (${cat.nome}) — Sorvetes Davi`;
+  document.title = `${produto.nome} (${cat.nome}) — Sorvetes Davi`;
 
   // 1. Fundo colorido do sabor + contraste WCAG AA automático
   const banner = document.getElementById("product-hero-banner");
-  banner.style.backgroundColor = `var(--sabor-${sabor.cor})`;
+  banner.style.backgroundColor = `var(--sabor-${produto.cor})`;
   const hex = getComputedStyle(document.documentElement)
-    .getPropertyValue(`--sabor-${sabor.cor}`)
+    .getPropertyValue(`--sabor-${produto.cor}`)
     .trim();
 
   if (hex) {
@@ -287,19 +273,19 @@ function initProductDetail() {
 
   // 2. Slideshow: Slide 1 (recorte transparente) e Slide 2 (foto ambientada / placeholder)
   const mainPanel = document.getElementById("product-view-main");
-  if (media.transparent) {
+  if (imgs.transparente) {
     const imgCls = isPicole ? "pd-cutout-img pd-cutout-img--picole" : "pd-cutout-img";
-    mainPanel.innerHTML = `<img class="${imgCls}" src="${media.transparent}" alt="${esc(sabor.nome)} Sorvetes Davi" />`;
+    mainPanel.innerHTML = `<img class="${imgCls}" src="${esc(imgs.transparente)}" alt="${esc(produto.nome)} Sorvetes Davi" />`;
   } else if (isPicole) {
-    mainPanel.innerHTML = `<span class="dv-picole pd-cutout-picole" style="--massa: var(--massa-${sabor.cor})" role="img" aria-label="Picolé ${esc(sabor.nome)}"></span>`;
+    mainPanel.innerHTML = `<span class="dv-picole pd-cutout-picole" style="--massa: var(--massa-${produto.cor})" role="img" aria-label="Picolé ${esc(produto.nome)}"></span>`;
   } else {
-    mainPanel.innerHTML = `<davi-embalagem class="pd-cutout-emb" tipo="${sabor.embTipo}" sabor="${sabor.cor}" nome="${esc(sabor.nome)}" volume="${esc(sabor.embVolume)}"></davi-embalagem>`;
+    mainPanel.innerHTML = `<davi-embalagem class="pd-cutout-emb" tipo="${esc(emb.tipo || "pote")}" sabor="${esc(produto.cor)}" nome="${esc(produto.nome)}" volume="${esc(emb.volume || "2 L")}"></davi-embalagem>`;
   }
 
   const ambientImg = document.getElementById("product-ambient-img");
   if (ambientImg) {
-    ambientImg.src = media.ambient || DEFAULT_AMBIENT_PLACEHOLDER;
-    ambientImg.alt = `Foto ambientada de ${sabor.nome} Sorvetes Davi`;
+    ambientImg.src = imgs.ambientada || DEFAULT_AMBIENT_PLACEHOLDER;
+    ambientImg.alt = `Foto ambientada de ${produto.nome} Sorvetes Davi`;
   }
 
   initSlideshow();
@@ -307,40 +293,40 @@ function initProductDetail() {
   // 3. Textos, apresentações, selo ANVISA e CTAs
   const catLink = document.getElementById("product-cat-link");
   catLink.href = catHref;
-  catLink.textContent = isPicole ? `${cat.nome} · ${sabor.linha}` : cat.nome;
+  catLink.textContent = isPicole ? `${cat.nome} · ${produto.linha}` : cat.nome;
 
-  document.getElementById("product-title").textContent = sabor.nome;
-  document.getElementById("product-desc").textContent = sabor.desc;
+  document.getElementById("product-title").textContent = produto.nome;
+  document.getElementById("product-desc").textContent = produto.descricao;
 
   const badge10L = document.getElementById("product-badge-10l");
-  if (badge10L) badge10L.hidden = !sabor.exclusivo10L;
+  if (badge10L) badge10L.hidden = !emb.exclusivo10L;
 
-  document.getElementById("product-chips").innerHTML = sabor.embalagens
-    .map((emb) => `<span class="pd-size">${esc(emb)}</span>`)
+  document.getElementById("product-chips").innerHTML = (emb.opcoes || [])
+    .map((opcao) => `<span class="pd-size">${esc(opcao)}</span>`)
     .join("");
 
   const anvisaWrap = document.getElementById("product-anvisa");
-  if (anvisaWrap) anvisaWrap.hidden = !sabor.seloAcucar;
+  if (anvisaWrap) anvisaWrap.hidden = !produto.seloAcucar;
 
   const secCta = document.getElementById("product-sec-cta");
   secCta.href = catHref;
   secCta.textContent = labels.others;
 
   // 4. Informações técnicas abertas (Ingredientes, Tabela Nutricional, Conservação, Alérgicos)
-  document.getElementById("product-ingredients").textContent = sabor.ingredientes;
-  document.getElementById("product-portion").textContent = `Porção: ${sabor.nutricional.porcao}`;
-  document.getElementById("product-conservation").textContent = sabor.conservacao;
-  document.getElementById("product-allergens").textContent = sabor.alergicos;
+  document.getElementById("product-ingredients").textContent = produto.ingredientes;
+  document.getElementById("product-portion").textContent = `Porção: ${produto.tabelaNutricional.porcao}`;
+  document.getElementById("product-conservation").textContent = produto.conservacao;
+  document.getElementById("product-allergens").textContent = produto.alergicos;
 
-  document.getElementById("product-nutri-body").innerHTML = sabor.nutricional.linhas
-    .map(([nome, cem, porc, vd]) => {
-      const rowCls = getNutriRowClass(nome);
+  document.getElementById("product-nutri-body").innerHTML = produto.tabelaNutricional.linhas
+    .map((linha) => {
+      const rowCls = getNutriRowClass(linha.nutriente);
       return `
         <tr${rowCls ? ` class="${rowCls}"` : ""}>
-          <td>${esc(nome)}</td>
-          <td>${esc(cem)}</td>
-          <td>${esc(porc)}</td>
-          <td>${esc(vd)}</td>
+          <td>${esc(linha.nutriente)}</td>
+          <td>${esc(linha.por100g)}</td>
+          <td>${esc(linha.porcao)}</td>
+          <td>${esc(linha.vd)}</td>
         </tr>
       `;
     })
@@ -351,7 +337,7 @@ function initProductDetail() {
   relLink.href = catHref;
   relLink.textContent = labels.all;
 
-  const related = pickVariedRelated(sabor, 9);
+  const related = pickVariedRelated(produto, allProducts, 9);
   document.getElementById("product-related-grid").innerHTML = related.map(renderCatalogCard).join("");
   initRelatedCarousel();
 }

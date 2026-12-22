@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sabor — Sorvetes Davi</title>
   <meta name="description" content="Ficha completa do sabor Sorvetes Davi com apresentações, ingredientes, tabela nutricional, conservação e alérgicos." />
-  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/pages.css" />
-  <link rel="stylesheet" href="./css/produtos-figma.css" />
-  <link rel="stylesheet" href="./css/produto-figma.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/pages/produto.css" />
 </head>
 <body class="has-sticky-cta">
   <div data-partial="header"></div>
@@ -49,7 +49,7 @@
             <div class="pd-slides">
               <!-- Slide 1: Produto com fundo transparente + forma D -->
               <div class="pd-slide pd-slide--cutout is-active" id="pd-slide-0" data-slide="0" aria-hidden="false">
-                <img class="pd-slide__d" src="./assets/figma/pd-hero-d.svg" alt="" aria-hidden="true" />
+                <img class="pd-slide__d" src="./assets/vetores/d-produto-hero.svg" alt="" aria-hidden="true" />
                 <div class="pd-slide__cutout-wrap" id="product-view-main"></div>
               </div>
 
@@ -58,7 +58,7 @@
                 <img
                   class="pd-slide__ambient-img"
                   id="product-ambient-img"
-                  src="./assets/figma/pd-abacaxi-2l-ambientado.png"
+                  src="./assets/produtos/abacaxi-2l-ambientado.png"
                   alt="Foto ambientada do produto Sorvetes Davi"
                 />
               </div>
@@ -102,7 +102,7 @@
               <div class="pd-anvisa" id="product-anvisa">
                 <img
                   class="pd-anvisa__img"
-                  src="./assets/figma/pd-selo-acucar.png"
+                  src="./assets/marca/selo-acucar.png"
                   alt="Alto em açúcar adicionado"
                   width="150"
                   height="35"
@@ -110,8 +110,8 @@
               </div>
 
               <div class="pd-actions">
-                <a class="pd-btn pd-btn--primary" href="./onde-encontrar.html">Onde encontrar</a>
-                <a class="pd-btn pd-btn--outline" id="product-sec-cta" href="./produtos.html?categoria=sorvetes">
+                <a class="dv-btn dv-btn--morango" href="./onde-encontrar.html">Onde encontrar</a>
+                <a class="dv-btn dv-btn--outline-current" id="product-sec-cta" href="./produtos.html?categoria=sorvetes">
                   Outros Sorvetes
                 </a>
               </div>
@@ -172,11 +172,11 @@
 
       <!-- 3. VOCÊ TAMBÉM VAI GOSTAR (ONDA NEVE + CREME + DAVIZINHO + CARROSSEL) -->
       <section class="pd-related" aria-label="Produtos relacionados">
-        <img class="pd-related__wave" src="./assets/figma/pd-onda-neve.svg" alt="" aria-hidden="true" />
+        <img class="dv-wave" src="./assets/vetores/onda-neve.svg" alt="" aria-hidden="true" />
         <div class="pd-related__inner">
           <div class="pd-related__head">
             <h2 class="pd-related__title">Você também vai gostar</h2>
-            <a class="pd-related__all" id="product-related-link" href="./produtos.html?categoria=sorvetes">
+            <a class="dv-btn dv-btn--lg dv-btn--outline" id="product-related-link" href="./produtos.html?categoria=sorvetes">
               Ver todos os Sorvetes
             </a>
           </div>
@@ -184,31 +184,31 @@
           <div class="pd-related__row">
             <div class="pd-related__mascot">
               <img
-                src="./assets/figma/pd-davizinho-sorvete.png"
+                src="./assets/davizinho/davizinho-sorvete-busto.webp"
                 alt="Davizinho sorrindo segurando uma casquinha de sorvete"
                 loading="lazy"
               />
             </div>
 
-            <div class="pd-carousel-wrap">
+            <div class="dv-carousel-wrap pd-related__carousel">
               <button
                 type="button"
-                class="pd-carousel-arrow"
+                class="dv-carousel-arrow"
                 id="pd-rel-prev"
                 aria-label="Sabores anteriores"
               >
-                <img src="./assets/figma/arrow-circle-left.svg" alt="" width="32" height="32" />
+                <i class="ph ph-arrow-circle-left" aria-hidden="true"></i>
               </button>
 
-              <div class="pd-carousel" id="product-related-grid" aria-label="Sabores recomendados"></div>
+              <div class="dv-carousel" id="product-related-grid" aria-label="Sabores recomendados"></div>
 
               <button
                 type="button"
-                class="pd-carousel-arrow"
+                class="dv-carousel-arrow"
                 id="pd-rel-next"
                 aria-label="Próximos sabores"
               >
-                <img src="./assets/figma/arrow-circle-right.svg" alt="" width="32" height="32" />
+                <i class="ph ph-arrow-circle-right" aria-hidden="true"></i>
               </button>
             </div>
           </div>
@@ -218,7 +218,7 @@
       <!-- CTA FIXO MOBILE -->
       <div class="mobile-sticky-cta">
         <a class="dv-botao" href="./onde-encontrar.html">
-          Onde encontrar este sabor <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+          Onde encontrar este sabor <i class="ph ph-arrow-right" aria-hidden="true"></i>
         </a>
       </div>
     </div>

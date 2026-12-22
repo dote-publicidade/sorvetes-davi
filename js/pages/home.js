@@ -1,7 +1,7 @@
 /* Home — Animação Smart Animate do Banner (3 variantes), duplicação do marquee e carrossel Bola ou Palito */
 import { initLayout } from "../components/layout.js";
 import { renderHomeCarouselCard } from "../components/sabor-card.js";
-import { FEATURED_CAROUSEL } from "../data/sabores.js";
+import { FEATURED_CAROUSEL_KEYS, loadProdutos } from "../data/infos.js";
 
 const BANNER_CTAS = [
   "./produtos.html?categoria=sorvetes",
@@ -84,17 +84,26 @@ function initMarquee() {
   track.appendChild(clone);
 }
 
-function initCarousel() {
+async function initCarousel() {
   const carousel = document.getElementById("fg-carousel");
   const prevBtn = document.getElementById("fg-carousel-prev");
   const nextBtn = document.getElementById("fg-carousel-next");
   if (!carousel) return;
 
-  const extraHtml = FEATURED_CAROUSEL.slice(0, 6).map(renderHomeCarouselCard).join("");
-  carousel.insertAdjacentHTML("beforeend", extraHtml);
-
   prevBtn?.addEventListener("click", () => carousel.scrollBy({ left: -320, behavior: "smooth" }));
   nextBtn?.addEventListener("click", () => carousel.scrollBy({ left: 320, behavior: "smooth" }));
+
+  try {
+    const allProducts = await loadProdutos();
+    const byKey = new Map(allProducts.map((p) => [`${p.categoria}/${p.slug}`, p]));
+    const featured = FEATURED_CAROUSEL_KEYS.slice(0, 6)
+      .map((key) => byKey.get(key))
+      .filter(Boolean);
+
+    carousel.insertAdjacentHTML("beforeend", featured.map(renderHomeCarouselCard).join(""));
+  } catch (err) {
+    console.error("Erro ao carregar destaques do carrossel:", err);
+  }
 }
 
 initLayout();

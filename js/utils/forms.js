@@ -33,7 +33,12 @@ export function bindMasks(root = document) {
 }
 
 export function setFieldError(fieldEl, message) {
-  const wrap = fieldEl.closest(".dv-campo") || fieldEl.closest(".dv-aceite")?.parentElement;
+  const wrap =
+    fieldEl.closest(".dv-field") ||
+    fieldEl.closest(".dv-campo") ||
+    fieldEl.closest(".dv-aceite")?.parentElement ||
+    fieldEl.closest(".ct-aceite")?.parentElement ||
+    fieldEl.closest(".rv-aceite")?.parentElement;
   if (!wrap) return;
   fieldEl.setAttribute("aria-invalid", message ? "true" : "false");
 
@@ -44,7 +49,7 @@ export function setFieldError(fieldEl, message) {
       err.className = "dv-erro";
       wrap.appendChild(err);
     }
-    err.innerHTML = `<span class="dv-i dv-i--warning-circle" aria-hidden="true"></span> ${esc(message)}`;
+    err.innerHTML = `<i class="ph ph-warning-circle" aria-hidden="true"></i> ${esc(message)}`;
   } else if (err) {
     err.remove();
   }

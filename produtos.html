@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Produtos — Sorvetes Davi</title>
   <meta name="description" content="Conheça os 62 sabores da Sorvetes Davi: 28 picolés, 29 sorvetes e 5 açaís feitos em Franca há mais de 30 anos." />
-  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/pages.css" />
-  <link rel="stylesheet" href="./css/produtos-figma.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/pages/produtos.css" />
 </head>
 <body>
   <div data-partial="header"></div>
@@ -26,7 +27,7 @@
           <h1 class="sr-only">Todos os produtos Sorvetes Davi</h1>
           <img
             class="pr-banner__todos-img"
-            src="./assets/figma/prod-banner-todos.png"
+            src="./assets/produtos/categoria-todos.png"
             alt="Linha completa Sorvetes Davi: potes de sorvete, picolés e açaí"
           />
         </div>
@@ -43,7 +44,7 @@
             <img
               class="pr-banner__img pr-banner__img--picoles"
               id="pr-banner-img"
-              src="./assets/figma/prod-banner-picoles.png"
+              src="./assets/produtos/categoria-picoles.png"
               alt="Picolés Sorvetes Davi"
             />
           </div>
@@ -56,10 +57,10 @@
       <div class="pr-toolbar__inner">
         <div class="pr-filters">
           <div class="pr-cats" role="group" aria-label="Categorias de produtos" id="pr-cats">
-            <button type="button" class="pr-cat-btn" data-cat-btn="todos" aria-pressed="true">Todos</button>
-            <button type="button" class="pr-cat-btn" data-cat-btn="picoles" aria-pressed="false">Picolés</button>
-            <button type="button" class="pr-cat-btn" data-cat-btn="sorvetes" aria-pressed="false">Sorvetes</button>
-            <button type="button" class="pr-cat-btn" data-cat-btn="acai" aria-pressed="false">Açaí</button>
+            <button type="button" class="dv-btn dv-btn--accent" data-cat-btn="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="dv-btn dv-btn--accent" data-cat-btn="picoles" aria-pressed="false">Picolés</button>
+            <button type="button" class="dv-btn dv-btn--accent" data-cat-btn="sorvetes" aria-pressed="false">Sorvetes</button>
+            <button type="button" class="dv-btn dv-btn--accent" data-cat-btn="acai" aria-pressed="false">Açaí</button>
           </div>
 
           <div class="pr-subfilters" role="group" aria-label="Filtrar por tipo ou tamanho" id="pr-subfilters" hidden></div>
@@ -69,10 +70,10 @@
           <p class="pr-count" id="catalog-count" aria-live="polite">Mostrando 62 sabores</p>
           <label class="pr-search">
             <span class="sr-only">Buscar sabor pelo nome</span>
-            <img class="pr-search__icon" src="./assets/figma/prod-icon-search.svg" alt="" width="22" height="22" aria-hidden="true" />
+            <i class="ph ph-magnifying-glass pr-search__icon" aria-hidden="true"></i>
             <input type="search" id="catalog-search-input" placeholder="Buscar sabor" autocomplete="off" />
             <button type="button" class="pr-search__clear" id="catalog-search-clear" aria-label="Limpar busca" hidden>
-              <span class="dv-i dv-i--x" aria-hidden="true"></span>
+              <i class="ph ph-x" aria-hidden="true"></i>
             </button>
           </label>
         </div>
@@ -103,7 +104,7 @@
 
     <!-- 4. FAIXA FINAL (CREME + ONDA NEVE + DAVIZINHO ACENANDO) -->
     <section class="pr-closing" aria-label="Onde encontrar e revenda">
-      <img class="pr-closing__wave" src="./assets/figma/qs-onda-neve.svg" alt="" aria-hidden="true" />
+      <img class="dv-wave dv-wave--overlay" src="./assets/vetores/onda-neve.svg" alt="" aria-hidden="true" />
       <div class="pr-closing__inner">
         <div class="pr-closing__copy">
           <h2 class="pr-closing__title">
@@ -111,13 +112,13 @@
             Veja onde encontrar.
           </h2>
           <div class="pr-closing__actions">
-            <a class="pr-btn pr-btn--primary" href="./onde-encontrar.html">Onde encontrar</a>
-            <a class="pr-btn pr-btn--outline" href="./seja-um-revendedor.html">Seja um revendedor</a>
+            <a class="dv-btn dv-btn--lg dv-btn--morango" href="./onde-encontrar.html">Onde encontrar</a>
+            <a class="dv-btn dv-btn--lg dv-btn--outline" href="./seja-um-revendedor.html">Seja um revendedor</a>
           </div>
         </div>
         <div class="pr-closing__mascot">
           <img
-            src="./assets/figma/prod-davizinho-acenando.png"
+            src="./assets/davizinho/davizinho-acenando.png"
             alt="Davizinho acenando com sorriso"
             loading="lazy"
           />

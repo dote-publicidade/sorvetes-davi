@@ -5,93 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Seja um revendedor — Sorvetes Davi</title>
   <meta name="description" content="Leve a Sorvetes Davi para o seu comércio: portfólio completo com 62 sabores, freezer em comodato, entrega própria e atendimento direto da fábrica." />
-  <link rel="icon" type="image/svg+xml" href="./assets/figma/logo-positivo.svg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/marca/logo-positivo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/pages/revendedor.css" />
 </head>
 <body>
   <div data-partial="header"></div>
 
-  <main id="conteudo-principal" class="page-offset" tabindex="-1">
-    <!-- 1. HERO -->
-    <section class="page-hero-morango dv-padrao dv-escuro">
-      <div class="dv-container page-hero-morango__grid">
-        <div>
-          <span class="dv-eyebrow">Parceiros comerciais</span>
+  <main id="conteudo-principal" class="rv-page page-offset" tabindex="-1">
+    <!-- 1. HERO MORANGO + DAVIZINHO COM POTES -->
+    <section class="dv-page-hero rv-hero dv-padrao dv-escuro" aria-label="Seja um revendedor Sorvetes Davi">
+      <div class="dv-page-hero__inner rv-hero__inner">
+        <div class="rv-hero__mascot">
+          <img
+            src="./assets/davizinho/davizinho-potes.png"
+            alt="Davizinho sorrindo segurando potes de Sorvetes Davi"
+          />
+        </div>
+        <div class="dv-page-hero__copy rv-hero__copy">
           <h1>Leve a Davi para o seu negócio.</h1>
           <p>
             Mais de 200 comércios em SP e MG já vendem os picolés, sorvetes e açaís da Davi. Vem ser o próximo.
           </p>
-          <div class="dv-acoes">
-            <a class="dv-botao dv-botao--citrus" href="#form-revendedor" id="scroll-to-revendedor">
-              Quero ser revendedor <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+          <div class="rv-hero__actions">
+            <a class="dv-btn dv-btn--cacau" href="#form-revendedor" id="scroll-to-revendedor">
+              Quero ser Revendedor
             </a>
-            <a class="dv-botao dv-botao--contorno-claro" href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Tenho%20um%20com%C3%A9rcio%20e%20quero%20saber%20como%20revender%20Sorvetes%20Davi." target="_blank" rel="noopener noreferrer">
-              <span class="dv-i dv-i--whatsapp-logo" aria-hidden="true"></span> Falar no WhatsApp
+            <a
+              class="dv-btn dv-btn--outline-light"
+              href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Tenho%20um%20com%C3%A9rcio%20e%20quero%20saber%20como%20revender%20Sorvetes%20Davi."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar no Whatsapp
             </a>
           </div>
-        </div>
-
-        <div class="reseller-band__photo">
-          <img src="./assets/campanha/vendedor-carrinho.png" alt="Vendedor com o carrinho Sorvetes Davi" />
         </div>
       </div>
     </section>
 
-    <!-- 2. NÚMEROS -->
-    <section class="dv-numeros-band dv-padrao dv-escuro" aria-label="Números da Sorvetes Davi">
+    <!-- 2. FAIXA DE NÚMEROS EM CACAU -->
+    <section class="rv-stats dv-escuro" aria-label="Números da Sorvetes Davi">
       <div class="dv-container">
-        <dl class="dv-numeros">
-          <div><dt>anos de tradição</dt><dd data-counter="30" data-suffix="+">30+</dd></div>
-          <div><dt>pontos de revenda</dt><dd data-counter="200" data-suffix="+">200+</dd></div>
-          <div><dt>cidades em SP e MG</dt><dd data-counter="35" data-suffix="+">35+</dd></div>
-          <div><dt>sabores e variações</dt><dd data-counter="60" data-suffix="+">60+</dd></div>
+        <dl class="rv-stats__list">
+          <div class="rv-stats__item">
+            <dt>anos de tradição</dt>
+            <dd data-counter="30" data-suffix="+">30+</dd>
+          </div>
+          <div class="rv-stats__item">
+            <dt>pontos de revenda</dt>
+            <dd data-counter="200" data-suffix="+">200+</dd>
+          </div>
+          <div class="rv-stats__item">
+            <dt>cidades em SP e MG</dt>
+            <dd data-counter="35" data-suffix="+">35+</dd>
+          </div>
+          <div class="rv-stats__item">
+            <dt>sabores e variações</dt>
+            <dd data-counter="60" data-suffix="+">60+</dd>
+          </div>
         </dl>
       </div>
     </section>
 
-    <!-- 3. POR QUE VENDER DAVI -->
-    <section class="sec">
+    <!-- 3. POR QUE VENDER DAVI? (6 CARDS CREME) -->
+    <section class="rv-benefits" aria-label="Vantagens para revendedores">
       <div class="dv-container">
-        <div class="sec__head reveal">
-          <div>
-            <span class="dv-eyebrow">Vantagens para o seu comércio</span>
-            <h2 class="sec__title">Por que vender Davi.</h2>
-          </div>
-        </div>
+        <h2 class="rv-section-title reveal">Por que vender Davi?</h2>
 
-        <div class="benefits-grid">
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--picole"></span></span>
+        <div class="rv-benefits__grid">
+          <article class="rv-benefit reveal">
+            <i class="ph ph-ice-cream rv-benefit__icon" aria-hidden="true"></i>
             <h3>Portfólio completo</h3>
             <p>62 sabores entre picolés, sorvetes e açaís — do picolé de 70 ml ao balde de 10 litros.</p>
           </article>
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--storefront"></span></span>
+
+          <article class="rv-benefit reveal">
+            <i class="ph ph-storefront rv-benefit__icon" aria-hidden="true"></i>
             <h3>Marca conhecida na região</h3>
             <p>Mais de 30 anos de história em Franca e clientes que já procuram pela Davi.</p>
           </article>
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--snowflake"></span></span>
+
+          <article class="rv-benefit reveal">
+            <i class="ph ph-snowflake rv-benefit__icon" aria-hidden="true"></i>
             <h3>Freezer em comodato</h3>
             <p>Freezer personalizado da marca no seu ponto de venda pra destacar os sabores.</p>
           </article>
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--truck"></span></span>
+
+          <article class="rv-benefit reveal">
+            <i class="ph ph-truck rv-benefit__icon" aria-hidden="true"></i>
             <h3>Entrega própria</h3>
             <p>Logística direta da fábrica garantindo temperatura ideal e reposição ágil.</p>
           </article>
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--check"></span></span>
+
+          <article class="rv-benefit reveal">
+            <i class="ph ph-book-open rv-benefit__icon" aria-hidden="true"></i>
             <h3>Material de PDV</h3>
             <p>Peças visuais e comunicação de campanha pra chamar atenção e girar mais rápido.</p>
           </article>
-          <article class="benefit-card reveal">
-            <span class="benefit-card__icon" aria-hidden="true"><span class="dv-i dv-i--factory"></span></span>
+
+          <article class="rv-benefit reveal">
+            <i class="ph ph-factory rv-benefit__icon" aria-hidden="true"></i>
             <h3>Atendimento direto com a fábrica</h3>
             <p>Você fala direto com a equipe da Davi, sem intermediários e com suporte de perto.</p>
           </article>
@@ -99,141 +119,180 @@
       </div>
     </section>
 
-    <!-- 4. COMO FUNCIONA -->
-    <section class="sec sec--creme">
+    <!-- 4. COMO FUNCIONA. (CREME + 01/02/03 + CARDS BRANCOS COM DAVIZINHO) -->
+    <section class="rv-steps" aria-label="Como funciona para revender">
       <div class="dv-container">
-        <div class="sec__head sec__head--center reveal">
-          <span class="dv-eyebrow">Simples e direto</span>
-          <h2 class="sec__title">Como funciona.</h2>
-        </div>
+        <h2 class="rv-section-title reveal">Como Funciona.</h2>
 
-        <div class="steps-grid">
-          <article class="step-card reveal">
-            <div class="step-card__num">1</div>
-            <h3>Preencha o formulário</h3>
-            <p>Envie os dados do seu comércio e a cidade onde você atua.</p>
+        <div class="rv-steps__grid">
+          <article class="rv-step reveal">
+            <span class="rv-step__num" aria-hidden="true">01</span>
+            <div class="rv-step__card">
+              <img
+                class="rv-step__mascot"
+                src="./assets/davizinho/davizinho-mensagem.png"
+                alt="Davizinho preenchendo mensagem no celular"
+                loading="lazy"
+              />
+              <div class="rv-step__copy">
+                <h3>Preencha o formulário</h3>
+                <p>Envie os dados do seu comércio e a cidade onde você atua.</p>
+              </div>
+            </div>
           </article>
-          <article class="step-card reveal">
-            <div class="step-card__num">2</div>
-            <h3>Nossa equipe entra em contato</h3>
-            <p>Conversamos direto com você para entender o perfil do seu ponto e sugerir o melhor mix.</p>
+
+          <article class="rv-step reveal">
+            <span class="rv-step__num" aria-hidden="true">02</span>
+            <div class="rv-step__card">
+              <img
+                class="rv-step__mascot"
+                src="./assets/davizinho/davizinho-ligando.png"
+                alt="Davizinho falando no telefone"
+                loading="lazy"
+              />
+              <div class="rv-step__copy">
+                <h3>Nossa equipe entra em contato</h3>
+                <p>Conversamos direto com você para entender o perfil do seu ponto e sugerir o melhor mix.</p>
+              </div>
+            </div>
           </article>
-          <article class="step-card reveal">
-            <div class="step-card__num">3</div>
-            <h3>Combine o primeiro pedido</h3>
-            <p>Alinhamos rota, entrega e freezer pra você receber a Davi na sua loja.</p>
+
+          <article class="rv-step reveal">
+            <span class="rv-step__num" aria-hidden="true">03</span>
+            <div class="rv-step__card">
+              <img
+                class="rv-step__mascot"
+                src="./assets/davizinho/davizinho-joinha.webp"
+                alt="Davizinho fazendo sinal de joinha"
+                loading="lazy"
+              />
+              <div class="rv-step__copy">
+                <h3>Combine o primeiro pedido</h3>
+                <p>Alinhamos rota, entrega e freezer pra você receber a Davi na sua loja.</p>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5. FORMULÁRIO COMERCIAL -->
-    <section class="sec" id="form-revendedor">
-      <div class="dv-container form-split">
-        <div>
-          <span class="dv-eyebrow">Cadastro de interesse</span>
-          <h2 class="sec__title" style="margin-bottom: 14px;">Bora vender Davi?</h2>
-          <p class="sec__sub" style="margin-bottom: 24px;">
+    <!-- 5. BORA VENDER DAVI? (FREEZER + FORMULÁRIO COMERCIAL) -->
+    <section class="rv-form-sec" id="form-revendedor" aria-label="Cadastro de interesse para revenda">
+      <div class="dv-container rv-form-split">
+        <div class="rv-form-intro reveal">
+          <h2>Bora vender Davi?</h2>
+          <p>
             Preencha seus dados que nossa equipe comercial retorna rapidinho. Se preferir, também atendemos no WhatsApp (16) 99419-4600.
           </p>
           <img
-            src="./assets/figma/freezer.png"
-            alt="Freezer Sorvetes Davi abastecido"
-            style="max-width: 340px; margin-top: 12px; filter: drop-shadow(0 16px 26px rgba(83,43,30,0.2));"
+            class="rv-form-intro__freezer"
+            src="./assets/institucional/freezer.png"
+            alt="Freezer Sorvetes Davi Bola ou Palito"
             loading="lazy"
           />
         </div>
 
-        <div class="form-card" id="revendedor-form-wrap">
+        <div class="rv-form-card" id="revendedor-form-wrap">
           <form id="revendedor-form" novalidate>
-            <div class="form-grid">
-              <label class="dv-campo">
-                <span>Nome *</span>
-                <input type="text" name="nome" required placeholder="Seu nome completo" autocomplete="name" />
-              </label>
+            <div class="rv-form-grid">
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-nome">Nome<span class="dv-field__req">*</span></label>
+                <input id="rv-nome" class="dv-input" type="text" name="nome" required placeholder="Nome Completo" autocomplete="name" />
+              </div>
 
-              <label class="dv-campo">
-                <span>Nome do comércio *</span>
-                <input type="text" name="comercio" required placeholder="Ex.: Padaria Central" />
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-comercio">Nome do comércio<span class="dv-field__req">*</span></label>
+                <input id="rv-comercio" class="dv-input" type="text" name="comercio" required placeholder="Ex.: Padaria Central" />
+              </div>
 
-              <label class="dv-campo dv-campo--lista">
-                <span>Tipo de negócio *</span>
-                <select name="tipo" required>
-                  <option value="">Selecione...</option>
-                  <option value="Padaria">Padaria</option>
-                  <option value="Mercado">Mercado</option>
-                  <option value="Lanchonete">Lanchonete</option>
-                  <option value="Sorveteria">Sorveteria</option>
-                  <option value="Bar">Bar</option>
-                  <option value="Outro">Outro</option>
-                </select>
-                <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-tipo">Tipo de negócio<span class="dv-field__req">*</span></label>
+                <div class="dv-input-wrap">
+                  <select id="rv-tipo" class="dv-input dv-input--select" name="tipo" required>
+                    <option value="">Selecione</option>
+                    <option value="Padaria">Padaria</option>
+                    <option value="Mercado">Mercado</option>
+                    <option value="Lanchonete">Lanchonete</option>
+                    <option value="Sorveteria">Sorveteria</option>
+                    <option value="Bar">Bar</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                  <i class="ph ph-caret-down dv-select-chevron" aria-hidden="true"></i>
+                </div>
+              </div>
 
-              <label class="dv-campo">
-                <span>CNPJ (opcional)</span>
-                <input type="text" name="cnpj" data-mask="cnpj" placeholder="00.000.000/0000-00" inputmode="numeric" />
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-cnpj">CNPJ</label>
+                <input id="rv-cnpj" class="dv-input" type="text" name="cnpj" data-mask="cnpj" placeholder="00.000.000/0000-00" inputmode="numeric" />
+              </div>
 
-              <label class="dv-campo">
-                <span>Cidade *</span>
-                <input type="text" name="cidade" required placeholder="Ex.: Franca" />
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-cidade">Cidade<span class="dv-field__req">*</span></label>
+                <input id="rv-cidade" class="dv-input" type="text" name="cidade" required placeholder="Ex.: Franca" />
+              </div>
 
-              <label class="dv-campo dv-campo--lista">
-                <span>UF *</span>
-                <select name="uf" required>
-                  <option value="SP" selected>SP</option>
-                  <option value="MG">MG</option>
-                  <option value="GO">GO</option>
-                  <option value="PR">PR</option>
-                  <option value="RJ">RJ</option>
-                  <option value="MS">MS</option>
-                  <option value="Outro">Outro</option>
-                </select>
-                <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-uf">Estado<span class="dv-field__req">*</span></label>
+                <div class="dv-input-wrap">
+                  <select id="rv-uf" class="dv-input dv-input--select" name="uf" required>
+                    <option value="">Selecione</option>
+                    <option value="SP">SP</option>
+                    <option value="MG">MG</option>
+                    <option value="GO">GO</option>
+                    <option value="PR">PR</option>
+                    <option value="RJ">RJ</option>
+                    <option value="MS">MS</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                  <i class="ph ph-caret-down dv-select-chevron" aria-hidden="true"></i>
+                </div>
+              </div>
 
-              <label class="dv-campo">
-                <span>WhatsApp *</span>
-                <input type="tel" name="whatsapp" required data-mask="phone" placeholder="(16) 99999-9999" inputmode="tel" />
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-whatsapp">Whatsapp<span class="dv-field__req">*</span></label>
+                <input id="rv-whatsapp" class="dv-input" type="tel" name="whatsapp" required data-mask="phone" placeholder="(16) 99999-9999" inputmode="tel" />
+              </div>
 
-              <label class="dv-campo">
-                <span>E-mail *</span>
-                <input type="email" name="email" required placeholder="voce@comercio.com.br" autocomplete="email" />
-              </label>
+              <div class="dv-field">
+                <label class="dv-field__label" for="rv-email">Email<span class="dv-field__req">*</span></label>
+                <input id="rv-email" class="dv-input" type="email" name="email" required placeholder="seuemail@email.com" autocomplete="email" />
+              </div>
 
-              <label class="dv-campo form-grid__full">
-                <span>Mensagem (opcional)</span>
-                <textarea name="mensagem" placeholder="Conte um pouco sobre seu ponto de venda ou se já tem freezer."></textarea>
-              </label>
+              <div class="dv-field rv-form-grid__full">
+                <label class="dv-field__label" for="rv-mensagem">Mensagem</label>
+                <textarea id="rv-mensagem" class="dv-input dv-input--textarea" name="mensagem" placeholder="Conte um pouco sobre seu ponto de venda"></textarea>
+              </div>
 
-              <div class="form-grid__full">
-                <label class="dv-aceite">
+              <div class="rv-form-grid__full">
+                <label class="rv-aceite">
                   <input type="checkbox" name="aceite" required />
-                  <span>Li e aceito a <a href="./privacidade.html">Política de Privacidade</a> para contato da equipe comercial.</span>
+                  <span>Li e aceito a <a href="./privacidade.html">Política de Privacidade</a> para contato da equipe Comercial.</span>
                 </label>
               </div>
 
-              <div class="form-grid__full" style="margin-top: 6px;">
-                <button type="submit" class="dv-botao" style="width: 100%;">
-                  Quero ser revendedor <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
-                </button>
+              <div class="rv-form-grid__full">
+                <button type="submit" class="dv-btn dv-btn--morango">Quero ser revendedor</button>
               </div>
             </div>
           </form>
 
           <!-- Confirmação de envio -->
-          <div class="dv-mensagem" id="revendedor-success" hidden style="background: var(--neve);">
+          <div class="dv-mensagem" id="revendedor-success" hidden>
             <img src="./assets/davizinho/davizinho-joinha.webp" alt="Davizinho fazendo joinha" />
             <div>
               <h3>Recebemos seus dados!</h3>
               <p>Nossa equipe comercial vai falar com você em breve para combinar os próximos passos.</p>
               <div class="dv-acoes">
-                <a class="dv-botao" href="./produtos.html">Conhecer os sabores</a>
-                <a class="dv-botao dv-botao--contorno" href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Acabei%20de%20preencher%20o%20formul%C3%A1rio%20para%20ser%20revendedor%20Sorvetes%20Davi." target="_blank" rel="noopener noreferrer">Falar no WhatsApp agora</a>
+                <a class="dv-btn dv-btn--morango" href="./produtos.html">Conhecer os sabores</a>
+                <a
+                  class="dv-btn dv-btn--outline"
+                  href="https://wa.me/5516994194600?text=Ol%C3%A1!%20Acabei%20de%20preencher%20o%20formul%C3%A1rio%20para%20ser%20revendedor%20Sorvetes%20Davi."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Falar no WhatsApp agora
+                </a>
+                <button type="button" class="dv-btn dv-btn--outline" id="revendedor-reset">Enviar outro cadastro</button>
               </div>
             </div>
           </div>
@@ -241,55 +300,54 @@
       </div>
     </section>
 
-    <!-- 6. PERGUNTAS FREQUENTES -->
-    <section class="sec sec--creme">
-      <div class="dv-container" style="max-width: 880px;">
-        <div class="sec__head">
-          <div>
-            <span class="dv-eyebrow">Dúvidas comuns</span>
-            <h2 class="sec__title">Perguntas frequentes.</h2>
-          </div>
+    <!-- 6. PERGUNTAS FREQUENTES (ONDA NEVE + CREME) -->
+    <section class="rv-faq" aria-label="Perguntas frequentes sobre revenda">
+      <img class="dv-wave" src="./assets/vetores/onda-neve.svg" alt="" width="1440" height="183" aria-hidden="true" />
+
+      <div class="rv-faq__inner">
+        <h2 class="rv-section-title reveal">Perguntas frequentes.</h2>
+
+        <div class="rv-faq__list">
+          <details class="dv-acordeao">
+            <summary>
+              Qual é o pedido mínimo para começar a revender?
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p>O pedido mínimo varia conforme a cidade e o mix escolhido (picolés, potes ou baldes). Preencha o formulário acima ou chame no WhatsApp que nossa equipe comercial passa as condições certinhas para o seu comércio.</p>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Quais cidades vocês atendem com entrega própria?
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p>Atendemos Franca e mais de 35 cidades no interior de São Paulo e Minas Gerais. Consulte sua cidade com nossa equipe pelo formulário ou WhatsApp.</p>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Como funciona o freezer em comodato?
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p>Disponibilizamos freezer personalizado Sorvetes Davi em regime de comodato conforme o perfil do ponto de venda e giro combinado no cadastro comercial.</p>
+            </div>
+          </details>
+
+          <details class="dv-acordeao">
+            <summary>
+              Quais são as formas de pagamento e prazo de entrega?
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <div class="dv-acordeao__corpo">
+              <p>Nossa equipe comercial alinha o calendário de rotas da sua região e as condições de pagamento disponíveis no primeiro atendimento.</p>
+            </div>
+          </details>
         </div>
-
-        <details class="dv-acordeao">
-          <summary>
-            Qual é o pedido mínimo para começar a revender?
-            <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-          </summary>
-          <div class="dv-acordeao__corpo">
-            <p>O pedido mínimo varia conforme a cidade e o mix escolhido (picolés, potes ou baldes). Preencha o formulário acima ou chame no WhatsApp que nossa equipe comercial passa as condições certinhas para o seu comércio.</p>
-          </div>
-        </details>
-
-        <details class="dv-acordeao">
-          <summary>
-            Quais cidades vocês atendem com entrega própria?
-            <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-          </summary>
-          <div class="dv-acordeao__corpo">
-            <p>Atendemos Franca e mais de 35 cidades no interior de São Paulo e Minas Gerais. Consulte sua cidade com nossa equipe pelo formulário ou WhatsApp.</p>
-          </div>
-        </details>
-
-        <details class="dv-acordeao">
-          <summary>
-            Como funciona o freezer em comodato?
-            <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-          </summary>
-          <div class="dv-acordeao__corpo">
-            <p>Disponibilizamos freezer personalizado Sorvetes Davi em regime de comodato conforme o perfil do ponto de venda e giro combinado no cadastro comercial.</p>
-          </div>
-        </details>
-
-        <details class="dv-acordeao">
-          <summary>
-            Quais são as formas de pagamento e prazo de entrega?
-            <span class="dv-i dv-i--caret-down" aria-hidden="true"></span>
-          </summary>
-          <div class="dv-acordeao__corpo">
-            <p>Nossa equipe comercial alinha o calendário de rotas da sua região e as condições de pagamento disponíveis no primeiro atendimento.</p>
-          </div>
-        </details>
       </div>
     </section>
   </main>

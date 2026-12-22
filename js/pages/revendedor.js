@@ -1,4 +1,4 @@
-/* Seja um revendedor — Scroll suave, máscaras e envio validado do formulário comercial */
+/* Seja um revendedor — Scroll suave, máscaras, validação e confirmação do formulário comercial */
 import { initLayout } from "../components/layout.js";
 import { bindMasks, validateRequiredFields } from "../utils/forms.js";
 
@@ -12,6 +12,7 @@ function initRevendedorForm() {
 
   const form = document.getElementById("revendedor-form");
   const success = document.getElementById("revendedor-success");
+  const resetBtn = document.getElementById("revendedor-reset");
   if (!form || !success) return;
 
   form.addEventListener("submit", (e) => {
@@ -19,6 +20,12 @@ function initRevendedorForm() {
     if (!validateRequiredFields(form)) return;
     form.hidden = true;
     success.hidden = false;
+  });
+
+  resetBtn?.addEventListener("click", () => {
+    form.reset();
+    success.hidden = true;
+    form.hidden = false;
   });
 }
 

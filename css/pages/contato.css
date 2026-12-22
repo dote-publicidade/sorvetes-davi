@@ -1,0 +1,335 @@
+/* ==========================================================================
+   Sorvetes Davi — Página Contato / Fale Conosco (estilos exclusivos)
+   Figma node 14090:2721.
+   Reutiliza .dv-page-hero, .dv-field/.dv-input, .dv-map-wrap/.dv-pin/.dv-popup,
+   .dv-btn, .dv-padrao, .dv-escuro, .redirect-notice e .dv-mensagem.
+   ========================================================================== */
+
+.ct-page {
+  background: var(--neve);
+}
+
+/* =========================================================
+   1. HERO COM DAVIZINHO JOINHA APOIADO NA BASE (Figma 14090:2723)
+   ========================================================= */
+.ct-hero {
+  align-items: flex-end;
+}
+
+.ct-hero__inner {
+  max-width: 920px;
+  padding: 36px 24px 0;
+  grid-template-columns: 201px minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6.7vw, 96px);
+}
+
+.ct-hero__mascot {
+  position: relative;
+  width: 201px;
+  height: 315px;
+  overflow: hidden;
+  align-self: end;
+  justify-self: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ct-hero__mascot img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: auto;
+  max-width: none;
+}
+
+.ct-hero__copy {
+  gap: 28px;
+  padding-bottom: 16px;
+}
+
+.ct-hero__copy h1 {
+  white-space: nowrap;
+}
+
+.ct-hero__copy p {
+  max-width: 398px;
+}
+
+/* =========================================================
+   2. CANAIS, HORÁRIOS, FORMULÁRIO E MAPA LEAFLET
+   ========================================================= */
+.ct-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(44px, 6.25vw, 90px) clamp(20px, 4.86vw, 70px);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 4 Cards de canais em Creme */
+.ct-channels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.ct-channel {
+  background: var(--creme);
+  border-radius: var(--raio-btn);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  color: var(--cacau);
+}
+
+.ct-channel h2 {
+  font-size: 24px;
+  line-height: 1;
+  color: var(--cacau);
+}
+
+.ct-channel p {
+  font: 400 16px/1.4 var(--font-texto);
+  color: var(--cacau);
+  margin-bottom: auto;
+}
+
+.ct-channel__btn {
+  gap: 6px;
+}
+
+.ct-channel__btn .ph {
+  font-size: 20px;
+}
+
+.ct-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ct-social-btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--morango);
+  color: var(--creme);
+  font-size: 22px;
+  text-decoration: none;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.ct-social-btn:hover {
+  transform: translateY(-2px) scale(1.06);
+  background: var(--morango-escuro);
+}
+
+/* Faixa horizontal de horários */
+.ct-hours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  font: 400 18px/1.4 var(--font-texto);
+  color: var(--cacau);
+}
+
+.ct-hours strong {
+  font-weight: 700;
+}
+
+/* Split 50/50: Formulário branco + Mapa Leaflet da Loja e Fábrica */
+.ct-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.ct-form-card {
+  background: var(--branco);
+  border-radius: var(--raio-btn);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-shadow: 0 2px 14px rgba(83, 43, 30, 0.04);
+}
+
+.ct-form-card__title {
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1;
+  color: var(--cacau);
+}
+
+.ct-form-card__prompt {
+  font: 700 18px/1.4 var(--font-texto);
+  color: var(--cacau);
+}
+
+.ct-topics {
+  --accent-bg: var(--cacau);
+  --accent-fg: var(--creme);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ct-topics .dv-btn {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.ct-topic-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ct-topic-panel__lead {
+  font: 400 15px/1.45 var(--font-texto);
+  color: var(--cacau-suave);
+}
+
+.ct-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 10px;
+}
+
+.ct-form-grid__full {
+  grid-column: 1 / -1;
+}
+
+.ct-aceite {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 15px/1.4 var(--font-texto);
+  color: var(--cacau);
+  cursor: pointer;
+}
+
+.ct-aceite input {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: 4px;
+  accent-color: var(--morango);
+  cursor: pointer;
+}
+
+.ct-aceite a {
+  color: var(--cacau);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ct-aceite a:hover {
+  color: var(--morango);
+}
+
+.ct-map-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.ct-map-col__eyebrow {
+  font: 600 14px/1.4 var(--font-texto);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cacau);
+}
+
+.ct-map-col__title {
+  font-size: 24px;
+  line-height: 1;
+  color: var(--cacau);
+}
+
+.ct-map-col .dv-map-wrap {
+  flex: 1 1 auto;
+  min-height: 440px;
+}
+
+.ct-map-col .dv-map {
+  min-height: 440px;
+}
+
+/* =========================================================
+   3. RESPONSIVO
+   ========================================================= */
+@media (max-width: 1120px) {
+  .ct-channels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .ct-split {
+    grid-template-columns: 1fr;
+  }
+
+  .ct-map-col .dv-map-wrap,
+  .ct-map-col .dv-map {
+    min-height: 380px;
+    height: 380px;
+  }
+}
+
+@media (max-width: 820px) {
+  .ct-hero__inner {
+    grid-template-columns: 1fr;
+    padding: 28px 20px 0;
+    gap: 12px;
+  }
+
+  .ct-hero__copy {
+    order: 1;
+    padding-bottom: 8px;
+    gap: 14px;
+  }
+
+  .ct-hero__copy h1 {
+    white-space: normal;
+  }
+
+  .ct-hero__copy p {
+    max-width: 36ch;
+  }
+
+  .ct-hero__mascot {
+    order: 2;
+    width: 165px;
+    height: 258px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ct-content {
+    padding: 36px 16px 52px;
+    gap: 24px;
+  }
+
+  .ct-channels,
+  .ct-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ct-hours {
+    font-size: 15px;
+  }
+
+  .ct-form-card {
+    padding: 20px 16px;
+  }
+}

@@ -1,7 +1,7 @@
-/* Produtos (Listagem Figma) — Carrega Todos por padrão e alterna banners, categorias, subfiltros e busca */
+/* Produtos (Listagem Figma) — Carrega produtos.json (Todos por padrão) e alterna banners, categorias, subfiltros e busca */
 import { initLayout } from "../components/layout.js";
 import { renderCatalogCard } from "../components/sabor-card.js";
-import { SABORES } from "../data/sabores.js";
+import { loadProdutos } from "../data/infos.js";
 import { esc } from "../utils/dom.js";
 
 const VALID_CATS = ["todos", "picoles", "sorvetes", "acai"];
@@ -15,7 +15,7 @@ const BANNER_CONFIG = {
     titleLines: ["Tem picolé pra", "cada hora do dia."],
     subtitle:
       "Ao leite, cremoso, de fruta, recheado, especiais e paleta mexicana. 28 sabores pra escolher.",
-    img: "./assets/figma/prod-banner-picoles.png",
+    img: "./assets/produtos/categoria-picoles.png",
     imgClass: "pr-banner__img--picoles",
     imgAlt: "Picolés Sorvetes Davi de abacaxi, chocolate e groselha"
   },
@@ -24,7 +24,7 @@ const BANNER_CONFIG = {
     titleLines: ["Pote cheio,", "família feliz."],
     subtitle:
       "29 sabores em vários tamanhos, do potinho de 200 ml ao balde de 10 litros pra sorveterias.",
-    img: "./assets/figma/prod-banner-sorvetes.png",
+    img: "./assets/produtos/categoria-sorvetes.png",
     imgClass: "pr-banner__img--sorvetes",
     imgAlt: "Potes de sorvete Sorvetes Davi"
   },
@@ -33,7 +33,7 @@ const BANNER_CONFIG = {
     titleLines: ["Açaí do jeito", "que você gosta."],
     subtitle:
       "Puro, com morango, com iogurte, com leitinho ou trufado. Cremoso e gelado na medida.",
-    img: "./assets/figma/prod-banner-acai.png",
+    img: "./assets/produtos/categoria-acai.png",
     imgClass: "pr-banner__img--acai",
     imgAlt: "Pote e tigela de açaí cremoso Sorvetes Davi"
   }
@@ -64,18 +64,7 @@ function getCategoryFromUrl() {
   return VALID_CATS.includes(raw) ? raw : "todos";
 }
 
-function getItemsForCategory(catId) {
-  if (catId === "todos") {
-    return [...SABORES];
-  }
-  const items = SABORES.filter((s) => s.categoria === catId);
-  if (catId === "sorvetes") {
-    items.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
-  }
-  return items;
-}
-
-function initCatalog() {
+async function initCatalog() {
   const pageEl = document.getElementById("conteudo-principal");
   const bannerTodosEl = document.getElementById("pr-banner-todos");
   const bannerCatEl = document.getElementById("pr-banner-cat");
@@ -91,9 +80,27 @@ function initCatalog() {
   const emptyEl = document.getElementById("catalog-empty");
   const resetBtn = document.getElementById("catalog-reset-btn");
 
+  let allProducts = [];
+  try {
+    allProducts = await loadProdutos();
+  } catch (err) {
+    console.error("Erro ao carregar produtos.json:", err);
+    if (countEl) countEl.textContent = "Não foi possível carregar o catálogo.";
+    return;
+  }
+
   let activeCat = getCategoryFromUrl();
   let activeSubfilter = "Todos";
   let currentQuery = "";
+
+  function getItemsForCategory(catId) {
+    if (catId === "todos") return [...allProducts];
+    const items = allProducts.filter((p) => p.categoria === catId);
+    if (catId === "sorvetes") {
+      items.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
+    }
+    return items;
+  }
 
   function updateUrl(catId) {
     const url = new URL(window.location.href);
@@ -146,7 +153,7 @@ function initCatalog() {
         (label) => `
           <button
             type="button"
-            class="pr-sub-btn"
+            class="dv-btn dv-btn--accent dv-btn--sm"
             aria-pressed="${label === activeSubfilter ? "true" : "false"}"
             data-subfilter="${esc(label)}"
           >${esc(label)}</button>
@@ -161,12 +168,13 @@ function initCatalog() {
     const targetSub = normalizeCompact(activeSubfilter);
 
     const list = baseItems.filter((item) => {
+      const opcoes = item.embalagem?.opcoes || [];
       let matchSub = true;
       if (activeCat !== "todos" && activeSubfilter !== "Todos") {
         if (activeCat === "picoles") {
           matchSub = normalizeCompact(item.linha) === targetSub;
         } else {
-          matchSub = (item.embalagens || []).some((emb) => normalizeCompact(emb) === targetSub);
+          matchSub = opcoes.some((emb) => normalizeCompact(emb) === targetSub);
         }
       }
 
@@ -174,7 +182,7 @@ function initCatalog() {
         !q ||
         normalizeText(item.nome).includes(q) ||
         normalizeText(item.linha).includes(q) ||
-        normalizeText(item.formatoResumo).includes(q);
+        normalizeText(item.embalagem?.resumo).includes(q);
 
       return matchSub && matchQuery;
     });
@@ -222,7 +230,7 @@ function initCatalog() {
     const btn = e.target.closest("[data-subfilter]");
     if (!btn) return;
     activeSubfilter = btn.dataset.subfilter;
-    subfiltersEl.querySelectorAll(".pr-sub-btn").forEach((el) => {
+    subfiltersEl.querySelectorAll("[data-subfilter]").forEach((el) => {
       el.setAttribute("aria-pressed", el === btn ? "true" : "false");
     });
     renderGrid();
@@ -254,7 +262,6 @@ function initCatalog() {
     selectCategory(getCategoryFromUrl(), false);
   });
 
-  /* Inicialização com a categoria da URL ou "todos" por padrão */
   selectCategory(activeCat, false);
 }
 

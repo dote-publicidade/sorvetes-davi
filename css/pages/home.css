@@ -1,0 +1,1329 @@
+/* ==========================================================================
+   Sorvetes Davi — Home (estilos exclusivos)
+   Reutiliza .dv-btn, .dv-flavor-card, .dv-carousel-wrap e .dv-wave de components.css.
+   ========================================================================== */
+
+/* =========================================================
+   1. BANNER HERO ANIMADO (3 VARIANTES SMART ANIMATE)
+   ========================================================= */
+.fg-hero-bundle {
+  margin-top: var(--header-altura);
+  position: relative;
+}
+
+@media (max-width: 960px) {
+  .fg-hero-bundle {
+    margin-top: 70px;
+  }
+}
+
+.fg-banner {
+  position: relative;
+  width: 100%;
+  height: clamp(540px, 48.6vw, 700px);
+  overflow: hidden;
+  background-color: #C51718;
+  color: #FFFFFF;
+  transition: background-color 0.85s cubic-bezier(0.4, 0, 0.2, 1), color 0.55s ease;
+}
+
+.fg-banner[data-variant="0"] {
+  background-color: #C51718;
+  color: #FFFFFF;
+}
+
+.fg-banner[data-variant="1"] {
+  background-color: #8BE8FF;
+  color: #C51718;
+}
+
+.fg-banner[data-variant="2"] {
+  background-color: #4B1D3F;
+  color: #FFFFFF;
+}
+
+.fg-banner__stage {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+/* Brilho suave overlay atrás do D */
+.fg-banner__glow {
+  position: absolute;
+  left: 38.9%;
+  top: 19.2%;
+  width: 56.3%;
+  aspect-ratio: 1;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.fg-banner__glow img {
+  position: absolute;
+  inset: -61.65%;
+  width: 223.3%;
+  height: 223.3%;
+  max-width: none;
+}
+
+/* Grande "D" inclinado (-12.68deg) trocando de cor por variante */
+.fg-banner__d-wrap {
+  position: absolute;
+  left: 42.26%;
+  right: 3.28%;
+  top: -7.74%;
+  bottom: -4.17%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.fg-banner__d-rot {
+  width: min(656px, 45.6vw);
+  aspect-ratio: 656.41 / 655.275;
+  transform: rotate(-12.68deg);
+  position: relative;
+}
+
+.fg-banner__d-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.fg-banner__d-img.is-active {
+  opacity: 1;
+}
+
+/* Texto e CTAs à esquerda */
+.fg-banner__copy {
+  position: relative;
+  z-index: 5;
+  width: min(560px, 46%);
+  height: 100%;
+  padding: clamp(32px, 5vw, 72px) 0 clamp(44px, 6vw, 72px) clamp(20px, 5.1vw, 74px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fg-banner__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-feature-settings: "salt" 1;
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1;
+  margin-bottom: clamp(18px, 2.4vw, 32px);
+  color: currentColor;
+}
+
+.fg-banner__sub {
+  font: 400 clamp(18px, 2.22vw, 32px)/1.38 var(--font-texto);
+  max-width: 16.5ch;
+  margin-bottom: clamp(24px, 3.2vw, 44px);
+  color: currentColor;
+}
+
+.fg-banner__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Sobrescrita de contraste dos botões do Banner na variante Picolés (fundo Céu Azul) */
+.fg-banner[data-variant="1"] .dv-btn--citrus {
+  background-color: var(--morango);
+  border-color: var(--morango);
+  color: var(--neve);
+}
+
+.fg-banner[data-variant="1"] .dv-btn--citrus:hover {
+  background-color: var(--morango-escuro);
+  border-color: var(--morango-escuro);
+}
+
+.fg-banner[data-variant="1"] .dv-btn--outline-light {
+  border-color: var(--cacau);
+  color: var(--cacau);
+}
+
+.fg-banner[data-variant="1"] .dv-btn--outline-light:hover {
+  background-color: rgba(83, 43, 30, 0.1);
+}
+
+/* Indicadores discretos para controle manual dos 3 slides */
+.fg-banner__dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.fg-banner__dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.34;
+  cursor: pointer;
+  transition: width 0.32s ease, opacity 0.25s ease;
+}
+
+.fg-banner__dot[aria-selected="true"] {
+  width: 30px;
+  opacity: 0.95;
+}
+
+/* 3 PNGs transparentes com coreografia Smart Animate (Top-Right -> Center -> Bottom-Left) */
+.fg-banner__products {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.fg-banner__prod {
+  position: absolute;
+  will-change: left, top, width, transform, opacity;
+  transition:
+    left 0.92s cubic-bezier(0.42, 0.04, 0.22, 1),
+    top 0.92s cubic-bezier(0.42, 0.04, 0.22, 1),
+    width 0.92s cubic-bezier(0.42, 0.04, 0.22, 1),
+    transform 0.92s cubic-bezier(0.42, 0.04, 0.22, 1),
+    opacity 0.72s ease;
+}
+
+.fg-banner__prod.no-anim {
+  transition: none !important;
+}
+
+.fg-banner__prod img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Sorvetes (Slide 0) --- */
+.fg-banner__prod--sorvetes.is-active {
+  left: 13.7%;
+  top: -24.3%;
+  width: 76.9%;
+  transform: rotate(0deg);
+  opacity: 1;
+}
+
+.fg-banner__prod--sorvetes.is-exiting {
+  left: 6.35%;
+  top: 64.4%;
+  width: 49.6%;
+  transform: rotate(-37.39deg);
+  opacity: 0;
+}
+
+.fg-banner__prod--sorvetes.is-queued {
+  left: 65%;
+  top: -20.6%;
+  width: 53.3%;
+  transform: rotate(19.08deg);
+  opacity: 0;
+}
+
+/* --- Picolés (Slide 1) --- */
+.fg-banner__prod--picoles.is-active {
+  left: 28.4%;
+  top: -9.3%;
+  width: 59.3%;
+  transform: rotate(0deg);
+  opacity: 1;
+}
+
+.fg-banner__prod--picoles.is-exiting {
+  left: 9.7%;
+  top: 66.7%;
+  width: 44.2%;
+  transform: rotate(-34.91deg);
+  opacity: 0;
+}
+
+.fg-banner__prod--picoles.is-queued {
+  left: 73.5%;
+  top: -7.7%;
+  width: 46.4%;
+  transform: rotate(8.68deg);
+  opacity: 0;
+}
+
+/* --- Açaí (Slide 2) --- */
+.fg-banner__prod--acai.is-active {
+  left: 33.85%;
+  top: -8.45%;
+  width: 53%;
+  transform: rotate(-5.5deg);
+  opacity: 1;
+}
+
+.fg-banner__prod--acai.is-exiting {
+  left: 15%;
+  top: 75.8%;
+  width: 36.8%;
+  transform: rotate(-45.5deg);
+  opacity: 0;
+}
+
+.fg-banner__prod--acai.is-queued {
+  left: 75%;
+  top: -16%;
+  width: 46%;
+  transform: rotate(21.14deg);
+  opacity: 0;
+}
+
+@media (max-width: 900px) {
+  .fg-banner {
+    height: auto;
+    min-height: 0;
+    padding-bottom: 52px;
+  }
+
+  .fg-banner__stage {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .fg-banner__glow {
+    left: 50%;
+    top: 170px;
+    width: 320px;
+    transform: translate(-50%, -50%);
+  }
+
+  .fg-banner__d-wrap {
+    left: 0;
+    right: 0;
+    top: 18px;
+    bottom: auto;
+    height: 316px;
+  }
+
+  .fg-banner__d-rot {
+    width: min(296px, 74vw);
+  }
+
+  .fg-banner__products {
+    position: relative;
+    height: 344px;
+    order: 1;
+    overflow: hidden;
+  }
+
+  /* Centralização exata baseada no bounding box opaco de cada recorte PNG */
+  .fg-banner__prod--sorvetes.is-active {
+    width: min(440px, 114vw);
+    left: calc(50% - 0.63 * min(440px, 114vw));
+    top: calc(50% - 0.44 * min(440px, 114vw));
+    transform: rotate(0deg);
+    opacity: 1;
+  }
+
+  .fg-banner__prod--picoles.is-active {
+    width: min(388px, 100vw);
+    left: calc(50% - 0.62 * min(388px, 100vw));
+    top: calc(50% - 0.50 * min(388px, 100vw));
+    transform: rotate(0deg);
+    opacity: 1;
+  }
+
+  .fg-banner__prod--acai.is-active {
+    width: min(346px, 90vw);
+    left: calc(50% - 0.59 * min(346px, 90vw));
+    top: calc(50% - 0.49 * min(346px, 90vw));
+    transform: rotate(-5.5deg);
+    opacity: 1;
+  }
+
+  .fg-banner__products .fg-banner__prod.is-queued {
+    width: min(320px, 84vw);
+    left: 96%;
+    top: -18%;
+    transform: rotate(18deg);
+    opacity: 0;
+  }
+
+  .fg-banner__products .fg-banner__prod.is-exiting {
+    width: min(300px, 78vw);
+    left: -68%;
+    top: 52%;
+    transform: rotate(-34deg);
+    opacity: 0;
+  }
+
+  .fg-banner__copy {
+    width: 100%;
+    height: auto;
+    padding: 8px 20px 8px;
+    order: 2;
+    text-align: center;
+    align-items: center;
+  }
+
+  .fg-banner__title {
+    font-size: clamp(38px, 10.5vw, 52px);
+    margin-bottom: 14px;
+  }
+
+  .fg-banner__sub {
+    font-size: clamp(17px, 4.4vw, 21px);
+    max-width: 30ch;
+    margin-bottom: 24px;
+  }
+
+  .fg-banner__ctas {
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
+  }
+
+  .fg-banner__dots {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fg-banner__ctas {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .fg-banner__ctas .dv-btn {
+    width: 100%;
+    min-height: 46px;
+  }
+}
+
+/* =========================================================
+   2. FAIXA DE SABORES INCLINADA (-1deg, MELÃO)
+   ========================================================= */
+.fg-marquee-outer {
+  position: relative;
+  z-index: 6;
+  margin-top: -26px;
+  overflow: hidden;
+  padding-block: 14px;
+}
+
+.fg-marquee {
+  width: 104%;
+  margin-left: -2%;
+  background: #FFFD5C;
+  color: #532B1E;
+  transform: rotate(-1deg);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(83, 43, 30, 0.08);
+}
+
+.fg-marquee__track {
+  display: flex;
+  flex: none;
+  animation: dv-faixa 42s linear infinite;
+}
+
+.fg-marquee:hover .fg-marquee__track {
+  animation-play-state: paused;
+}
+
+.fg-marquee ul {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 31px;
+  margin: 0;
+  padding: 22px 31px 22px 0;
+  list-style: none;
+  font: 400 24px/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+  white-space: nowrap;
+}
+
+.fg-marquee li {
+  display: inline-flex;
+  align-items: center;
+  gap: 31px;
+}
+
+.fg-marquee__sep {
+  width: 11.5px;
+  height: 26px;
+  flex: none;
+  transform: rotate(12deg);
+}
+
+@media (max-width: 760px) {
+  .fg-marquee ul {
+    padding: 15px 22px 15px 0;
+    gap: 22px;
+    font-size: 20px;
+  }
+
+  .fg-marquee li {
+    gap: 22px;
+  }
+
+  .fg-marquee__sep {
+    width: 9.5px;
+    height: 22px;
+  }
+}
+
+/* =========================================================
+   3. QUAL É A BOA DE HOJE? (TIPOS DE SORVETE)
+   ========================================================= */
+.fg-tipos {
+  padding: clamp(52px, 5.2vw, 74px) 0 clamp(56px, 5.5vw, 80px);
+}
+
+.fg-tipos__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 26px;
+  margin-bottom: 36px;
+  color: #532B1E;
+}
+
+.fg-tipos__eyebrow {
+  font: 400 12px/1.2 var(--font-texto);
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.fg-tipos__title {
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1;
+}
+
+.fg-tipos__sub {
+  font: 400 18px/1.4 var(--font-texto);
+  max-width: 312px;
+  flex: none;
+}
+
+.fg-tipos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2vw, 26px);
+}
+
+.fg-tipo-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 420 / 610;
+  text-decoration: none;
+  color: #532B1E;
+  overflow: visible;
+}
+
+.fg-tipo-card--sorvetes,
+.fg-tipo-card--acai {
+  color: #F6EFD7;
+}
+
+.fg-tipo-card__d {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 65.25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fg-tipo-card__d img {
+  width: 94.76%;
+  height: auto;
+  aspect-ratio: 398 / 420;
+  transform: rotate(-90deg);
+  max-width: none;
+}
+
+.fg-tipo-card:hover .fg-tipo-card__d {
+  transform: translateY(-4px);
+}
+
+.fg-tipo-card__prod {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  transition: transform 0.38s cubic-bezier(0.2, 1.4, 0.4, 1);
+  top: 8%;
+}
+
+.fg-tipo-card:hover .fg-tipo-card__prod {
+  transform: translateY(-10px) rotate(-2deg) scale(1.03);
+}
+
+.fg-tipo-card__badge {
+  position: absolute;
+  z-index: 3;
+  width: 25.5%;
+  aspect-ratio: 107.1 / 80.6;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.fg-tipo-card--picoles .fg-tipo-card__badge {
+  left: 62%;
+  top: 55.6%;
+}
+
+.fg-tipo-card--sorvetes .fg-tipo-card__badge,
+.fg-tipo-card--acai .fg-tipo-card__badge {
+  left: 26.3%;
+  top: 60.8%;
+}
+
+.fg-tipo-card:hover .fg-tipo-card__badge {
+  transform: scale(1.06) rotate(-3deg);
+}
+
+.fg-tipo-card__badge img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.fg-tipo-card__badge span {
+  position: relative;
+  z-index: 1;
+  font: 700 clamp(9px, 0.85vw, 11.6px)/1.35 var(--font-texto);
+  color: #532B1E;
+  text-align: left;
+  padding: 0 10px 0 18px;
+}
+
+.fg-tipo-card__spark {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  transition: transform 0.32s ease;
+}
+
+.fg-tipo-card__spark--1 {
+  width: 14.5%;
+}
+
+.fg-tipo-card__spark--2 {
+  width: 12%;
+}
+
+.fg-tipo-card--picoles .fg-tipo-card__spark--1 {
+  left: -4%;
+  top: 24%;
+  transform: rotate(-13.85deg);
+}
+
+.fg-tipo-card--picoles .fg-tipo-card__spark--2 {
+  left: 77.4%;
+  top: 12.6%;
+  transform: rotate(99.88deg);
+}
+
+.fg-tipo-card--sorvetes .fg-tipo-card__spark--1 {
+  left: -6%;
+  top: 21.8%;
+  transform: rotate(28.46deg);
+}
+
+.fg-tipo-card--sorvetes .fg-tipo-card__spark--2 {
+  left: 91%;
+  top: 10.6%;
+  transform: rotate(99.88deg);
+}
+
+.fg-tipo-card--acai .fg-tipo-card__spark--1 {
+  left: 6.5%;
+  top: 16.4%;
+  transform: rotate(28.46deg);
+}
+
+.fg-tipo-card--acai .fg-tipo-card__spark--2 {
+  left: 77.7%;
+  top: 28.5%;
+  transform: rotate(99.88deg);
+}
+
+.fg-tipo-card:hover .fg-tipo-card__spark--1 {
+  transform: scale(1.16) rotate(-8deg);
+}
+
+.fg-tipo-card:hover .fg-tipo-card__spark--2 {
+  transform: scale(1.16) rotate(108deg);
+}
+
+.fg-tipo-card__caption {
+  position: absolute;
+  z-index: 4;
+  left: 6%;
+  right: 6%;
+  bottom: 5.5%;
+  text-align: center;
+}
+
+.fg-tipo-card__caption h3 {
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.fg-tipo-card__caption p {
+  font: 400 clamp(11px, 0.9vw, 13px)/1.4 var(--font-texto);
+  opacity: 0.94;
+}
+
+@media (max-width: 900px) {
+  .fg-tipos__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .fg-tipos__eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .fg-tipos__grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    margin: 0 auto;
+    gap: 28px;
+  }
+
+  .fg-tipo-card--sorvetes .fg-tipo-card__prod {
+    left: -2%;
+    width: 104%;
+  }
+
+  .fg-tipo-card--acai .fg-tipo-card__prod {
+    left: -5%;
+    top: 25%;
+    width: 106%;
+  }
+
+  .fg-tipo-card--sorvetes .fg-tipo-card__spark--1 {
+    left: -2%;
+  }
+
+  .fg-tipo-card--sorvetes .fg-tipo-card__spark--2 {
+    left: 86%;
+  }
+
+  .fg-tipo-card__badge span {
+    font-size: 10.5px;
+    padding: 0 8px 0 14px;
+  }
+}
+
+/* =========================================================
+   4. TUDO COMEÇOU COM DAVI E ROSELI (CREME + RECORTE)
+   ========================================================= */
+.fg-casal {
+  background: #F6EFD7;
+  padding-top: 40px;
+  overflow: hidden;
+}
+
+.fg-casal__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 3vw, 44px);
+}
+
+.fg-casal__photo {
+  align-self: end;
+}
+
+.fg-casal__photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.fg-casal__copy {
+  padding-bottom: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  color: #532B1E;
+}
+
+.fg-casal__copy h2 {
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+}
+
+.fg-casal__copy p {
+  font: 400 16px/1.45 var(--font-texto);
+  max-width: 48ch;
+}
+
+@media (max-width: 880px) {
+  .fg-casal__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fg-casal__photo {
+    order: 2;
+  }
+
+  .fg-casal__copy {
+    order: 1;
+    padding-bottom: 8px;
+  }
+}
+
+/* =========================================================
+   5. FAIXA DE NÚMEROS (MORANGO COMPACTA)
+   ========================================================= */
+.fg-numeros {
+  background: #C51718;
+  color: #FFFFFF;
+  padding: 32px 0;
+}
+
+.fg-numeros__grid {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding-inline: 20px;
+}
+
+.fg-numeros__item {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  text-align: center;
+}
+
+.fg-numeros__item dd {
+  margin: 0;
+  font: 400 clamp(44px, 5vw, 72px)/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+}
+
+.fg-numeros__item dt {
+  margin-top: 4px;
+  font: 400 18px/1.4 var(--font-texto);
+}
+
+@media (max-width: 720px) {
+  .fg-numeros__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 16px;
+  }
+}
+
+/* =========================================================
+   6. BOLA OU PALITO + CARROSSEL DE SABORES
+   ========================================================= */
+.fg-sabores {
+  padding: clamp(44px, 5vw, 68px) 0 clamp(52px, 5vw, 72px);
+  overflow: hidden;
+}
+
+.fg-sabores__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr);
+  align-items: center;
+  gap: 28px;
+  margin-bottom: clamp(28px, 3vw, 40px);
+}
+
+.fg-bola-lockup {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-self: center;
+  color: #C51718;
+  font-family: var(--font-display);
+  font-feature-settings: "salt" 1;
+  font-size: clamp(54px, 10vw, 148px);
+  line-height: 0.85;
+  transform: rotate(-5deg);
+  user-select: none;
+}
+
+.fg-bola-lockup__row1 {
+  display: inline-flex;
+  align-items: center;
+}
+
+.fg-bola-lockup__row2 {
+  display: inline-flex;
+  align-items: center;
+  padding-left: 0.36em;
+  margin-top: -0.14em;
+}
+
+.fg-bola-lockup__bola {
+  width: 0.96em;
+  height: auto;
+  margin: 0 -0.18em;
+  transform: rotate(10deg);
+  position: relative;
+  z-index: 2;
+}
+
+.fg-bola-lockup__ou {
+  font-size: 0.38em;
+  margin-left: 0.35em;
+  line-height: 1;
+}
+
+.fg-bola-lockup__palito {
+  width: 0.48em;
+  height: auto;
+  margin: -0.12em -0.18em -0.18em -0.16em;
+  transform: rotate(10deg);
+  position: relative;
+  z-index: 2;
+}
+
+.fg-sabores__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 270px;
+}
+
+.fg-sabores__aside p {
+  font: 400 18px/1.4 var(--font-texto);
+  color: #532B1E;
+}
+
+@keyframes dv-faixa {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.fg-sabores .dv-carousel-wrap {
+  --carousel-cols: 4;
+  --carousel-gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .fg-sabores__top {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .fg-bola-lockup {
+    font-size: clamp(48px, 13.5vw, 96px);
+    padding-block: 10px;
+  }
+
+  .fg-sabores__aside {
+    align-items: center;
+    max-width: 340px;
+    gap: 18px;
+  }
+
+  .fg-sabores .dv-carousel-arrow {
+    display: none;
+  }
+}
+
+/* =========================================================
+   7. TEM DAVI PERTINHO DE VOCÊ (MAPA VETORIAL SP + MG + FREEZER)
+   ========================================================= */
+.fg-mapa-sec {
+  position: relative;
+  background: #F6EFD7;
+  min-height: 700px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding-block: 64px;
+}
+
+.fg-mapa-bg {
+  position: absolute;
+  inset: 0;
+  max-width: 1440px;
+  margin: 0 auto;
+  pointer-events: none;
+}
+
+.fg-mapa-canvas {
+  position: absolute;
+  left: -46.5%;
+  top: 0;
+  width: 153.4%;
+  aspect-ratio: 2209 / 760;
+}
+
+.fg-mapa-sp {
+  position: absolute;
+  left: -1.81%;
+  top: 1.45%;
+  width: 88.1%;
+  height: auto;
+}
+
+.fg-mapa-mg {
+  position: absolute;
+  left: 9.37%;
+  top: -5.26%;
+  width: 92.44%;
+  height: auto;
+}
+
+.fg-mapa-state {
+  position: absolute;
+  font: 400 clamp(18px, 1.7vw, 24px)/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+  color: #532B1E;
+  white-space: nowrap;
+}
+
+.fg-mapa-pin {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #532B1E;
+  font: 400 12px/1.3 var(--font-texto);
+  white-space: nowrap;
+}
+
+.fg-mapa-pin img {
+  width: 38px;
+  height: 38px;
+}
+
+.fg-mapa-pin--franca img {
+  width: 72px;
+  height: 72px;
+}
+
+.fg-mapa-pin--franca span {
+  font: 400 24px/1 var(--font-display);
+  font-feature-settings: "salt" 1;
+  margin-top: 4px;
+}
+
+.fg-mapa__inner {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.fg-mapa__copy {
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  color: #532B1E;
+}
+
+.fg-mapa__copy h2 {
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1;
+}
+
+.fg-mapa__copy p {
+  font: 400 16px/1.45 var(--font-texto);
+}
+
+.fg-mapa__nota {
+  font: 400 13px/1.45 var(--font-texto) !important;
+  color: #532B1E;
+  max-width: 38ch;
+}
+
+.fg-mapa__freezer {
+  position: absolute;
+  right: 5.5%;
+  bottom: 4.2%;
+  z-index: 4;
+  width: clamp(200px, 21vw, 290px);
+  height: auto;
+  filter: drop-shadow(0 18px 24px rgba(83, 43, 30, 0.24));
+  pointer-events: none;
+}
+
+@media (max-width: 960px) {
+  .fg-mapa-sec {
+    min-height: auto;
+    padding: 0 0 40px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+
+  .fg-mapa__inner {
+    order: 1;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fg-mapa__copy {
+    max-width: 100%;
+    gap: 18px;
+  }
+
+  .fg-mapa__copy .dv-btn {
+    min-height: 46px;
+  }
+
+  /* Quadro dedicado e nítido do mapa regional SP-MG no mobile */
+  .fg-mapa-bg {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(320px, 84vw, 390px);
+    margin: 0 auto;
+    overflow: hidden;
+    background: #EFE6CA;
+    pointer-events: none;
+  }
+
+  .fg-mapa-canvas {
+    left: -150%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 263%;
+    aspect-ratio: 2209 / 760;
+  }
+
+  .fg-mapa-state {
+    font-size: 16px;
+  }
+
+  .fg-mapa-pin {
+    font-size: 11px;
+  }
+
+  .fg-mapa-pin img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .fg-mapa-pin--franca img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .fg-mapa-pin--franca span {
+    font-size: 17px;
+  }
+
+  .fg-mapa__freezer {
+    width: clamp(136px, 38vw, 178px);
+    right: 10px;
+    bottom: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .fg-mapa__copy .dv-btn,
+  .fg-casal__copy .dv-btn,
+  .fg-revendedor__copy .dv-btn {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   8. LEVE A DAVI PARA O SEU NEGÓCIO (CACAU + CALDA ONDULADA)
+   ========================================================= */
+.fg-revendedor {
+  position: relative;
+  background: #532B1E;
+  color: #FFF8F5;
+  padding-top: clamp(96px, 11vw, 155px);
+  padding-bottom: clamp(48px, 5vw, 68px);
+  overflow: hidden;
+}
+
+
+.fg-revendedor__grid {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+}
+
+.fg-revendedor__img img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.35));
+}
+
+.fg-revendedor__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.fg-revendedor__copy h2 {
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+  color: #F6EFD7;
+}
+
+.fg-revendedor__copy p {
+  font: 400 16px/1.45 var(--font-texto);
+  color: #FFF8F5;
+  max-width: 44ch;
+}
+
+@media (max-width: 900px) {
+  .fg-revendedor {
+    padding-top: clamp(64px, 16vw, 112px);
+    padding-bottom: 52px;
+  }
+
+  .fg-revendedor__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .fg-revendedor__img {
+    max-width: 420px;
+    margin-inline: auto;
+  }
+}
+
+/* =========================================================
+   9. REDES SOCIAIS (5 FOTOS VERTICAIS 4:5)
+   ========================================================= */
+.fg-social {
+  padding: 50px 0 64px;
+}
+
+.fg-social__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.fg-social__head h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1;
+  color: #532B1E;
+}
+
+.fg-social__btn-icon {
+  font-size: 20px;
+}
+
+.fg-social__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.fg-social__card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #F6EFD7;
+}
+
+.fg-social__card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.fg-social__card:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 960px) {
+  .fg-social__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .fg-social {
+    padding: 40px 0 52px;
+  }
+
+  .fg-social__grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .fg-social__grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .fg-social__card {
+    flex: 0 0 62vw;
+    max-width: 224px;
+    scroll-snap-align: start;
+  }
+}
+
+/* Acessibilidade: movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  .fg-marquee__track {
+    animation: none !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .fg-marquee ul+ul {
+    display: none;
+  }
+}

@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "nome": "Loja da Fábrica — Sorvetes Davi",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Rua Madre Maria Vilac, 2.010 · Jardim Aeroporto III (Todos os dias, 9h30–19h)",
+    "cep": "14404-260",
+    "latitude": -20.5784,
+    "longitude": -47.3792,
+    "oficial": true
+  },
+  {
+    "id": 2,
+    "nome": "Atacadão do Sorvete Davi",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Av. Presidente Vargas, 1.480 · Cidade Nova",
+    "cep": "14401-110",
+    "latitude": -20.5419,
+    "longitude": -47.3924
+  },
+  {
+    "id": 3,
+    "nome": "Sorveteria Ponto do Davi",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Av. Champagnat, 2.150 · Centro",
+    "cep": "14400-320",
+    "latitude": -20.5382,
+    "longitude": -47.4008
+  },
+  {
+    "id": 4,
+    "nome": "Empório do Sorvete São Luís",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Av. São Luís, 945 · Jardim Paulista",
+    "cep": "14401-352",
+    "latitude": -20.5295,
+    "longitude": -47.3867
+  },
+  {
+    "id": 5,
+    "nome": "Point do Sorvete Ângela Rosa",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Rua Clóvis Beviláqua, 620 · Jardim Ângela Rosa",
+    "cep": "14403-650",
+    "latitude": -20.5568,
+    "longitude": -47.3716
+  },
+  {
+    "id": 6,
+    "nome": "Divino Sabor — Sorvetes Davi",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Rua Major Claudiano, 1.890 · Estação",
+    "cep": "14405-120",
+    "latitude": -20.5318,
+    "longitude": -47.4092
+  },
+  {
+    "id": 7,
+    "nome": "Mercado Bom Preço Progresso",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Av. Brasil, 1.120 · Parque Progresso",
+    "cep": "14403-010",
+    "latitude": -20.5515,
+    "longitude": -47.3829
+  },
+  {
+    "id": 8,
+    "nome": "Padaria Estrela da Manhã",
+    "cidade": "Franca",
+    "estado": "SP",
+    "endereco": "Rua Voluntários da Franca, 2.340 · Centro",
+    "cep": "14400-490",
+    "latitude": -20.5364,
+    "longitude": -47.3971
+  },
+  {
+    "id": 9,
+    "nome": "Sorveteria São Miguel",
+    "cidade": "Batatais",
+    "estado": "SP",
+    "endereco": "Praça Cônego Joaquim Alves, 145 · Centro",
+    "cep": "14300-027",
+    "latitude": -20.8913,
+    "longitude": -47.5852
+  },
+  {
+    "id": 10,
+    "nome": "Mega Açaí e Sorveteria Batatais",
+    "cidade": "Batatais",
+    "estado": "SP",
+    "endereco": "Av. Moacir Dias de Morais, 780 · Vila Maria",
+    "cep": "14305-210",
+    "latitude": -20.8842,
+    "longitude": -47.5931
+  },
+  {
+    "id": 11,
+    "nome": "Sorveteria Praça Central",
+    "cidade": "Cristais Paulista",
+    "estado": "SP",
+    "endereco": "Av. Antônio Prado, 2.410 · Centro",
+    "cep": "14460-000",
+    "latitude": -20.3972,
+    "longitude": -47.4198
+  },
+  {
+    "id": 12,
+    "nome": "Point do Sorvete — Loja II",
+    "cidade": "Patrocínio Paulista",
+    "estado": "SP",
+    "endereco": "Rua Cônego Peregrino, 512 · Centro",
+    "cep": "14415-000",
+    "latitude": -20.6388,
+    "longitude": -47.2816
+  },
+  {
+    "id": 13,
+    "nome": "Empório Gelado Pedregulho",
+    "cidade": "Pedregulho",
+    "estado": "SP",
+    "endereco": "Rua Tenente Salviano, 310 · Centro",
+    "cep": "14470-000",
+    "latitude": -20.2564,
+    "longitude": -47.4765
+  },
+  {
+    "id": 14,
+    "nome": "Sorveteria Beira-Rio Rifaina",
+    "cidade": "Rifaina",
+    "estado": "SP",
+    "endereco": "Av. Calixto Jorge, 420 · Praia",
+    "cep": "14490-000",
+    "latitude": -20.0804,
+    "longitude": -47.4209
+  },
+  {
+    "id": 15,
+    "nome": "Supermercado Real São Joaquim",
+    "cidade": "São Joaquim da Barra",
+    "estado": "SP",
+    "endereco": "Rua Sergipe, 1.240 · Centro",
+    "cep": "14600-000",
+    "latitude": -20.5812,
+    "longitude": -47.8558
+  },
+  {
+    "id": 16,
+    "nome": "Gelateria Avenida",
+    "cidade": "São Joaquim da Barra",
+    "estado": "SP",
+    "endereco": "Av. Orestes Quércia, 860 · Jardim Paulista",
+    "cep": "14600-000",
+    "latitude": -20.5889,
+    "longitude": -47.8614
+  },
+  {
+    "id": 17,
+    "nome": "Sorveteria Doce Verão",
+    "cidade": "Pontal",
+    "estado": "SP",
+    "endereco": "Rua Guilherme Silva, 590 · Centro",
+    "cep": "14180-000",
+    "latitude": -21.0226,
+    "longitude": -48.0372
+  },
+  {
+    "id": 18,
+    "nome": "Sorveteria da Praça Ibiraci",
+    "cidade": "Ibiraci",
+    "estado": "MG",
+    "endereco": "Praça Raul Soares, 88 · Centro",
+    "cep": "37990-000",
+    "latitude": -20.4648,
+    "longitude": -47.1219
+  },
+  {
+    "id": 19,
+    "nome": "Empório Gelado Claraval",
+    "cidade": "Claraval",
+    "estado": "MG",
+    "endereco": "Rua Santa Cruz, 215 · Centro",
+    "cep": "37997-000",
+    "latitude": -20.4024,
+    "longitude": -47.2741
+  },
+  {
+    "id": 20,
+    "nome": "Sorveteria Sabor de Minas",
+    "cidade": "Cássia",
+    "estado": "MG",
+    "endereco": "Av. Dr. João Carlos, 340 · Centro",
+    "cep": "37980-000",
+    "latitude": -20.5831,
+    "longitude": -46.9218
+  },
+  {
+    "id": 21,
+    "nome": "Mercearia Capetinga",
+    "cidade": "Capetinga",
+    "estado": "MG",
+    "endereco": "Rua José Bonifácio, 198 · Centro",
+    "cep": "37993-000",
+    "latitude": -20.6143,
+    "longitude": -47.0528
+  },
+  {
+    "id": 22,
+    "nome": "Sorveteria Passos Gelados",
+    "cidade": "Passos",
+    "estado": "MG",
+    "endereco": "Av. da Moda, 2.890 · Nossa Senhora de Fátima",
+    "cep": "37900-100",
+    "latitude": -20.7186,
+    "longitude": -46.6098
+  },
+  {
+    "id": 23,
+    "nome": "Padaria Mineira do Sabor",
+    "cidade": "Passos",
+    "estado": "MG",
+    "endereco": "Rua Dr. Manoel Patti, 415 · Centro",
+    "cep": "37900-040",
+    "latitude": -20.7224,
+    "longitude": -46.6142
+  },
+  {
+    "id": 24,
+    "nome": "Mercado São Sebastião",
+    "cidade": "São Sebastião do Paraíso",
+    "estado": "MG",
+    "endereco": "Av. Wenceslau Braz, 1.050 · Lagoinha",
+    "cep": "37950-000",
+    "latitude": -20.9162,
+    "longitude": -46.9914
+  }
+]

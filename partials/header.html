@@ -4,73 +4,26 @@
 <header class="site-header" id="site-header">
   <div class="dv-container site-header__inner">
     <a class="site-header__logo" href="./index.html" aria-label="Sorvetes Davi — página inicial">
-      <img class="logo-padrao" src="./assets/figma/logo-positivo.svg" alt="Sorvetes Davi" width="149" height="62" />
+      <img class="logo-padrao" src="./assets/marca/logo-positivo.svg" alt="Sorvetes Davi" width="149" height="62" />
     </a>
 
     <nav class="site-nav" aria-label="Navegação principal">
-      <div class="site-nav__item">
-        <a class="site-nav__link" href="./quem-somos.html" data-nav="quem-somos">Quem Somos</a>
-      </div>
-
-      <div class="site-nav__item" data-dropdown="produtos">
-        <a class="site-nav__link" href="./produtos.html" data-nav="produtos">
-          Produtos
-          <img class="site-nav__caret" src="./assets/figma/caret-down.svg" alt="" width="13" height="13" aria-hidden="true" />
-        </a>
-        <div class="mega-menu" role="region" aria-label="Categorias de produtos">
-          <div class="mega-menu__grid">
-            <a class="mega-card mega-card--picoles" href="./produtos.html?categoria=picoles">
-              <img class="mega-card__img" src="./assets/figma/tipo-picoles.png" alt="Picolés Sorvetes Davi" />
-              <strong>Picolés</strong>
-              <span>28 sabores</span>
-            </a>
-            <a class="mega-card mega-card--sorvetes" href="./produtos.html?categoria=sorvetes">
-              <img class="mega-card__img" src="./assets/figma/tipo-sorvetes.png" alt="Sorvetes Sorvetes Davi" />
-              <strong>Sorvetes</strong>
-              <span>29 sabores</span>
-            </a>
-            <a class="mega-card mega-card--acai" href="./produtos.html?categoria=acai">
-              <img class="mega-card__img" src="./assets/figma/tipo-acai.png" alt="Açaí Sorvetes Davi" />
-              <strong>Açaí</strong>
-              <span>5 sabores</span>
-            </a>
-          </div>
-          <a class="mega-menu__all" href="./produtos.html">
-            Ver todos os 62 sabores <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
-          </a>
-        </div>
-      </div>
-
-      <div class="site-nav__item">
-        <a class="site-nav__link" href="./onde-encontrar.html" data-nav="onde-encontrar">Onde Encontrar</a>
-      </div>
-
-      <div class="site-nav__item" data-dropdown="contato">
-        <button type="button" class="site-nav__link" aria-expanded="false" aria-haspopup="true" data-nav="contato">
-          Contato
-          <img class="site-nav__caret" src="./assets/figma/caret-down.svg" alt="" width="13" height="13" aria-hidden="true" />
-        </button>
-        <div class="dropdown-menu" role="menu">
-          <a href="./fale-conosco.html" role="menuitem">
-            Fale Conosco <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
-          </a>
-          <a href="./trabalhe-conosco.html" role="menuitem">
-            Trabalhe conosco <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
-          </a>
-        </div>
-      </div>
+      <a class="site-nav__link" href="./quem-somos.html" data-nav="quem-somos">Quem Somos</a>
+      <a class="site-nav__link" href="./produtos.html" data-nav="produtos">Produtos</a>
+      <a class="site-nav__link" href="./onde-encontrar.html" data-nav="onde-encontrar">Onde Encontrar</a>
+      <a class="site-nav__link" href="./fale-conosco.html" data-nav="contato">Contato</a>
     </nav>
 
-    <a class="dv-botao site-header__cta" href="./seja-um-revendedor.html">
+    <a class="dv-btn dv-btn--morango site-header__cta" href="./seja-um-revendedor.html">
       Seja um Revendedor
     </a>
 
     <div class="site-header__mobile-actions">
       <a class="dv-icone-botao" href="./onde-encontrar.html" aria-label="Onde encontrar">
-        <span class="dv-i dv-i--map-pin" aria-hidden="true"></span>
+        <i class="ph ph-map-pin" aria-hidden="true"></i>
       </a>
       <button type="button" class="dv-icone-botao" id="mobile-menu-open" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
-        <span class="dv-i dv-i--list" aria-hidden="true"></span>
+        <i class="ph ph-list" aria-hidden="true"></i>
       </button>
     </div>
   </div>
@@ -80,29 +33,23 @@
 <div class="mobile-drawer dv-escuro" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu de navegação" hidden>
   <div class="mobile-drawer__top">
     <a href="./index.html" class="mobile-drawer__logo-link" aria-label="Sorvetes Davi — início">
-      <img src="./assets/figma/logo-negativo.svg" alt="Sorvetes Davi" />
+      <img src="./assets/marca/logo-negativo.svg" alt="Sorvetes Davi" />
     </a>
     <button type="button" class="dv-icone-botao" id="mobile-menu-close" aria-label="Fechar menu">
-      <span class="dv-i dv-i--x" aria-hidden="true"></span>
+      <i class="ph ph-x" aria-hidden="true"></i>
     </button>
   </div>
 
   <nav class="mobile-drawer__links" aria-label="Navegação mobile">
     <a href="./quem-somos.html">Quem Somos</a>
     <a href="./produtos.html">Produtos</a>
-    <div class="mobile-drawer__sub">
-      <a href="./produtos.html?categoria=picoles">Picolés · 28</a>
-      <a href="./produtos.html?categoria=sorvetes">Sorvetes · 29</a>
-      <a href="./produtos.html?categoria=acai">Açaí · 5</a>
-    </div>
     <a href="./onde-encontrar.html">Onde Encontrar</a>
-    <a href="./fale-conosco.html">Fale Conosco</a>
-    <a href="./trabalhe-conosco.html">Trabalhe conosco</a>
+    <a href="./fale-conosco.html">Contato</a>
   </nav>
 
   <div class="mobile-drawer__footer">
     <a class="dv-botao" href="./seja-um-revendedor.html">
-      Seja um Revendedor <span class="dv-i dv-i--arrow-right" aria-hidden="true"></span>
+      Seja um Revendedor <i class="ph ph-arrow-right" aria-hidden="true"></i>
     </a>
   </div>
 </div>
