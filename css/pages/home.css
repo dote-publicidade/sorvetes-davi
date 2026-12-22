@@ -718,25 +718,6 @@
     gap: 28px;
   }
 
-  .fg-tipo-card--sorvetes .fg-tipo-card__prod {
-    left: -2%;
-    width: 104%;
-  }
-
-  .fg-tipo-card--acai .fg-tipo-card__prod {
-    left: -5%;
-    top: 25%;
-    width: 106%;
-  }
-
-  .fg-tipo-card--sorvetes .fg-tipo-card__spark--1 {
-    left: -2%;
-  }
-
-  .fg-tipo-card--sorvetes .fg-tipo-card__spark--2 {
-    left: 86%;
-  }
-
   .fg-tipo-card__badge span {
     font-size: 10.5px;
     padding: 0 8px 0 14px;

@@ -29,11 +29,17 @@ body {
   overflow-x: hidden;
 }
 
-h1, h2, h3, h4, p {
+h1,
+h2,
+h3,
+h4,
+p {
   margin: 0;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: var(--font-display);
   font-weight: 400;
   font-feature-settings: "salt" 1;
@@ -53,12 +59,15 @@ a {
   color: inherit;
 }
 
-button, input, select, textarea {
+button,
+input,
+select,
+textarea {
   font-family: inherit;
 }
 
 main {
-  margin-top: var(--header-altura);  
+  margin-top: var(--header-altura);
 }
 
 :focus-visible {
@@ -113,7 +122,7 @@ main {
 
 @media (max-width: 960px) {
   main {
-    padding-top: 70px;
+    margin-top: 70px;
   }
 }
 
@@ -228,7 +237,9 @@ main {
   mask: var(--i) center/contain no-repeat;
 }
 
-.dv-i--picole { --i: url(../assets/marca/picole.svg); }
+.dv-i--picole {
+  --i: url(../assets/marca/picole.svg);
+}
 
 /* =========================================================
    HEADER FIXO GLOBAL (Figma 12071:1083) + SUBMENUS + MOBILE
@@ -309,7 +320,7 @@ main {
   background: var(--creme);
 }
 
-.site-header__cta {
+.site-header .site-header__cta {
   flex: none;
   min-height: 40px;
   padding: 8px 18px;
@@ -407,8 +418,9 @@ main {
 }
 
 @media (max-width: 960px) {
+
   .site-nav,
-  .site-header__cta {
+  .site-header .site-header__cta {
     display: none;
   }
 
